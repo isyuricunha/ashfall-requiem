@@ -367,7 +367,9 @@ def main():
             if adult_id:
                 nb["occupation"] = adult_id
             nb.pop("occupation_per_race", None)
-            dump_json(os.path.join(MOD_ROOT, "buildings", f"{b.get('name', 'building')}_{new_bid}.json"), nb)
+            # NOTE: building loader keys by filename stem == internal id (template pattern);
+            # a "<Name>_<id>.json" name registers under the first token and lookups fail.
+            dump_json(os.path.join(MOD_ROOT, "buildings", f"{new_bid}.json"), nb)
             stats["buildings"] += 1
             # copy first smap, rewrite header building id (3rd |-field)
             smap_name = os.path.basename(cand[0])
