@@ -51,6 +51,25 @@ o menu de pausa tem "Retire/Options/Exit to Main Menu/Exit Game" e o Exit to Mai
 em ~(960,498); o jogo retoma automaticamente a última run ao abrir (para testar criação de
 personagem é preciso sair para o menu ou usar um mundo com "New Character").
 
+## E2E da v0.2.0 (conteúdo expandido + marca nova) — verificado em jogo
+
+Mundo novo `ashfal_v020` criado com o mod ativo (Medium/Handful):
+
+1. **Tela Mods**: Ashfall Requiem com o **ícone novo de caveira** (substituiu o "S" do
+   template) e toggle ativado.
+2. **Carregamento**: mundo gerado e salvo sem crash; log sem erros novos de parse.
+3. **Conteúdo expandido no save** (`general.json` → `required_mods: [core_2, ashfall_requiem]`):
+   - **10 civilizações Ashfall** presentes (Orks 80 refs, Mechanicus 60, Imperium 60,
+     Aeldari 60, Tau 40, Votann 20, Chaos 20, Genestealer 18, Necrons 13)
+   - **5 localidades especiais instanciadas**, incluindo as **ruínas novas** (`_special_1`)
+     de Mechanicus e Votann — prova de que a expansão de 20 localidades carrega
+4. **Retratos**: grade com 16 raças na página 1 e 7 na página 2, todas com rostos reais;
+   tooltip "Imperial" com a descrição da facção; sliders herdados (Face 9/20, Hair 749/1059,
+   Eyes 103/192, Clothes 740/846)
+5. **E2E personagem**: "Ashfall Guard" (Imperial) criado com **3/3 skills** → escolha de
+   assentamento → **entrou no mundo** ("Ashfall Guard of Ashfall, age 17", HUD ativo,
+   minimapa, NPCs, hotbar)
+
 ## Teste em jogo (sessões de 23/12/2026)
 
 - Menu, tela Mods (toggle ativado, `mods: ["core_2","ashfall_requiem"]`), criação de mundo
