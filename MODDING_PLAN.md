@@ -53,23 +53,37 @@ prédios ↔ `.smap` ↔ eventos ↔ arquivos de nome) contra o `core_2`.
 
 - **M1** scaffold: este plano, `mod.json`, `.gitignore`
 - **M2** ferramentas: `tools/generate.py` + `tools/validate.py`
-- **M3** dados gerados: as 10 facções (POC jogável)
-- **M4** teste em jogo: log, prints e correções
+- **M3** dados gerados: as 10 facções (jogável)
+- **M4** teste em jogo: log, prints e correções (prédios `<id>.json`)
+- **M5** regras de retrato (clonagem por raça-base)
+- **M6** glossário 40k via `messages.json` (armas, danos, biomas, dificuldades)
+- **M7** retratos funcionando: `portrait_parts.json` idêntico ao core + ids Ashfall
+  anexados in-place nas entradas de `restrictions.json` (1.439 partes)
+- **M8** teste de tilesheet própria: **negativo** (engine ignora override de retratos)
+- **M9** build reproduzível `tools/build.py` + TESTLOG final
+- **M10** E2E verificado: personagem Tau criado e no mundo; fluxo de criação documentado
+- **M11** v0.2.0: README, versão e limpeza
 
-## Checklist de teste (M4)
+## Checklist de teste — status
 
-1. Jogo abre com o mod ativo e carrega sem erro no log (`Loading mod ashfall_requiem`).
-2. Tela de criação de personagem lista as 10 raças novas.
-3. Novo mundo: enclaves Ashfall spawnam (Imperium/Orks visíveis; demais por `start_spawn_rate`).
-4. Entrar num assentamento Ashfall: prédios e NPCs da facção presentes.
-5. Console de debug (`debug.enabled`): `spawn`/`summon` de entidade ashfall, `world_event`, `poi`.
-6. Duas civilizações Ashfall em guerra no histórico do mundo.
+1. Jogo abre com o mod ativo — **OK** (`Loading mods: - core_2 / - ashfall_requiem`)
+2. Criação de personagem lista as 10 raças novas — **OK** (grade paginada, retratos e tooltips)
+3. Novo mundo com enclaves Ashfall — **OK** (save com 8 civilizações e 9 localidades especiais)
+4. Assentamentos com prédios e NPCs da facção — **OK** (prédios `ashfall_*_bld_*` no save)
+5. Console de debug — **não testado**
+6. Guerra entre facções Ashfall — **não testado**
 
-## Fora do MVP (deliberado)
+## Entregue além do MVP original
 
-Skills novas (Psykana/Fé/Tecnologia), veículos/naves, retratos xenos, reescrita total de
-diálogos, `overwrite: true` (remoção do conteúdo medieval base), renomear tipos de
-dano/arma em `messages.json`, tilesheets próprios.
+- Glossário 40k em `messages.json` (armas Lasgun/Bolter/Chainaxe, danos Kinetic/Promethium/
+  Warp/Sanctic, biomas Ash Wastes/Dead Forest/Radiant Tundra, dificuldades, casus belli)
+- Retratos por herança de partes (visual da raça-base por facção, com tooltips próprios)
+
+## Fora de escopo (deliberado)
+
+Skills novas (Psykana/Fé/Tecnologia), veículos/naves, arte de retrato exclusiva (bloqueada:
+a engine não aceita tilesheet de retratos de mod — testado em M8), reescrita total de
+diálogos, `overwrite: true` (remoção do conteúdo medieval base), PTBR do mod.
 
 ## Riscos conhecidos
 
