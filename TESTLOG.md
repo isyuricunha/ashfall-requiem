@@ -120,6 +120,26 @@ Além disso: guerra em ação ("A war-party from a nearby dungeon has launched a
 on ..." / "has been repelled"), 8 civilizações Ashfall e 9 localidades especiais Ashfall
 instanciadas no save.
 
+## Kits de facção (habilidades + passivas) — status real
+
+Adicionados em M20/M21: **21 habilidades temáticas** (Lasgun Shot, Bolter Burst, Warp Blast,
+Gauss Flayer, Choppa Fury, Pulse Rifle, Shuriken Volley...) e **10 passivas** (uma por facção),
+todas usando apenas efeitos/tipos que existem no `core_2`.
+
+Verificação em jogo:
+- **Carregamento**: 0 erros de `Unable to load ability/passive` no log após corrigir os tipos
+  (efeitos como `bleed`/`fear`/`vulnerable` são `int` no core, não lista; `heal` é `[min,max]`).
+- **Aplicação automática**: **não ocorre**. O `core_2` não tem campo `base_abilities` por raça
+  (está vazio `[]` no core) e o campo `passives` por raça não aplica efeitos automaticamente no
+  spawn — verificado inspecionando o `player.sav` de um personagem Aeldari criado com o mod:
+  `Humanoid;ashfall_aeldari` está correto, mas não há seção de passivas nem ids `ashfall_*`.
+- As habilidades ficam disponíveis como **conteúdo aprendível** ligado às skills existentes
+  (stormthrowing, pyromancy, necromancy...), e as passivas existem em `passives.json` do mod
+  (carregado pela engine), mas não são concedidas automaticamente ao criar o personagem.
+
+Para concessção automática seria necessário um mecanismo que o core não expõe via dados
+(ex.: editar milestones de skill ou usar passivas com gatilho), fora do escopo atual.
+
 ## Pendências conhecidas
 
 - Arte de retrato exclusiva por facção: bloqueada pela engine (ver acima); herança entregue

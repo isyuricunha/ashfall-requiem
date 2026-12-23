@@ -18,6 +18,8 @@ Fan-made, não comercial. Requer **Core 2** (`mods_required: ["core_2"]`).
 | Localidades especiais | 20 localidades Ashfall (10 enclaves + 10 ruínas) |
 | Glossário 40k | armas (Lasgun/Bolter/Chainaxe), danos (Kinetic/Promethium/Warp/Sanctic), biomas (Ash Wastes/Dead Forest/Radiant Tundra), dificuldades, casus belli |
 | Retratos | herança das partes da raça-base (Imperium=humano, Orks=orc, Necrons=esqueleto, Aeldari=elfo, Mechanicus/Votann=anão, Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll) |
+| Kits de facção | 21 habilidades temáticas + 10 passivas (carregam sem erro; são conteúdo aprendível, não concedidas no spawn) |
+| Marca própria | ícone 64×64 + thumbnail 800×600 gerados por código (sigilo de caveira) |
 
 ## Instalação
 
