@@ -30,6 +30,27 @@ frames extras. Conclusão: arte 100% nova por facção exigiria substituir a til
 entregue — Imperium=humano, Orks=orc, Necrons=esqueleto, Aeldari=elfo, Votann/Mechanicus=anão,
 Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll.
 
+## Fluxo de criação de personagem (regras observadas — automação)
+
+Ordem exata na tela "Define Your Character", com os pré-requisitos que travam o botão **Continue**:
+
+1. **Name**: clicar no campo em ~(455,187) e digitar (type/key/hold funcionam aqui; o clique
+   tem que ser na caixa, 14 px abaixo dela não pega).
+2. **Race**: grade de raças; a seta direita (~593,412) pagina para as raças Ashfall.
+   Selecionar a raça preenche os sliders (Face/Body/Hair/Eyes/...).
+3. **Starting Skills: exatamente 3/3** — o contador no topo ("Choose Starting Skills N/3")
+   precisa marcar **3/3**. Clicar em 2 skills deixa "2/3" e o Continue **não avança**
+   (o jogo volta para a mesma tela). Sempre conferir o contador por screenshot antes do Continue.
+   Skills ficam na coluna do meio (~x=909); linhas em y≈480, 548, 610, 672...
+4. **Starting Items**: opcional, aparece quando as skills fecham.
+5. **Continue** (~1748,1025) → escolha de assentamento ("Choose Your Settlement") → Continue
+   → personagem entra no mundo.
+
+Armadilhas já pagas: clicar em (1572,1025) acerta **Back** (o Continue real fica em ~1748);
+o menu de pausa tem "Retire/Options/Exit to Main Menu/Exit Game" e o Exit to Main Menu fica
+em ~(960,498); o jogo retoma automaticamente a última run ao abrir (para testar criação de
+personagem é preciso sair para o menu ou usar um mundo com "New Character").
+
 ## Teste em jogo (sessões de 23/12/2026)
 
 - Menu, tela Mods (toggle ativado, `mods: ["core_2","ashfall_requiem"]`), criação de mundo
@@ -37,7 +58,12 @@ Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll.
 - Save do mundo contém 128 ids Ashfall distintos (367× `ashfall_aeldari_adult`, prédios
   `ashfall_*_bld_*`, eventos `ashfall_*_event`) — civilizações, prédios e eventos rodaram
 - Criação de personagem: as 10 raças Ashfall aparecem na grade com retratos e tooltips
-- Entrada no jogo: personagem Imperial criado e jogando ("Harvest of Ashfall, age 100") — OK
+- **E2E completo (personagem Tau):** raça Tau selecionada (tooltip "A colony fleet of the
+  T'au Empire..."), sliders herdados (Face 16/20, Hair 269, Eyes 89/192, Clothes 397/846),
+  nome + **3/3 skills** + itens iniciais → Continue → escolha de assentamento (Rankeer
+  Village) → **entrou no mundo**: HUD ativo ("Grass, age 18"), barras de vida/fome/sede,
+  minimapa, NPCs com diálogo ("Dayton Werrman: You need something?") — OK
+- Personagem Imperial em sessão anterior ("Harvest of Ashfall, age 100") — OK
 
 ## Pendências conhecidas
 
