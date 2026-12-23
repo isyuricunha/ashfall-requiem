@@ -1,0 +1,39 @@
+{
+ "allow_player": true,
+ "group": "resources",
+ "id": "ashfall_aeldari_bld_30",
+ "image": 27,
+ "min_area": 30,
+ "name": "Aeldari Claypit",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 50,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2004"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "required_entities": [
+  {
+   "count": 3,
+   "entities": [
+    "2015"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

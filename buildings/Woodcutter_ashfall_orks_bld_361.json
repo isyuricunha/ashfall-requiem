@@ -1,0 +1,33 @@
+{
+ "id": "ashfall_orks_bld_361",
+ "image": 270,
+ "name": "Ork Woodcutter",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 40,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "2098"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "2092"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "workers": [
+  1,
+  3
+ ]
+}

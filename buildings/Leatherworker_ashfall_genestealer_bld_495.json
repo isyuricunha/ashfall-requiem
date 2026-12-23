@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_leatherworking"
+ ],
+ "id": "ashfall_genestealer_bld_495",
+ "image": 364,
+ "max": 2,
+ "name": "Cult Leatherworker",
+ "occupation": "ashfall_genestealer_adult",
+ "occupation_image": 12,
+ "produces": [],
+ "race": "ashfall_genestealer",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

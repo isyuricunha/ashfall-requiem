@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_leatherworking"
+ ],
+ "id": "ashfall_orks_bld_360",
+ "image": 65,
+ "max": 1,
+ "name": "Ork Leatherworker",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 12,
+ "produces": [],
+ "race": "ashfall_orks",
+ "tier": 2,
+ "workers": [
+  1,
+  3
+ ]
+}

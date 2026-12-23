@@ -1,0 +1,58 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   20,
+   40
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "amount": [
+    2,
+    4
+   ],
+   "border_color": [
+    90,
+    160,
+    200
+   ],
+   "entity": "ashfall_tau_recruit",
+   "group_type": "settlement",
+   "type": "spawn_group"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The colony musters its Fire Warriors to defend the Greater Good against the dark.",
+ "history_events": {
+  "begin": "Tau Fire Warriors muster in the colony.",
+  "end": "The gathering disperses and the settlement returns to its grim routine."
+ },
+ "icon": 29,
+ "id": "ashfall_tau_event",
+ "interactions": [],
+ "name": "Greater Good Muster",
+ "rarity": "uncommon",
+ "restrict_races": [
+  "ashfall_tau"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.01,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 30
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   },
+   {
+    "type": "min_unemployed",
+    "value": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": "ashfall_aeldari_bld_48",
+ "image": 181,
+ "max": 2,
+ "name": "Aeldari Tavern",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 5,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 4,
+     "id": "809"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 4,
+     "id": "318"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "879"
+    }
+   ],
+   "takes": "craftable"
+  },
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "880"
+    }
+   ],
+   "takes": "craftable"
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

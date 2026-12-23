@@ -1,0 +1,25 @@
+{
+ "allow_player": true,
+ "group": "base",
+ "id": "ashfall_tau_bld_40",
+ "image": 37,
+ "max": 1,
+ "min_area": 25,
+ "name": "Tau Settlement Center",
+ "occupation": "ashfall_tau_adult",
+ "produces": [],
+ "race": "ashfall_tau",
+ "required_entities": [
+  {
+   "count": 1,
+   "entities": [
+    "37",
+    "32"
+   ]
+  }
+ ],
+ "workers": [
+  0,
+  0
+ ]
+}

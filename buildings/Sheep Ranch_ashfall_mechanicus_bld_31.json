@@ -1,0 +1,57 @@
+{
+ "id": "ashfall_mechanicus_bld_31",
+ "image": 28,
+ "max": 3,
+ "name": "Forge Sheep Ranch",
+ "occupation": "ashfall_mechanicus_adult",
+ "occupation_image": 28,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 4,
+     "id": "318"
+    },
+    {
+     "daily": 1,
+     "id": "176"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 0.1,
+     "id": "core_2_Caught_Lamb"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 1,
+     "id": "344"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "daily": 0.1,
+     "id": "core_2_Caught_Lamb"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 1,
+     "id": "343"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_mechanicus",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

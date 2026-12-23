@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_chaos_bld_16",
+ "image": 14,
+ "max": 1,
+ "name": "Chaos Bowyer",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 9,
+ "produces": [],
+ "race": "ashfall_chaos",
+ "tier": 2,
+ "workers": [
+  1,
+  3
+ ]
+}

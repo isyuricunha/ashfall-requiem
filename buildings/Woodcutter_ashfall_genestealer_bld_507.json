@@ -1,0 +1,105 @@
+{
+ "id": "ashfall_genestealer_bld_507",
+ "image": 375,
+ "name": "Cult Woodcutter",
+ "occupation": "ashfall_genestealer_adult",
+ "occupation_image": 40,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "2092"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "870"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 2.0,
+     "id": "2095"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 2.0,
+     "id": "2096"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 2.0,
+     "id": "2098"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "873"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "866"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "2104"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 3.0,
+     "id": "2106"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 1.0,
+     "id": "2109"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_genestealer",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

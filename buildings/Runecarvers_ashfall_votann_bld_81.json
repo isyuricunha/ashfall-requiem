@@ -1,0 +1,15 @@
+{
+ "id": "ashfall_votann_bld_81",
+ "image": 69,
+ "max": 1,
+ "name": "Votann Runecarvers",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 58,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

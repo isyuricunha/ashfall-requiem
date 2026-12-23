@@ -1,0 +1,29 @@
+{
+ "enables": [
+  "core_2_pyromancy"
+ ],
+ "id": "ashfall_imperium_bld_39",
+ "image": 39,
+ "max": 1,
+ "name": "Imperial Collegium Magicae",
+ "occupation": "ashfall_imperium_adult",
+ "occupation_image": 74,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.2,
+     "id": "2006"
+    }
+   ],
+   "takes": "craftable"
+  }
+ ],
+ "race": "ashfall_imperium",
+ "tier": 3,
+ "type": "military",
+ "workers": [
+  1,
+  6
+ ]
+}

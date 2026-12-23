@@ -1,0 +1,12 @@
+{
+ "id": "ashfall_votann_bld_70",
+ "image": 177,
+ "name": "Votann Settlement Center",
+ "occupation": "ashfall_votann_adult",
+ "produces": [],
+ "race": "ashfall_votann",
+ "workers": [
+  0,
+  0
+ ]
+}

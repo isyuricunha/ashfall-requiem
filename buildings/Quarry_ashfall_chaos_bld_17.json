@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_chaos_bld_17",
+ "image": 15,
+ "name": "Chaos Quarry",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 18,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.4,
+     "id": "35"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_chaos",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

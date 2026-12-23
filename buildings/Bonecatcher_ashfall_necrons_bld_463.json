@@ -1,0 +1,33 @@
+{
+ "id": "ashfall_necrons_bld_463",
+ "image": 350,
+ "name": "Necron Bonecatcher",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 126,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.5,
+     "id": "55"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 0.5,
+     "id": "2918"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "workers": [
+  1,
+  3
+ ]
+}

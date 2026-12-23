@@ -1,0 +1,33 @@
+{
+ "id": "ashfall_orks_bld_353",
+ "image": 19,
+ "name": "Ork Mine",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 29,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2111"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "144"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

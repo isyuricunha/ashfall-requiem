@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_imperium_bld_11",
+ "image": 42,
+ "max": 2,
+ "name": "Imperial Guard Tower",
+ "occupation": "ashfall_imperium_adult",
+ "occupation_image": 26,
+ "produces": [],
+ "race": "ashfall_imperium",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  8
+ ]
+}

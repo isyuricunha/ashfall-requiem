@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_weaponsmith"
+ ],
+ "id": "ashfall_votann_bld_60",
+ "image": 174,
+ "max": 2,
+ "name": "Votann Weaponsmith",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 6,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

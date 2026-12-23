@@ -1,0 +1,12 @@
+{
+ "id": "ashfall_mechanicus_bld_70",
+ "image": 177,
+ "name": "Forge Settlement Center",
+ "occupation": "ashfall_mechanicus_adult",
+ "produces": [],
+ "race": "ashfall_mechanicus",
+ "workers": [
+  0,
+  0
+ ]
+}

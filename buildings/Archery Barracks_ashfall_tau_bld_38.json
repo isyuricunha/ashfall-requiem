@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_tau_bld_38",
+ "image": 44,
+ "max": 2,
+ "name": "Tau Archery Barracks",
+ "occupation": "ashfall_tau_adult",
+ "occupation_image": 27,
+ "produces": [],
+ "race": "ashfall_tau",
+ "tier": 2,
+ "type": "military",
+ "workers": [
+  1,
+  10
+ ]
+}

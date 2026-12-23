@@ -1,0 +1,27 @@
+{
+ "enables": [
+  "core_2_construction"
+ ],
+ "id": "ashfall_mechanicus_bld_65",
+ "image": 171,
+ "name": "Forge Stonemason",
+ "occupation": "ashfall_mechanicus_adult",
+ "occupation_image": 18,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "35"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_mechanicus",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ashfall_orks_bld_363",
+ "image": 15,
+ "name": "Ork Quarry",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 18,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.4,
+     "id": "35"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 0.4,
+     "id": "core_2_Limestone_Block"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

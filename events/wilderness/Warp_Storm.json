@@ -1,0 +1,26 @@
+{
+ "category": "wilderness",
+ "duration": {
+  "days": [
+   5,
+   20
+  ],
+  "type": "temporary"
+ },
+ "effects": [],
+ "flavor": "The storm that holds Ashfall Prime speaks through the static: colours bleed, compasses spin and the dead briefly use their old names.",
+ "history_events": {
+  "begin": "A warp storm rolls over the region, and reality holds its breath.",
+  "end": "The warp storm fades. The survivors pretend nothing happened."
+ },
+ "icon": 19,
+ "id": "ashfall_warp_storm_event",
+ "max_per_region": 1,
+ "name": "Warp Storm",
+ "permanent_weather": "15",
+ "rarity": "uncommon",
+ "small_icon": 19,
+ "trigger": {
+  "base_probability": 0.01
+ }
+}

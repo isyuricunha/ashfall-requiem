@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_votann_bld_67",
+ "image": 62,
+ "max": 1,
+ "name": "Votann Barracks",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 72,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  16
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "artificial_intelligence": {
+  "allies": [
+   "9",
+   "18"
+  ],
+  "allow_production": [],
+  "behaviors": [],
+  "enemies": []
+ },
+ "components": [
+  "actor",
+  "artificial_intelligence",
+  "collidable",
+  "consumer",
+  "equipment",
+  "fighter",
+  "glyph",
+  "health",
+  "humanoid",
+  "minimap_pixel",
+  "moveable",
+  "name",
+  "persona",
+  "position_2d",
+  "sight",
+  "stamina",
+  "statistics",
+  "tags"
+ ],
+ "corpse": [],
+ "description": "Tyranid of Ashfall Prime (Ashfall Requiem).",
+ "fighter": {
+  "attackNames": null
+ },
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     200,
+     100,
+     160
+    ],
+    "delay": 0,
+    "index": 600
+   }
+  ],
+  "random_frame_start": false
+ },
+ "health": 14,
+ "humanoid": {
+  "race": "ashfall_tyranids"
+ },
+ "id": "ashfall_tyranids_child",
+ "minimap_pixel": [
+  200,
+  100,
+  160
+ ],
+ "moveable": {
+  "speed": 2.0
+ },
+ "name": "Tyranid Child",
+ "persona": {
+  "occupation": "Child"
+ },
+ "sight": {
+  "ignore_infra_penalty": false,
+  "infravision": false,
+  "range": 10,
+  "threesixty": false
+ },
+ "stamina": {
+  "fatigue": 100,
+  "stamina": 100,
+  "stamina_regen": 0.0
+ },
+ "statistics": {
+  "dexterity": [
+   3,
+   3
+  ],
+  "endurance": [
+   6,
+   6
+  ],
+  "intelligence": [
+   1,
+   1
+  ],
+  "strength": [
+   6,
+   6
+  ],
+  "willpower": [
+   1,
+   1
+  ]
+ },
+ "tags": [
+  "9",
+  "18"
+ ]
+}

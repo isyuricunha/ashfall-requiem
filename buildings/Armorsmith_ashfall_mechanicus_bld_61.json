@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_armorsmith"
+ ],
+ "id": "ashfall_mechanicus_bld_61",
+ "image": 176,
+ "max": 2,
+ "name": "Forge Armorsmith",
+ "occupation": "ashfall_mechanicus_adult",
+ "occupation_image": 7,
+ "produces": [],
+ "race": "ashfall_mechanicus",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

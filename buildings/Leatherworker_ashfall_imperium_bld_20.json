@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_leatherworking"
+ ],
+ "id": "ashfall_imperium_bld_20",
+ "image": 18,
+ "max": 2,
+ "name": "Imperial Leatherworker",
+ "occupation": "ashfall_imperium_adult",
+ "occupation_image": 12,
+ "produces": [],
+ "race": "ashfall_imperium",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "enables": [
+  "core_2_weaponsmith",
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_tau_bld_15",
+ "image": 13,
+ "max": 1,
+ "name": "Tau Toolmaker",
+ "occupation": "ashfall_tau_adult",
+ "occupation_image": 8,
+ "produces": [],
+ "race": "ashfall_tau",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

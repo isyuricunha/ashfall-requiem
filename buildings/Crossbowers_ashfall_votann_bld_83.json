@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_votann_bld_83",
+ "image": 63,
+ "max": 1,
+ "name": "Votann Crossbowers",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 27,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 2,
+ "type": "military",
+ "workers": [
+  1,
+  8
+ ]
+}

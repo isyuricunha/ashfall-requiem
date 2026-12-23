@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_alchemy"
+ ],
+ "id": "ashfall_aeldari_bld_53",
+ "image": 180,
+ "max": 2,
+ "name": "Aeldari Alchemist",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 15,
+ "produces": [],
+ "race": "ashfall_aeldari",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

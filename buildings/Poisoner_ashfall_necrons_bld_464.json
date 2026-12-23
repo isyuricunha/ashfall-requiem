@@ -1,0 +1,30 @@
+{
+ "id": "ashfall_necrons_bld_464",
+ "image": 351,
+ "max": 1,
+ "name": "Necron Poisoner",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 96,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.3,
+     "id": "core_2_Frozen_Poison"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 0.3,
+     "id": "core_2_Frozen_Herbs"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_necrons",
+ "tier": 3,
+ "workers": [
+  1,
+  3
+ ]
+}

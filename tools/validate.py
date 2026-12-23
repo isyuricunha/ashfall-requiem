@@ -61,6 +61,12 @@ def main():
     events = collect_jsons("events")
     mod_entity_ids = {str(e.get("id")) for e in entities.values()}
     all_entity_ids = core_entities | mod_entity_ids
+    core_building_ids = set()
+    for p in glob.glob(os.path.join(CORE, "buildings", "*.json")):
+        try:
+            core_building_ids.add(str(load_json(p).get("id")))
+        except Exception:
+            pass
 
     races = char.get("races") or []
     race_ids = [str(r.get("id")) for r in races]
@@ -79,8 +85,8 @@ def main():
                   f"race {rid} names.{kind} missing file {rel}")
         settle = r.get("settlement") or {}
         if settle.get("center_id") is not None:
-            check(str(settle["center_id"]) in all_entity_ids,
-                  f"race {rid} settlement.center_id {settle['center_id']} is not a known entity")
+            check(str(settle["center_id"]) in core_building_ids,
+                  f"race {rid} settlement.center_id {settle['center_id']} is not a known building")
         bc = settle.get("birth_cost") or {}
         if bc.get("resource"):
             check(str(bc["resource"]) in all_entity_ids,

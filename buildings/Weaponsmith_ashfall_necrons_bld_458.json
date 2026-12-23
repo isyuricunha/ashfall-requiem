@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_weaponsmith"
+ ],
+ "id": "ashfall_necrons_bld_458",
+ "image": 345,
+ "max": 2,
+ "name": "Necron Weaponsmith",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 6,
+ "produces": [],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

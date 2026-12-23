@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_mechanicus_bld_82",
+ "image": 60,
+ "max": 2,
+ "name": "Forge Guardians",
+ "occupation": "ashfall_mechanicus_adult",
+ "occupation_image": 20,
+ "produces": [],
+ "race": "ashfall_mechanicus",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  6
+ ]
+}

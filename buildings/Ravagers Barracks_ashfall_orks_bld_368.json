@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_orks_bld_368",
+ "image": 157,
+ "max": 1,
+ "name": "Ork Ravagers Barracks",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 122,
+ "produces": [],
+ "race": "ashfall_orks",
+ "tier": 3,
+ "type": "military",
+ "workers": [
+  1,
+  3
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_necrons_bld_453",
+ "image": 340,
+ "name": "Necron Woodminer",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 101,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.5,
+     "id": "core_2_Fossil_Log"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "workers": [
+  1,
+  3
+ ]
+}

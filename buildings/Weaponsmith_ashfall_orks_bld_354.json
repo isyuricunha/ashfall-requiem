@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_weaponsmith"
+ ],
+ "id": "ashfall_orks_bld_354",
+ "image": 11,
+ "max": 1,
+ "name": "Ork Weaponsmith",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 6,
+ "produces": [],
+ "race": "ashfall_orks",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

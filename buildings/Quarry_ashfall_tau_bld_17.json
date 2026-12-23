@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_tau_bld_17",
+ "image": 15,
+ "name": "Tau Quarry",
+ "occupation": "ashfall_tau_adult",
+ "occupation_image": 18,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.4,
+     "id": "35"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_tau",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

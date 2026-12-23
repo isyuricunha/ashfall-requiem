@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_mechanicus_bld_78",
+ "image": 166,
+ "name": "Forge Fisher",
+ "occupation": "ashfall_mechanicus_adult",
+ "occupation_image": 2,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 2,
+     "id": "315"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_mechanicus",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

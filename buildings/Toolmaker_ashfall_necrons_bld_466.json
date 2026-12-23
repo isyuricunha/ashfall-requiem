@@ -1,0 +1,19 @@
+{
+ "enables": [
+  "core_2_weaponsmith",
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_necrons_bld_466",
+ "image": 353,
+ "max": 1,
+ "name": "Necron Toolmaker",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 8,
+ "produces": [],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

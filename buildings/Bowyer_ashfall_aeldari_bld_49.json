@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_aeldari_bld_49",
+ "image": 183,
+ "max": 2,
+ "name": "Aeldari Bowyer",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 9,
+ "produces": [],
+ "race": "ashfall_aeldari",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

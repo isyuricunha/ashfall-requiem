@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_orks_bld_351",
+ "image": 266,
+ "name": "Ork Gooseberry Farm",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 92,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 20,
+     "id": "core_2_Gooseberry"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

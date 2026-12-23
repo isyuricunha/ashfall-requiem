@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_genestealer_bld_497",
+ "image": 366,
+ "name": "Cult Quarry",
+ "occupation": "ashfall_genestealer_adult",
+ "occupation_image": 18,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.4,
+     "id": "35"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_genestealer",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

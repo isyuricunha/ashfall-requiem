@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_leatherworking"
+ ],
+ "id": "ashfall_chaos_bld_20",
+ "image": 18,
+ "max": 2,
+ "name": "Chaos Leatherworker",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 12,
+ "produces": [],
+ "race": "ashfall_chaos",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_imbuing"
+ ],
+ "id": "ashfall_orks_bld_352",
+ "image": 267,
+ "max": 2,
+ "name": "Ork Shaman",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 93,
+ "produces": [],
+ "race": "ashfall_orks",
+ "tier": 3,
+ "workers": [
+  1,
+  2
+ ]
+}

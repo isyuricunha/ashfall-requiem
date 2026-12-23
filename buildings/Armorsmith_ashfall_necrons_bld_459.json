@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_armorsmith"
+ ],
+ "id": "ashfall_necrons_bld_459",
+ "image": 346,
+ "max": 2,
+ "name": "Necron Armorsmith",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 7,
+ "produces": [],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

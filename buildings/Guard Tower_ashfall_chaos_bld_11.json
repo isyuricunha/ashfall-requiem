@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_chaos_bld_11",
+ "image": 42,
+ "max": 2,
+ "name": "Chaos Guard Tower",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 26,
+ "produces": [],
+ "race": "ashfall_chaos",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  8
+ ]
+}

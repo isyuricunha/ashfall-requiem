@@ -1,0 +1,19 @@
+{
+ "enables": [
+  "core_2_weaponsmith",
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_genestealer_bld_502",
+ "image": 371,
+ "max": 1,
+ "name": "Cult Toolmaker",
+ "occupation": "ashfall_genestealer_adult",
+ "occupation_image": 8,
+ "produces": [],
+ "race": "ashfall_genestealer",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "enables": [
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_necrons_bld_457",
+ "image": 344,
+ "max": 1,
+ "name": "Necron Carpenter",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 0,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 3,
+     "id": "core_2_Fossil_Wood"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 1,
+     "id": "core_2_Fossil_Log"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "armor": {
+  "acid": 0,
+  "death": 0,
+  "electricity": 0,
+  "fire": -3,
+  "frost": 0,
+  "holy": 0,
+  "parry": 0,
+  "physical": 0,
+  "poison": 3,
+  "thorns": 0
+ },
+ "artificial_intelligence": {
+  "allies": [
+   "9",
+   "18"
+  ],
+  "allow_production": [],
+  "behaviors": [],
+  "enemies": []
+ },
+ "components": [
+  "actor",
+  "armor",
+  "artificial_intelligence",
+  "collidable",
+  "dialogues",
+  "equipment",
+  "experience_gainer",
+  "fighter",
+  "glyph",
+  "health",
+  "humanoid",
+  "minimap_pixel",
+  "moveable",
+  "name",
+  "position_2d",
+  "sight",
+  "stamina",
+  "statistics",
+  "tags"
+ ],
+ "corpse": "2084",
+ "description": "Tyranid of Ashfall Prime (Ashfall Requiem).",
+ "dialogues": [
+  "881",
+  "882"
+ ],
+ "equipment": {
+  "disabled_slots": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ]
+ },
+ "experience_gainer": {
+  "exp": 0,
+  "level": 10
+ },
+ "fighter": {
+  "attackNames": [
+   "Bite"
+  ]
+ },
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     200,
+     100,
+     160
+    ],
+    "delay": 0,
+    "index": 1150
+   }
+  ],
+  "random_frame_start": false
+ },
+ "health": 84,
+ "humanoid": {
+  "race": "ashfall_tyranids"
+ },
+ "id": "ashfall_tyranids_swarm_1",
+ "minimap_pixel": [
+  200,
+  100,
+  160
+ ],
+ "moveable": {
+  "speed": 1.0
+ },
+ "name": "Tyranid Warrior-Beast",
+ "sight": {
+  "ignore_infra_penalty": false,
+  "infravision": true,
+  "range": 10,
+  "threesixty": false
+ },
+ "stamina": {
+  "fatigue": 100,
+  "stamina": 100,
+  "stamina_regen": 0.0
+ },
+ "statistics": {
+  "dexterity": [
+   9,
+   13
+  ],
+  "endurance": [
+   12,
+   15
+  ],
+  "intelligence": [
+   7,
+   11
+  ],
+  "strength": [
+   20,
+   25
+  ],
+  "willpower": [
+   10,
+   14
+  ]
+ },
+ "tags": [
+  "9",
+  "18"
+ ]
+}

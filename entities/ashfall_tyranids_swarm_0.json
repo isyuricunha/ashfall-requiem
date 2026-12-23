@@ -1,0 +1,118 @@
+{
+ "armor": {
+  "acid": 0,
+  "death": 0,
+  "electricity": 0,
+  "fire": -15,
+  "frost": 0,
+  "holy": 0,
+  "parry": 0,
+  "physical": -5,
+  "poison": 5,
+  "thorns": 0
+ },
+ "components": [
+  "armor",
+  "block_light",
+  "glyph",
+  "health",
+  "minimap_pixel",
+  "name",
+  "on_enter",
+  "position_2d",
+  "producer",
+  "statistics"
+ ],
+ "corpse": [
+  {
+   "damage_type": 1,
+   "id": "561"
+  }
+ ],
+ "description": "Tyranid of Ashfall Prime (Ashfall Requiem).",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     200,
+     100,
+     160
+    ],
+    "delay": 0,
+    "index": 1147
+   },
+   {
+    "color": [
+     200,
+     100,
+     160
+    ],
+    "delay": 0,
+    "index": 1148
+   },
+   {
+    "color": [
+     200,
+     100,
+     160
+    ],
+    "delay": 0,
+    "index": 1149
+   }
+  ],
+  "random_frame_start": true
+ },
+ "health": 35,
+ "id": "ashfall_tyranids_swarm_0",
+ "minimap_pixel": [
+  200,
+  100,
+  160
+ ],
+ "name": "Tyranid Gaunt",
+ "on_enter": {
+  "ability": [
+   "173"
+  ],
+  "only_player_triggers": false,
+  "teleport": null,
+  "trigger_chance": 1.0
+ },
+ "producer": {
+  "products": {
+   "10": [
+    {
+     "amount": [
+      1,
+      1
+     ],
+     "id": "2123",
+     "percent_chance": 20
+    }
+   ]
+  },
+  "time": 10
+ },
+ "statistics": {
+  "dexterity": [
+   2,
+   2
+  ],
+  "endurance": [
+   5,
+   5
+  ],
+  "intelligence": [
+   0,
+   0
+  ],
+  "strength": [
+   5,
+   5
+  ],
+  "willpower": [
+   25,
+   30
+  ]
+ }
+}

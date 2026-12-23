@@ -1,0 +1,40 @@
+{
+ "allow_player": true,
+ "group": "resources",
+ "id": "ashfall_chaos_bld_28",
+ "image": 25,
+ "min_area": 40,
+ "name": "Chaos Flax Farm",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 48,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "299"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_chaos",
+ "required_entities": [
+  {
+   "count": 10,
+   "entities": [
+    "2539",
+    "3073"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 4
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

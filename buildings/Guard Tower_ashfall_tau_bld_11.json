@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_tau_bld_11",
+ "image": 42,
+ "max": 2,
+ "name": "Tau Guard Tower",
+ "occupation": "ashfall_tau_adult",
+ "occupation_image": 26,
+ "produces": [],
+ "race": "ashfall_tau",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  8
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "ashfall_genestealer_bld_512",
+ "image": 381,
+ "max": 1,
+ "name": "Cult Settlement Center",
+ "occupation": "ashfall_genestealer_adult",
+ "produces": [],
+ "race": "ashfall_genestealer",
+ "workers": [
+  0,
+  0
+ ]
+}

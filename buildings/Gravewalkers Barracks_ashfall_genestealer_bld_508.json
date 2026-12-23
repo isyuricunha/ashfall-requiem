@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_genestealer_bld_508",
+ "image": 377,
+ "max": 1,
+ "name": "Cult Gravewalkers Barracks",
+ "occupation": "ashfall_genestealer_adult",
+ "occupation_image": 132,
+ "produces": [],
+ "race": "ashfall_genestealer",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  20
+ ]
+}

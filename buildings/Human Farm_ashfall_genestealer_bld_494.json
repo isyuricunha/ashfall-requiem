@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_genestealer_bld_494",
+ "image": 363,
+ "name": "Cult Human Farm",
+ "occupation": "ashfall_genestealer_adult",
+ "occupation_image": 45,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "55"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_genestealer",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

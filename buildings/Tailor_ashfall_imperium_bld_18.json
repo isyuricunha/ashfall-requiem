@@ -1,0 +1,46 @@
+{
+ "enables": [
+  "core_2_tailoring"
+ ],
+ "id": "ashfall_imperium_bld_18",
+ "image": 16,
+ "max": 2,
+ "name": "Imperial Tailor",
+ "occupation": "ashfall_imperium_adult",
+ "occupation_image": 10,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "300"
+    }
+   ],
+   "takes": "craftable"
+  },
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2259"
+    }
+   ],
+   "takes": "craftable"
+  },
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2258"
+    }
+   ],
+   "takes": "craftable"
+  }
+ ],
+ "race": "ashfall_imperium",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

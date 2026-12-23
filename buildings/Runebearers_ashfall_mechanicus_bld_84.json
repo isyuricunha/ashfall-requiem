@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_mechanicus_bld_84",
+ "image": 69,
+ "max": 1,
+ "name": "Forge Runebearers",
+ "occupation": "ashfall_mechanicus_adult",
+ "occupation_image": 59,
+ "produces": [],
+ "race": "ashfall_mechanicus",
+ "tier": 3,
+ "type": "military",
+ "workers": [
+  1,
+  6
+ ]
+}

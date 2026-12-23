@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_genestealer_bld_505",
+ "image": 373,
+ "name": "Cult Flax Farm",
+ "occupation": "ashfall_genestealer_adult",
+ "occupation_image": 48,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "299"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_genestealer",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

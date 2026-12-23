@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_necrons_bld_455",
+ "image": 342,
+ "name": "Necron Mine",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 36,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 2,
+     "id": "core_2_Chromium_Ore"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

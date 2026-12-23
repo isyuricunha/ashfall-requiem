@@ -1,0 +1,34 @@
+{
+ "id": "ashfall_votann_bld_69",
+ "image": 61,
+ "max": 2,
+ "name": "Votann Brewery",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 53,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "core_2_Dwarven_Beer"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 1,
+     "id": "343"
+    },
+    {
+     "amount": 1,
+     "id": "344"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_votann",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_imperium_bld_16",
+ "image": 14,
+ "max": 1,
+ "name": "Imperial Bowyer",
+ "occupation": "ashfall_imperium_adult",
+ "occupation_image": 9,
+ "produces": [],
+ "race": "ashfall_imperium",
+ "tier": 2,
+ "workers": [
+  1,
+  3
+ ]
+}

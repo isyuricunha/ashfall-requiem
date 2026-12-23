@@ -1,0 +1,882 @@
+{
+ "races": [
+  {
+   "ages": {
+    "adult": 50,
+    "child": 14,
+    "elder": 70
+   },
+   "base_entities": {
+    "adult": "ashfall_imperium_adult",
+    "adventurer": "ashfall_imperium_adventurer",
+    "child": "ashfall_imperium_child",
+    "leader": "ashfall_imperium_leader",
+    "rebel": "ashfall_imperium_rebel",
+    "recruit": "ashfall_imperium_recruit"
+   },
+   "description": "Subjects of the Emperor on Ashfall Prime: soldiers, bureaucrats and pilgrims clinging to the last hive cities while the warp storm cuts them off from Terra. All Statistics +1.",
+   "forbidden_actions": [
+    "6",
+    "10"
+   ],
+   "id": "ashfall_imperium",
+   "image": 4,
+   "items": [],
+   "name": "Imperial",
+   "names": {
+    "female": "npc/names/ashfall_imperium_human_female.txt",
+    "male": "npc/names/ashfall_imperium_human_male.txt",
+    "settlements": "npc/settlements/ashfall_imperium_human_settlements.json",
+    "states": "npc/states/ashfall_imperium_human.json",
+    "surnames": "npc/surnames/ashfall_imperium_human.json"
+   },
+   "orphan_surname": "of Ashfall",
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": false,
+    "aggression_per_race": {
+     "ashfall_chaos": true,
+     "ashfall_genestealer": true,
+     "ashfall_imperium": false,
+     "ashfall_necrons": true,
+     "ashfall_orks": true,
+     "ashfall_tyranids": true
+    },
+    "battle_light_source": "424",
+    "building_sign": "256",
+    "caravan_image": 268,
+    "center_id": "40",
+    "start_spawn_rate": 0.7,
+    "war_causes": [
+     "conquest",
+     "ride_for_wealth"
+    ]
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_imperium_crest_0",
+     "image": 1
+    },
+    {
+     "id": "ashfall_imperium_crest_1",
+     "image": 2
+    },
+    {
+     "id": "ashfall_imperium_crest_2",
+     "image": 3
+    },
+    {
+     "id": "ashfall_imperium_crest_3",
+     "image": 4
+    },
+    {
+     "id": "ashfall_imperium_crest_4",
+     "image": 5
+    }
+   ],
+   "statistics": {
+    "dexterity": 1,
+    "endurance": 1,
+    "intelligence": 1,
+    "strength": 1,
+    "willpower": 1
+   },
+   "tags": [
+    "1",
+    "9"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 120,
+    "child": 20,
+    "elder": 200
+   },
+   "base_entities": {
+    "adult": "ashfall_mechanicus_adult",
+    "adventurer": "ashfall_mechanicus_adventurer",
+    "child": "ashfall_mechanicus_child",
+    "leader": "ashfall_mechanicus_leader",
+    "rebel": "ashfall_mechanicus_rebel",
+    "recruit": "ashfall_mechanicus_recruit"
+   },
+   "crimes": {
+    "forbidden": 50,
+    "murder": -1
+   },
+   "description": "Priests of the Omnissiah who carve manufactorums into the mountains of Ashfall. Half flesh, half augmetic, they trade machine-lore for plasteel and keep the old workings grinding. Endurance +2, Willpower +2, Intelligence +1.",
+   "forbidden_actions": [
+    "5",
+    "6",
+    "10"
+   ],
+   "id": "ashfall_mechanicus",
+   "image": 2,
+   "items": [],
+   "name": "Mechanicus Adept",
+   "names": {
+    "female": "npc/names/ashfall_mechanicus_dwarf_female.txt",
+    "male": "npc/names/ashfall_mechanicus_dwarf_male.txt",
+    "settlements": "npc/settlements/ashfall_mechanicus_dwarf_settlements.json",
+    "states": "npc/states/ashfall_mechanicus_dwarf.json",
+    "surnames": "npc/surnames/ashfall_mechanicus_dwarf.json"
+   },
+   "orphan_surname": "of the Machine",
+   "passives": [
+    "core_2_infravision"
+   ],
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": false,
+    "aggression_per_race": {
+     "ashfall_chaos": true,
+     "ashfall_mechanicus": false,
+     "ashfall_necrons": true,
+     "ashfall_orks": true,
+     "ashfall_tyranids": true
+    },
+    "battle_light_source": "424",
+    "caravan_image": 270,
+    "carve": false,
+    "center_id": "70",
+    "inside_hill": true,
+    "max_radius": 30,
+    "non_carvables": [
+     "8",
+     "738",
+     "10",
+     "6"
+    ],
+    "road": true,
+    "stairs": 3,
+    "stairs_down": "419",
+    "stairs_up": "420",
+    "start_spawn_rate": 0.35,
+    "war_causes": [
+     "ride_for_wealth"
+    ],
+    "z_level_growth": -1
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_mechanicus_crest_0",
+     "image": 20
+    },
+    {
+     "id": "ashfall_mechanicus_crest_1",
+     "image": 21
+    },
+    {
+     "id": "ashfall_mechanicus_crest_2",
+     "image": 22
+    },
+    {
+     "id": "ashfall_mechanicus_crest_3",
+     "image": 23
+    },
+    {
+     "id": "ashfall_mechanicus_crest_4",
+     "image": 24
+    },
+    {
+     "id": "ashfall_mechanicus_crest_5",
+     "image": 25
+    }
+   ],
+   "statistics": {
+    "endurance": 2,
+    "intelligence": 1,
+    "willpower": 2
+   },
+   "tags": [
+    "6",
+    "9",
+    "32"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 60,
+    "child": 10,
+    "elder": 80
+   },
+   "base_entities": {
+    "adult": "ashfall_orks_adult",
+    "adventurer": "ashfall_orks_adventurer",
+    "child": "ashfall_orks_child",
+    "leader": "ashfall_orks_leader",
+    "rebel": "ashfall_orks_rebel",
+    "recruit": "ashfall_orks_recruit"
+   },
+   "crimes": {
+    "assault": 5,
+    "murder": 5,
+    "robbery": 200,
+    "stealing": 200
+   },
+   "description": "Ashfall's Orks multiply in the scrap wastes, paint their war machines skull-white and wait for a bad moon to call the Waaagh!. Endurance +2, Strength +2.",
+   "forbidden_actions": [
+    "6",
+    "10"
+   ],
+   "id": "ashfall_orks",
+   "image": 7,
+   "items": [],
+   "name": "Ork",
+   "names": {
+    "female": "npc/names/ashfall_orks_orc_female.txt",
+    "male": "npc/names/ashfall_orks_orc_male.txt",
+    "settlements": "npc/settlements/ashfall_orks_orc_settlements.json",
+    "states": "npc/states/ashfall_orks_orc.json",
+    "surnames": "npc/surnames/ashfall_orks_orc.json"
+   },
+   "orphan_surname": "da Ashfall",
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": true,
+    "aggression_per_race": {
+     "ashfall_orks": false
+    },
+    "battle_light_source": "424",
+    "caravan_image": 304,
+    "center_id": "364",
+    "start_spawn_rate": 0.8,
+    "war_causes": [
+     "conquest",
+     "ride_for_wealth"
+    ]
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_orks_crest_0",
+     "image": 90
+    },
+    {
+     "id": "ashfall_orks_crest_1",
+     "image": 91
+    },
+    {
+     "id": "ashfall_orks_crest_2",
+     "image": 92
+    },
+    {
+     "id": "ashfall_orks_crest_3",
+     "image": 93
+    },
+    {
+     "id": "ashfall_orks_crest_4",
+     "image": 94
+    }
+   ],
+   "statistics": {
+    "endurance": 2,
+    "strength": 2
+   },
+   "tags": [
+    "9",
+    "12",
+    "26"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 300,
+    "child": 20,
+    "elder": 500
+   },
+   "base_entities": {
+    "adult": "ashfall_aeldari_adult",
+    "adventurer": "ashfall_aeldari_adventurer",
+    "child": "ashfall_aeldari_child",
+    "leader": "ashfall_aeldari_leader",
+    "rebel": "ashfall_aeldari_rebel",
+    "recruit": "ashfall_aeldari_recruit"
+   },
+   "crimes": {
+    "forbidden": -1
+   },
+   "description": "A splinter Craftworld drifted too close to Ashfall when the storm closed. Its kin watch the webway gates and prune the timeline with surgical cruelty. Dexterity +2, Intelligence +2.",
+   "forbidden_actions": [
+    "1"
+   ],
+   "id": "ashfall_aeldari",
+   "image": 41,
+   "items": [],
+   "name": "Aeldari",
+   "names": {
+    "female": "npc/names/ashfall_aeldari_elf_female.txt",
+    "male": "npc/names/ashfall_aeldari_elf_male.txt",
+    "settlements": "npc/settlements/ashfall_aeldari_elf_settlements.json",
+    "states": "npc/states/ashfall_aeldari_elf.json",
+    "surnames": "npc/surnames/ashfall_aeldari_elf.json"
+   },
+   "orphan_surname": "of the Webway",
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": false,
+    "aggression_per_race": {
+     "ashfall_aeldari": false,
+     "ashfall_chaos": true,
+     "ashfall_necrons": true,
+     "ashfall_orks": true,
+     "ashfall_tyranids": true
+    },
+    "area_background_id": "68",
+    "battle_light_source": "424",
+    "caravan_image": 269,
+    "carvables": [
+     "3013"
+    ],
+    "carve": false,
+    "center_id": "56",
+    "road": false,
+    "stairs": 3,
+    "stairs_down": "14",
+    "stairs_up": "13",
+    "start_spawn_rate": 0.25,
+    "war_causes": [
+     "conquest"
+    ],
+    "z_level_growth": 1
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_aeldari_crest_0",
+     "image": 10
+    },
+    {
+     "id": "ashfall_aeldari_crest_1",
+     "image": 11
+    },
+    {
+     "id": "ashfall_aeldari_crest_2",
+     "image": 12
+    },
+    {
+     "id": "ashfall_aeldari_crest_3",
+     "image": 13
+    },
+    {
+     "id": "ashfall_aeldari_crest_4",
+     "image": 14
+    },
+    {
+     "id": "ashfall_aeldari_crest_5",
+     "image": 15
+    }
+   ],
+   "statistics": {
+    "dexterity": 2,
+    "intelligence": 2
+   },
+   "tags": [
+    "7",
+    "9"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 10000,
+    "child": 0,
+    "elder": 10000
+   },
+   "base_entities": {
+    "adult": "ashfall_necrons_adult",
+    "adventurer": "ashfall_necrons_adventurer",
+    "child": "ashfall_necrons_child",
+    "leader": "ashfall_necrons_leader",
+    "rebel": "ashfall_necrons_rebel",
+    "recruit": "ashfall_necrons_recruit"
+   },
+   "crimes": {
+    "assault": 100,
+    "robbery": 200,
+    "stealing": 200
+   },
+   "description": "Ancient machines of living metal sleeping beneath Ashfall's deserts. When the tomb wakes, the harvest begins and the galaxy is presumed absent. Undead: healed by death, immune to fear.",
+   "forbidden_actions": [
+    "5",
+    "9",
+    "15"
+   ],
+   "id": "ashfall_necrons",
+   "image": 15,
+   "items": [],
+   "name": "Necron",
+   "names": {
+    "female": "npc/names/ashfall_necrons_skeleton.txt",
+    "male": "npc/names/ashfall_necrons_skeleton.txt",
+    "settlements": "npc/settlements/ashfall_necrons_skeleton_settlements.json",
+    "states": "npc/states/ashfall_necrons_skeleton.json",
+    "surnames": "npc/surnames/ashfall_necrons_skeleton.json"
+   },
+   "orphan_surname": "the Silent",
+   "passives": [
+    "core_2_disable_consumption"
+   ],
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": true,
+    "aggression_per_race": {
+     "ashfall_necrons": false
+    },
+    "birth_cost": {
+     "amount": 1,
+     "resource": "core_2_Soul_Piece"
+    },
+    "buyout": false,
+    "caravan_image": 304,
+    "center_id": "473",
+    "collapse_on_leader_death": true,
+    "disabled_trading": true,
+    "max": 1,
+    "migration": false,
+    "offensive_army_when_conquered": true,
+    "single_family": true,
+    "start_spawn_rate": 0.5,
+    "war_causes": [
+     "soul_harvest"
+    ]
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_necrons_crest_0",
+     "image": 130
+    },
+    {
+     "id": "ashfall_necrons_crest_1",
+     "image": 131
+    },
+    {
+     "id": "ashfall_necrons_crest_2",
+     "image": 132
+    },
+    {
+     "id": "ashfall_necrons_crest_3",
+     "image": 133
+    },
+    {
+     "id": "ashfall_necrons_crest_4",
+     "image": 134
+    }
+   ],
+   "tags": [
+    "20",
+    "4"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 120,
+    "child": 20,
+    "elder": 200
+   },
+   "base_entities": {
+    "adult": "ashfall_votann_adult",
+    "adventurer": "ashfall_votann_adventurer",
+    "child": "ashfall_votann_child",
+    "leader": "ashfall_votann_leader",
+    "rebel": "ashfall_votann_rebel",
+    "recruit": "ashfall_votann_recruit"
+   },
+   "crimes": {
+    "forbidden": 50,
+    "murder": -1
+   },
+   "description": "The Leagues of Votann cloned miners who hold Ashfall's richest seams and answer only to their Ancestors. Stone, grudges and very good rifles. Endurance +2, Willpower +2.",
+   "forbidden_actions": [
+    "5",
+    "6",
+    "10"
+   ],
+   "id": "ashfall_votann",
+   "image": 2,
+   "items": [],
+   "name": "Kin (Votann)",
+   "names": {
+    "female": "npc/names/ashfall_votann_dwarf_female.txt",
+    "male": "npc/names/ashfall_votann_dwarf_male.txt",
+    "settlements": "npc/settlements/ashfall_votann_dwarf_settlements.json",
+    "states": "npc/states/ashfall_votann_dwarf.json",
+    "surnames": "npc/surnames/ashfall_votann_dwarf.json"
+   },
+   "orphan_surname": "Kinborn",
+   "passives": [
+    "core_2_infravision"
+   ],
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": false,
+    "aggression_per_race": {
+     "ashfall_chaos": true,
+     "ashfall_orks": true,
+     "ashfall_tyranids": true,
+     "ashfall_votann": false
+    },
+    "battle_light_source": "424",
+    "caravan_image": 270,
+    "carve": false,
+    "center_id": "70",
+    "inside_hill": true,
+    "max_radius": 30,
+    "non_carvables": [
+     "8",
+     "738",
+     "10",
+     "6"
+    ],
+    "road": true,
+    "stairs": 3,
+    "stairs_down": "419",
+    "stairs_up": "420",
+    "start_spawn_rate": 0.35,
+    "war_causes": [
+     "ride_for_wealth"
+    ],
+    "z_level_growth": -1
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_votann_crest_0",
+     "image": 20
+    },
+    {
+     "id": "ashfall_votann_crest_1",
+     "image": 21
+    },
+    {
+     "id": "ashfall_votann_crest_2",
+     "image": 22
+    },
+    {
+     "id": "ashfall_votann_crest_3",
+     "image": 23
+    },
+    {
+     "id": "ashfall_votann_crest_4",
+     "image": 24
+    },
+    {
+     "id": "ashfall_votann_crest_5",
+     "image": 25
+    }
+   ],
+   "statistics": {
+    "endurance": 2,
+    "willpower": 2
+   },
+   "tags": [
+    "6",
+    "9"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 10000,
+    "child": 0,
+    "elder": 10000
+   },
+   "base_entities": {
+    "adult": "ashfall_genestealer_adult",
+    "adventurer": "ashfall_genestealer_adventurer",
+    "child": "ashfall_genestealer_child",
+    "leader": "ashfall_genestealer_leader",
+    "rebel": "ashfall_genestealer_rebel",
+    "recruit": "ashfall_genestealer_recruit"
+   },
+   "crimes": {
+    "assault": 100,
+    "robbery": 200,
+    "stealing": 200
+   },
+   "description": "A mining cult that worships the Star Children and infects Ashfall block by block. The Patriarch dreams of the Day of Ascension while the Imperium dithers. Undead by the hunger of the hive, mutant by birth.",
+   "forbidden_actions": [
+    "5",
+    "9",
+    "15"
+   ],
+   "id": "ashfall_genestealer",
+   "image": 15,
+   "items": [],
+   "name": "Genestealer Hybrid",
+   "names": {
+    "female": "npc/names/ashfall_genestealer_vampire_female.txt",
+    "male": "npc/names/ashfall_genestealer_vampire_male.txt",
+    "settlements": "npc/settlements/ashfall_genestealer_vampire_settlements.json",
+    "states": "npc/states/ashfall_genestealer_vampire.json",
+    "surnames": "npc/surnames/ashfall_genestealer_vampire.json"
+   },
+   "orphan_surname": "the Fourth Chalice",
+   "passives": [
+    "core_2_vampiric_bloodlust",
+    "core_2_infravision"
+   ],
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": false,
+    "aggression_per_race": {
+     "ashfall_genestealer": false
+    },
+    "birth_cost": {
+     "amount": 1,
+     "resource": "core_2_Vampire_Blood"
+    },
+    "buyout": false,
+    "caravan_image": 134,
+    "center_id": "512",
+    "collapse_on_leader_death": false,
+    "disabled_trading": false,
+    "max": 1,
+    "migration": false,
+    "single_family": true,
+    "start_spawn_rate": 0.45,
+    "war_causes": [
+     "conquest"
+    ]
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_genestealer_crest_0",
+     "image": 140
+    },
+    {
+     "id": "ashfall_genestealer_crest_1",
+     "image": 141
+    },
+    {
+     "id": "ashfall_genestealer_crest_2",
+     "image": 142
+    },
+    {
+     "id": "ashfall_genestealer_crest_3",
+     "image": 143
+    },
+    {
+     "id": "ashfall_genestealer_crest_4",
+     "image": 144
+    }
+   ],
+   "statistics": {
+    "endurance": 2,
+    "health_regen_tick": 7.0,
+    "intelligence": 1,
+    "strength": 1
+   },
+   "tags": [
+    "23",
+    "38",
+    "4",
+    "17"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 50,
+    "child": 14,
+    "elder": 70
+   },
+   "base_entities": {
+    "adult": "ashfall_chaos_adult",
+    "adventurer": "ashfall_chaos_adventurer",
+    "child": "ashfall_chaos_child",
+    "leader": "ashfall_chaos_leader",
+    "rebel": "ashfall_chaos_rebel",
+    "recruit": "ashfall_chaos_recruit"
+   },
+   "description": "Ashfall's governor sold the planet to the Dark Gods for one more decade of life. His renegade regiments now tithe in blood and souls. Strength +3, Willpower +3.",
+   "forbidden_actions": [
+    "6",
+    "10"
+   ],
+   "id": "ashfall_chaos",
+   "image": 4,
+   "items": [],
+   "name": "Chaos Renegade",
+   "names": {
+    "female": "npc/names/ashfall_chaos_human_female.txt",
+    "male": "npc/names/ashfall_chaos_human_male.txt",
+    "settlements": "npc/settlements/ashfall_chaos_human_settlements.json",
+    "states": "npc/states/ashfall_chaos_human.json",
+    "surnames": "npc/surnames/ashfall_chaos_human.json"
+   },
+   "orphan_surname": "the Marked",
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": true,
+    "aggression_per_race": {
+     "ashfall_chaos": false,
+     "ashfall_genestealer": false
+    },
+    "battle_light_source": "424",
+    "building_sign": "256",
+    "caravan_image": 268,
+    "center_id": "40",
+    "start_spawn_rate": 0.5,
+    "war_causes": [
+     "conquest",
+     "soul_harvest"
+    ]
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_chaos_crest_0",
+     "image": 1
+    },
+    {
+     "id": "ashfall_chaos_crest_1",
+     "image": 2
+    },
+    {
+     "id": "ashfall_chaos_crest_2",
+     "image": 3
+    },
+    {
+     "id": "ashfall_chaos_crest_3",
+     "image": 4
+    },
+    {
+     "id": "ashfall_chaos_crest_4",
+     "image": 5
+    }
+   ],
+   "statistics": {
+    "dexterity": 1,
+    "endurance": 1,
+    "intelligence": 1,
+    "strength": 2,
+    "willpower": 2
+   },
+   "tags": [
+    "1",
+    "9",
+    "17"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 50,
+    "child": 14,
+    "elder": 70
+   },
+   "base_entities": {
+    "adult": "ashfall_tau_adult",
+    "adventurer": "ashfall_tau_adventurer",
+    "child": "ashfall_tau_child",
+    "leader": "ashfall_tau_leader",
+    "rebel": "ashfall_tau_rebel",
+    "recruit": "ashfall_tau_recruit"
+   },
+   "description": "A colony fleet of the T'au Empire, stranded when the warp storm closed. The Ethereals preach the Greater Good; the Fire Caste keeps its pulse rifles oiled. Intelligence +2, Dexterity +2.",
+   "forbidden_actions": [
+    "6",
+    "10"
+   ],
+   "id": "ashfall_tau",
+   "image": 4,
+   "items": [],
+   "name": "Tau",
+   "names": {
+    "female": "npc/names/ashfall_tau_human_female.txt",
+    "male": "npc/names/ashfall_tau_human_male.txt",
+    "settlements": "npc/settlements/ashfall_tau_human_settlements.json",
+    "states": "npc/states/ashfall_tau_human.json",
+    "surnames": "npc/surnames/ashfall_tau_human.json"
+   },
+   "orphan_surname": "of the Greater Good",
+   "playable": true,
+   "recipes": [],
+   "settlement": {
+    "aggression_default": false,
+    "aggression_per_race": {
+     "ashfall_chaos": true,
+     "ashfall_necrons": true,
+     "ashfall_orks": true,
+     "ashfall_tau": false,
+     "ashfall_tyranids": true
+    },
+    "battle_light_source": "424",
+    "building_sign": "256",
+    "caravan_image": 268,
+    "center_id": "40",
+    "start_spawn_rate": 0.3,
+    "war_causes": [
+     "conquest"
+    ]
+   },
+   "state_crests": [
+    {
+     "id": "ashfall_tau_crest_0",
+     "image": 1
+    },
+    {
+     "id": "ashfall_tau_crest_1",
+     "image": 2
+    },
+    {
+     "id": "ashfall_tau_crest_2",
+     "image": 3
+    },
+    {
+     "id": "ashfall_tau_crest_3",
+     "image": 4
+    },
+    {
+     "id": "ashfall_tau_crest_4",
+     "image": 5
+    }
+   ],
+   "statistics": {
+    "dexterity": 2,
+    "endurance": 1,
+    "intelligence": 2,
+    "strength": 1,
+    "willpower": 1
+   },
+   "tags": [
+    "1",
+    "9"
+   ]
+  },
+  {
+   "ages": {
+    "adult": 5,
+    "child": 1,
+    "elder": 10
+   },
+   "base_entities": {
+    "adult": "ashfall_tyranids_adult",
+    "adventurer": "ashfall_tyranids_adventurer",
+    "child": "ashfall_tyranids_child",
+    "leader": "ashfall_tyranids_leader",
+    "rebel": "ashfall_tyranids_rebel",
+    "recruit": "ashfall_tyranids_recruit"
+   },
+   "description": "The ravening shadow. Bioforms adapted from Ashfall's own predators by the Hive Mind's hunger: fast, countless and hungry. Strength +5, Endurance +5, Dexterity +2. No cities survive them.",
+   "id": "ashfall_tyranids",
+   "items": [],
+   "name": "Tyranid",
+   "names": {
+    "female": "npc/names/ashfall_tyranids_gnoll.txt",
+    "male": "npc/names/ashfall_tyranids_gnoll.txt",
+    "settlements": "npc/settlements/ashfall_tyranids_gnoll_settlements.json",
+    "states": "npc/states/ashfall_tyranids_gnoll.json",
+    "surnames": "npc/surnames/ashfall_tyranids_gnoll.json"
+   },
+   "orphan_surname": "the Swarm",
+   "playable": true,
+   "recipes": [],
+   "tags": [
+    "9",
+    "18"
+   ]
+  }
+ ]
+}

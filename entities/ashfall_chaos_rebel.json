@@ -1,0 +1,141 @@
+{
+ "artificial_intelligence": {
+  "allies": [
+   "1",
+   "9",
+   "17"
+  ],
+  "allow_production": [],
+  "behaviors": [],
+  "enemies": []
+ },
+ "components": [
+  "actor",
+  "artificial_intelligence",
+  "collidable",
+  "consumer",
+  "dialogues",
+  "equipment",
+  "experience_gainer",
+  "fighter",
+  "glyph",
+  "health",
+  "humanoid",
+  "minimap_pixel",
+  "moveable",
+  "name",
+  "persona",
+  "position_2d",
+  "sight",
+  "stamina",
+  "statistics",
+  "tags"
+ ],
+ "corpse": "25",
+ "description": "Chaos Renegade of Ashfall Prime (Ashfall Requiem).",
+ "dialogues": [
+  "987"
+ ],
+ "equipment": {
+  "legs_cloth": [
+   {
+    "chance": 1.0,
+    "id": "298",
+    "name": "Pants",
+    "stack": 1
+   }
+  ],
+  "right_hand": [
+   {
+    "chance": 1.0,
+    "id": "96",
+    "name": "Spear",
+    "stack": 1
+   }
+  ],
+  "torso_armor": [
+   {
+    "chance": 1.0,
+    "id": "165",
+    "name": "Leather Armor",
+    "stack": 1
+   }
+  ]
+ },
+ "experience_gainer": {
+  "exp": 10,
+  "level": 2
+ },
+ "fighter": {
+  "attackNames": null
+ },
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     190,
+     50,
+     50
+    ],
+    "delay": 0,
+    "index": 208
+   }
+  ],
+  "random_frame_start": false
+ },
+ "health": 158,
+ "humanoid": {
+  "race": "ashfall_chaos"
+ },
+ "id": "ashfall_chaos_rebel",
+ "minimap_pixel": [
+  190,
+  50,
+  50
+ ],
+ "moveable": {
+  "speed": 1.0
+ },
+ "name": "Chaos Renegade Rebel",
+ "persona": {
+  "occupation": "Rebel"
+ },
+ "sight": {
+  "ignore_infra_penalty": false,
+  "infravision": false,
+  "range": 10,
+  "threesixty": false
+ },
+ "stamina": {
+  "fatigue": 100,
+  "stamina": 100,
+  "stamina_regen": 0.0
+ },
+ "statistics": {
+  "dexterity": [
+   20,
+   25
+  ],
+  "endurance": [
+   30,
+   35
+  ],
+  "intelligence": [
+   9,
+   12
+  ],
+  "strength": [
+   22,
+   27
+  ],
+  "willpower": [
+   12,
+   15
+  ]
+ },
+ "tags": [
+  "1",
+  "9",
+  "17"
+ ]
+}

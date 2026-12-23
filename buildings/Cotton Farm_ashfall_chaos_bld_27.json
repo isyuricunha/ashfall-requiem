@@ -1,0 +1,40 @@
+{
+ "allow_player": true,
+ "group": "resources",
+ "id": "ashfall_chaos_bld_27",
+ "image": 24,
+ "min_area": 40,
+ "name": "Chaos Cotton Farm",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 47,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2002"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_chaos",
+ "required_entities": [
+  {
+   "count": 4,
+   "entities": [
+    "2014",
+    "3097"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 4
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_leatherworking"
+ ],
+ "id": "ashfall_necrons_bld_461",
+ "image": 348,
+ "max": 1,
+ "name": "Necron Leatherworker",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 12,
+ "produces": [],
+ "race": "ashfall_necrons",
+ "tier": 2,
+ "workers": [
+  1,
+  3
+ ]
+}

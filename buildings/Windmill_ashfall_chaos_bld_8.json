@@ -1,0 +1,59 @@
+{
+ "allow_player": true,
+ "group": "resources",
+ "id": "ashfall_chaos_bld_8",
+ "image": 6,
+ "max": 2,
+ "min_area": 20,
+ "name": "Chaos Windmill",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 46,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 20,
+     "id": "801"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 20,
+     "id": "800"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "daily": 20,
+     "id": "core_2_Barley_Flour"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 20,
+     "id": "3093"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_chaos",
+ "required_entities": [
+  {
+   "count": 1,
+   "entities": [
+    "799"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

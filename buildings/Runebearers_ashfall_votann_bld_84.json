@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_votann_bld_84",
+ "image": 69,
+ "max": 1,
+ "name": "Votann Runebearers",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 59,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 3,
+ "type": "military",
+ "workers": [
+  1,
+  6
+ ]
+}

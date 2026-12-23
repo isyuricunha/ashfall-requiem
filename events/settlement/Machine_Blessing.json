@@ -1,0 +1,58 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   20,
+   40
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "amount": [
+    2,
+    4
+   ],
+   "border_color": [
+    200,
+    120,
+    40
+   ],
+   "entity": "ashfall_mechanicus_recruit",
+   "group_type": "settlement",
+   "type": "spawn_group"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The priesthood blesses the manufactorum engines; every piston must sing before the tithe is met.",
+ "history_events": {
+  "begin": "Tech-priests consecrate the settlement's engines with chant and incense.",
+  "end": "The gathering disperses and the settlement returns to its grim routine."
+ },
+ "icon": 29,
+ "id": "ashfall_mechanicus_event",
+ "interactions": [],
+ "name": "Machine Blessing",
+ "rarity": "uncommon",
+ "restrict_races": [
+  "ashfall_mechanicus"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.01,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 30
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   },
+   {
+    "type": "min_unemployed",
+    "value": 1
+   }
+  ]
+ }
+}

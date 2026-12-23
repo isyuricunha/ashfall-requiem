@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_carpentry"
+ ],
+ "id": "ashfall_aeldari_bld_35",
+ "image": 70,
+ "max": 1,
+ "name": "Aeldari Luthier",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 42,
+ "produces": [],
+ "race": "ashfall_aeldari",
+ "tier": 3,
+ "workers": [
+  1,
+  1
+ ]
+}

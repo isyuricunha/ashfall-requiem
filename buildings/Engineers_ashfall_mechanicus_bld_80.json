@@ -1,0 +1,44 @@
+{
+ "allow_player": true,
+ "enables": [
+  "core_2_construction"
+ ],
+ "group": "crafters",
+ "id": "ashfall_mechanicus_bld_80",
+ "image": 64,
+ "max": 1,
+ "min_area": 20,
+ "name": "Forge Engineers",
+ "occupation": "ashfall_mechanicus_adult",
+ "occupation_image": 22,
+ "produces": [],
+ "race": "ashfall_mechanicus",
+ "required_entities": [
+  {
+   "count": 1,
+   "entities": [
+    "150",
+    "2254",
+    "core_2_Mush_Anvil"
+   ]
+  },
+  {
+   "count": 1,
+   "entities": [
+    "155",
+    "2470",
+    "2255",
+    "2411"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

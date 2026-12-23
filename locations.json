@@ -1,0 +1,1027 @@
+{
+ "cultures": [
+  {
+   "id": "ashfall_imperium",
+   "name": "imperial"
+  },
+  {
+   "id": "ashfall_mechanicus",
+   "name": "mechanicus"
+  },
+  {
+   "id": "ashfall_orks",
+   "name": "ork"
+  },
+  {
+   "id": "ashfall_aeldari",
+   "name": "aeldari"
+  },
+  {
+   "id": "ashfall_necrons",
+   "name": "necron"
+  },
+  {
+   "id": "ashfall_votann",
+   "name": "votann"
+  },
+  {
+   "id": "ashfall_genestealer",
+   "name": "genestealer"
+  },
+  {
+   "id": "ashfall_chaos",
+   "name": "chaos"
+  },
+  {
+   "id": "ashfall_tau",
+   "name": "tau"
+  }
+ ],
+ "settlements": [
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_imperium",
+   "full_name": "Ruins of {}",
+   "image": 143,
+   "level": 0,
+   "min_population": 0,
+   "name": "Hive Ruins"
+  },
+  {
+   "biomes": [
+    "grasslands"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_imperium",
+   "full_name": "{} Frontier",
+   "image": 140,
+   "level": 1,
+   "min_population": 0,
+   "name": "Frontier Settlement"
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_imperium",
+   "full_name": "{}",
+   "image": 141,
+   "level": 2,
+   "min_population": 100,
+   "name": "Governorial Town"
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_imperium",
+   "full_name": "{} Hive",
+   "image": 142,
+   "level": 3,
+   "min_population": 200,
+   "name": "Hive City"
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_mechanicus",
+   "full_name": "Ruins of {}",
+   "image": 183,
+   "level": 0,
+   "min_population": 0,
+   "name": "Forge Ruins"
+  },
+  {
+   "biomes": [
+    "mountain",
+    "high_mountain"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_mechanicus",
+   "full_name": "{} Forge",
+   "image": 180,
+   "level": 1,
+   "min_population": 0,
+   "name": "Forge Shrine"
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_mechanicus",
+   "full_name": "{} Manufactorum",
+   "image": 181,
+   "level": 2,
+   "min_population": 50,
+   "name": "Manufactorum"
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_mechanicus",
+   "full_name": "{} Prime",
+   "image": 182,
+   "level": 3,
+   "min_population": 150,
+   "name": "Forge World Enclave"
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_orks",
+   "full_name": "{} Ruins",
+   "image": 303,
+   "level": 0,
+   "min_population": 0,
+   "name": "Scrap Ruins",
+   "natural_resources": []
+  },
+  {
+   "biomes": [
+    "low_mountain"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_orks",
+   "full_name": "{} Camp",
+   "image": 300,
+   "level": 1,
+   "min_population": 0,
+   "name": "Warboss Camp",
+   "natural_resources": []
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_orks",
+   "full_name": "{} Fortress",
+   "image": 301,
+   "level": 2,
+   "min_population": 50,
+   "name": "Fortress",
+   "natural_resources": []
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_orks",
+   "full_name": "{} Citadel",
+   "image": 302,
+   "level": 3,
+   "min_population": 100,
+   "name": "Waaagh! Citadel",
+   "natural_resources": []
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_aeldari",
+   "full_name": "Ruins of {}",
+   "image": 152,
+   "level": 0,
+   "min_population": 0,
+   "name": "Broken Webway Gate"
+  },
+  {
+   "biomes": [
+    "forest"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_aeldari",
+   "full_name": "{} Watch",
+   "image": 149,
+   "level": 1,
+   "min_population": 0,
+   "name": "Watchpost",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "325"
+    }
+   ]
+  },
+  {
+   "buildings": [],
+   "cost": 75000,
+   "culture": "ashfall_aeldari",
+   "full_name": "Shrine of {}",
+   "image": 150,
+   "level": 2,
+   "min_population": 50,
+   "name": "Craftworld Shrine",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "325"
+    }
+   ]
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_aeldari",
+   "full_name": "{}",
+   "image": 151,
+   "level": 3,
+   "min_population": 100,
+   "name": "Craftworld Heart",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "325"
+    }
+   ]
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_necrons",
+   "full_name": "Tomb of {}",
+   "image": 333,
+   "level": 0,
+   "min_population": 0,
+   "name": "Silent Tomb"
+  },
+  {
+   "biomes": [
+    "snow"
+   ],
+   "buildings": [
+    "475"
+   ],
+   "cost": 10000,
+   "culture": "ashfall_necrons",
+   "full_name": "{} Outpost",
+   "image": 330,
+   "level": 1,
+   "min_population": 0,
+   "name": "Tomb Outpost",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "core_2_Soul_Piece"
+    },
+    {
+     "chance": 1.0,
+     "entity": "core_2_Fossil_Wood"
+    },
+    {
+     "chance": 1.0,
+     "entity": "core_2_Chromium_Ore"
+    }
+   ]
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_necrons",
+   "full_name": "Necropolis of {}",
+   "image": 331,
+   "level": 2,
+   "min_population": 75,
+   "name": "Necropolis"
+  },
+  {
+   "buildings": [],
+   "cost": 200000,
+   "culture": "ashfall_necrons",
+   "full_name": "{} Crown",
+   "image": 332,
+   "level": 3,
+   "min_population": 200,
+   "name": "Crownworld"
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_votann",
+   "full_name": "Ruins of {}",
+   "image": 183,
+   "level": 0,
+   "min_population": 0,
+   "name": "Abandoned Hold"
+  },
+  {
+   "biomes": [
+    "mountain",
+    "high_mountain"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_votann",
+   "full_name": "{} Hold",
+   "image": 180,
+   "level": 1,
+   "min_population": 0,
+   "name": "Kin Hold"
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_votann",
+   "full_name": "{} Exchange",
+   "image": 181,
+   "level": 2,
+   "min_population": 50,
+   "name": "Trade Keep"
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_votann",
+   "full_name": "{} Ancestral",
+   "image": 182,
+   "level": 3,
+   "min_population": 150,
+   "name": "Great Hold"
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_genestealer",
+   "full_name": "Ruins of {}",
+   "image": 134,
+   "level": 0,
+   "min_population": 0,
+   "name": "Empty Hive Level",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "35"
+    }
+   ]
+  },
+  {
+   "biomes": [
+    "grasslands"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_genestealer",
+   "full_name": "{} Block",
+   "image": 131,
+   "level": 1,
+   "min_population": 0,
+   "name": "Infested Block",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "35"
+    }
+   ]
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_genestealer",
+   "full_name": "{} Ascendant",
+   "image": 132,
+   "level": 2,
+   "min_population": 50,
+   "name": "Cult Stronghold",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "35"
+    }
+   ]
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_genestealer",
+   "full_name": "Throne of {}",
+   "image": 133,
+   "level": 3,
+   "min_population": 150,
+   "name": "Patriarch Throne",
+   "natural_resources": [
+    {
+     "chance": 1.0,
+     "entity": "35"
+    }
+   ]
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_chaos",
+   "full_name": "Ruins of {}",
+   "image": 143,
+   "level": 0,
+   "min_population": 0,
+   "name": "Burned Chapel"
+  },
+  {
+   "biomes": [
+    "grasslands"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_chaos",
+   "full_name": "{} Camp",
+   "image": 140,
+   "level": 1,
+   "min_population": 0,
+   "name": "Renegade Camp"
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_chaos",
+   "full_name": "{} Slaughterhold",
+   "image": 141,
+   "level": 2,
+   "min_population": 100,
+   "name": "Warband Stronghold"
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_chaos",
+   "full_name": "{} Throne",
+   "image": 142,
+   "level": 3,
+   "min_population": 200,
+   "name": "Daemonic Citadel"
+  },
+  {
+   "buildings": [],
+   "cost": 0,
+   "culture": "ashfall_tau",
+   "full_name": "Ruins of {}",
+   "image": 143,
+   "level": 0,
+   "min_population": 0,
+   "name": "Burned Colony"
+  },
+  {
+   "biomes": [
+    "grasslands"
+   ],
+   "buildings": [],
+   "cost": 10000,
+   "culture": "ashfall_tau",
+   "full_name": "{} Colony",
+   "image": 140,
+   "level": 1,
+   "min_population": 0,
+   "name": "Tau Colony"
+  },
+  {
+   "buildings": [],
+   "cost": 100000,
+   "culture": "ashfall_tau",
+   "full_name": "{} Sept",
+   "image": 141,
+   "level": 2,
+   "min_population": 100,
+   "name": "Sept Outpost"
+  },
+  {
+   "buildings": [],
+   "cost": 1000000,
+   "culture": "ashfall_tau",
+   "full_name": "{} Enclave",
+   "image": 142,
+   "level": 3,
+   "min_population": 200,
+   "name": "Tau Enclave Capital"
+  }
+ ],
+ "special": [
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "grasslands"
+   ],
+   "difficulty": 2,
+   "id": "ashfall_imperium_special_0",
+   "image": 148,
+   "name": "Imperial Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Imperial Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_imperium_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_imperium_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 2,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "mountain",
+    "high_mountain"
+   ],
+   "difficulty": 3,
+   "id": "ashfall_mechanicus_special_0",
+   "image": 180,
+   "name": "Mechanicus Adept Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Mechanicus Adept Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_mechanicus_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_mechanicus_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "low_mountain",
+    "grasslands"
+   ],
+   "difficulty": 2,
+   "id": "ashfall_orks_special_0",
+   "image": 300,
+   "name": "Ork Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Ork Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_orks_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_orks_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 2,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "forest"
+   ],
+   "difficulty": 4,
+   "id": "ashfall_aeldari_special_0",
+   "image": 149,
+   "name": "Aeldari Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Aeldari Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_aeldari_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_aeldari_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "desert",
+    "mountain"
+   ],
+   "difficulty": 5,
+   "id": "ashfall_necrons_special_0",
+   "image": 154,
+   "name": "Necron Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Necron Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_necrons_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_necrons_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 2,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "mountain",
+    "high_mountain",
+    "hills"
+   ],
+   "difficulty": 3,
+   "id": "ashfall_votann_special_0",
+   "image": 183,
+   "name": "Kin (Votann) Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Kin (Votann) Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_votann_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_votann_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "grasslands",
+    "swamp"
+   ],
+   "difficulty": 3,
+   "id": "ashfall_genestealer_special_0",
+   "image": 185,
+   "name": "Genestealer Hybrid Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Genestealer Hybrid Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_genestealer_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_genestealer_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "desert",
+    "forest",
+    "swamp"
+   ],
+   "difficulty": 4,
+   "id": "ashfall_chaos_special_0",
+   "image": 303,
+   "name": "Chaos Renegade Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Chaos Renegade Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_chaos_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_chaos_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 2,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "grasslands",
+    "savanna",
+    "desert"
+   ],
+   "difficulty": 2,
+   "id": "ashfall_tau_special_0",
+   "image": 173,
+   "name": "Tau Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Tau Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        4,
+        8
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_tau_recruit"
+       ]
+      },
+      {
+       "amount": [
+        1,
+        2
+       ],
+       "chance": 0.5,
+       "entities": [
+        "ashfall_tau_leader"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 4,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "forest",
+    "swamp",
+    "grasslands"
+   ],
+   "difficulty": 6,
+   "id": "ashfall_tyranids_special_0",
+   "image": 185,
+   "name": "Tyranid Enclave — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Tyranid Landing",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 500
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        5,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_tyranids_swarm_0"
+       ]
+      },
+      {
+       "amount": [
+        5,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_tyranids_swarm_1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

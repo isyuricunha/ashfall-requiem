@@ -1,0 +1,16 @@
+{
+ "enables": [
+  "core_2_necromancy"
+ ],
+ "id": "ashfall_necrons_bld_475",
+ "image": 360,
+ "max": 1,
+ "name": "Necron Necrotyrant Palace",
+ "occupation": "ashfall_necrons_adult",
+ "produces": [],
+ "race": "ashfall_necrons",
+ "workers": [
+  0,
+  0
+ ]
+}

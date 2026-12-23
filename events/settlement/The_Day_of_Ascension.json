@@ -1,0 +1,58 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   20,
+   40
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "amount": [
+    2,
+    4
+   ],
+   "border_color": [
+    170,
+    80,
+    160
+   ],
+   "entity": "ashfall_genestealer_recruit",
+   "group_type": "settlement",
+   "type": "spawn_group"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "Bells ring for the Star Children beneath the floor plates. The whole block rises as one.",
+ "history_events": {
+  "begin": "The cult reveals itself and seizes the streets.",
+  "end": "The gathering disperses and the settlement returns to its grim routine."
+ },
+ "icon": 29,
+ "id": "ashfall_genestealer_event",
+ "interactions": [],
+ "name": "The Day of Ascension",
+ "rarity": "uncommon",
+ "restrict_races": [
+  "ashfall_genestealer"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.01,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 30
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   },
+   {
+    "type": "min_unemployed",
+    "value": 1
+   }
+  ]
+ }
+}

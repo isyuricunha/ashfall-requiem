@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_votann_bld_82",
+ "image": 60,
+ "max": 2,
+ "name": "Votann Guardians",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 20,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  6
+ ]
+}

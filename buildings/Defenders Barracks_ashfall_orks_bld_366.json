@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_orks_bld_366",
+ "image": 155,
+ "max": 1,
+ "name": "Ork Defenders Barracks",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 20,
+ "produces": [],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  10
+ ]
+}

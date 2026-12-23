@@ -1,0 +1,68 @@
+{
+ "allow_player": true,
+ "group": "producers",
+ "id": "ashfall_aeldari_bld_86",
+ "image": 50,
+ "max": 2,
+ "min_area": 20,
+ "name": "Aeldari Winery",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 31,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2296"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 2,
+     "id": "811"
+    },
+    {
+     "amount": 1,
+     "id": "832"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2296"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 6,
+     "id": "812"
+    },
+    {
+     "amount": 1,
+     "id": "832"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "required_entities": [
+  {
+   "count": 1,
+   "entities": [
+    "928",
+    "2408"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

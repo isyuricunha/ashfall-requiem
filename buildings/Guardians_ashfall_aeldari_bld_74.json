@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_aeldari_bld_74",
+ "image": 57,
+ "max": 2,
+ "name": "Aeldari Guardians",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 21,
+ "produces": [],
+ "race": "ashfall_aeldari",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  6
+ ]
+}

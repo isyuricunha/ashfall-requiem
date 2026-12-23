@@ -1,0 +1,58 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   20,
+   40
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "amount": [
+    2,
+    4
+   ],
+   "border_color": [
+    120,
+    200,
+    220
+   ],
+   "entity": "ashfall_aeldari_recruit",
+   "group_type": "settlement",
+   "type": "spawn_group"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The Farseer has dreamed of fire coming to Ashfall. Her kin take up their spears.",
+ "history_events": {
+  "begin": "An Aeldari seer rallies defenders in the settlement.",
+  "end": "The gathering disperses and the settlement returns to its grim routine."
+ },
+ "icon": 29,
+ "id": "ashfall_aeldari_event",
+ "interactions": [],
+ "name": "The Seer Wakes",
+ "rarity": "uncommon",
+ "restrict_races": [
+  "ashfall_aeldari"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.01,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 30
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   },
+   {
+    "type": "min_unemployed",
+    "value": 1
+   }
+  ]
+ }
+}

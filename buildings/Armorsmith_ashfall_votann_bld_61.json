@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_armorsmith"
+ ],
+ "id": "ashfall_votann_bld_61",
+ "image": 176,
+ "max": 2,
+ "name": "Votann Armorsmith",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 7,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

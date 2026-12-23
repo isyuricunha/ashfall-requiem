@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_necrons_bld_465",
+ "image": 352,
+ "name": "Necron Forager",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 17,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 0.25,
+     "id": "core_2_Frozen_Herbs"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_necrons",
+ "tier": 3,
+ "workers": [
+  1,
+  3
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "allow_player": true,
+ "group": "producers",
+ "id": "ashfall_chaos_bld_37",
+ "image": 33,
+ "max": 1,
+ "min_area": 20,
+ "name": "Chaos Papermill",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 49,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 10,
+     "id": "791"
+    }
+   ],
+   "takes": "craftable"
+  }
+ ],
+ "race": "ashfall_chaos",
+ "required_entities": [
+  {
+   "count": 1,
+   "entities": [
+    "155",
+    "2255",
+    "2411",
+    "2470"
+   ]
+  },
+  {
+   "count": 1,
+   "entities": [
+    "799"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 3
+  }
+ ],
+ "tier": 3,
+ "workers": [
+  1,
+  3
+ ]
+}

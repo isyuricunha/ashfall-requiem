@@ -1,0 +1,33 @@
+{
+ "allow_player": true,
+ "group": "resources",
+ "id": "ashfall_aeldari_bld_73",
+ "image": 54,
+ "min_area": 20,
+ "name": "Aeldari Ambermakers",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 55,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 2,
+     "id": "2117"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "required_entities": [
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_necrons_bld_469",
+ "image": 356,
+ "max": 2,
+ "name": "Necron Soldiers",
+ "occupation": "ashfall_necrons_adult",
+ "occupation_image": 26,
+ "produces": [],
+ "race": "ashfall_necrons",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  15
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "category": "wilderness",
+ "duration": {
+  "days": [
+   10,
+   30
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "amount": [
+    4,
+    10
+   ],
+   "entity": "ashfall_tyranids_swarm_0",
+   "spawn_behaviors": [],
+   "type": "roaming_spawn"
+  }
+ ],
+ "flavor": "Chitin spires erupt overnight. The swarm does not negotiate; it consumes.",
+ "history_events": {
+  "begin": "A Tyranid swarm breaks the surface.",
+  "end": "The swarm is purged... for now. The surface remembers teeth."
+ },
+ "icon": 0,
+ "id": "ashfall_tyranid_swarm_event",
+ "max_per_region": 1,
+ "name": "Hive Fleet Tendril",
+ "rarity": "rare",
+ "restrict_biomes": [
+  "grasslands",
+  "forest",
+  "swamp"
+ ],
+ "small_icon": 0,
+ "trigger": {
+  "base_probability": 0.05
+ }
+}

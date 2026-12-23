@@ -1,0 +1,40 @@
+{
+ "allow_player": true,
+ "group": "resources",
+ "id": "ashfall_aeldari_bld_71",
+ "image": 48,
+ "min_area": 30,
+ "name": "Aeldari Gardener",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 19,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 8,
+     "id": "811"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "required_entities": [
+  {
+   "count": 4,
+   "entities": [
+    "2298",
+    "3101"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_orks_bld_349",
+ "image": 264,
+ "name": "Ork Barley Farm",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 45,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 7,
+     "id": "3093"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

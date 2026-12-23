@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_chaos_bld_21",
+ "image": 45,
+ "max": 1,
+ "name": "Chaos Barracks",
+ "occupation": "ashfall_chaos_adult",
+ "occupation_image": 72,
+ "produces": [],
+ "race": "ashfall_chaos",
+ "tier": 1,
+ "type": "military",
+ "workers": [
+  1,
+  20
+ ]
+}

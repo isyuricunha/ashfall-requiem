@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_aeldari_bld_76",
+ "image": 68,
+ "max": 1,
+ "name": "Aeldari Grey Watchers",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 57,
+ "produces": [],
+ "race": "ashfall_aeldari",
+ "tier": 2,
+ "type": "military",
+ "workers": [
+  1,
+  10
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   20,
+   40
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "amount": [
+    2,
+    4
+   ],
+   "border_color": [
+    120,
+    160,
+    140
+   ],
+   "entity": "ashfall_necrons_recruit",
+   "group_type": "settlement",
+   "type": "spawn_group"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "Gravimetric tremors shatter the desert floor. The silent legion rises to repossess its world.",
+ "history_events": {
+  "begin": "A Necron tomb opens and its warriors march.",
+  "end": "The gathering disperses and the settlement returns to its grim routine."
+ },
+ "icon": 29,
+ "id": "ashfall_necrons_event",
+ "interactions": [],
+ "name": "The Tomb Wakes",
+ "rarity": "uncommon",
+ "restrict_races": [
+  "ashfall_necrons"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.01,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 30
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   },
+   {
+    "type": "min_unemployed",
+    "value": 1
+   }
+  ]
+ }
+}

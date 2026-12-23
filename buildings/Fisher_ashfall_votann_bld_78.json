@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_votann_bld_78",
+ "image": 166,
+ "name": "Votann Fisher",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 2,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 2,
+     "id": "315"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_votann",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

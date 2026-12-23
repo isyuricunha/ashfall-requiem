@@ -1,0 +1,58 @@
+{
+ "allow_player": true,
+ "group": "resources",
+ "id": "ashfall_aeldari_bld_72",
+ "image": 51,
+ "min_area": 40,
+ "name": "Aeldari Forest Gatherers",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 17,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2257"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 2,
+     "id": "2008"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 2,
+     "id": "2504"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "required_entities": [
+  {
+   "count": 4,
+   "entities": [
+    "2975",
+    "3099"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

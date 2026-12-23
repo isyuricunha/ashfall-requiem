@@ -1,0 +1,19 @@
+{
+ "enables": [
+  "core_2_floromancy"
+ ],
+ "id": "ashfall_aeldari_bld_55",
+ "image": 52,
+ "max": 1,
+ "name": "Aeldari Druid Circle",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 51,
+ "produces": [],
+ "race": "ashfall_aeldari",
+ "tier": 3,
+ "type": "military",
+ "workers": [
+  1,
+  6
+ ]
+}

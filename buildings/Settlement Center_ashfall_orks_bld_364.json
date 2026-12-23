@@ -1,0 +1,12 @@
+{
+ "id": "ashfall_orks_bld_364",
+ "image": 158,
+ "name": "Ork Settlement Center",
+ "occupation": "ashfall_orks_adult",
+ "produces": [],
+ "race": "ashfall_orks",
+ "workers": [
+  0,
+  0
+ ]
+}

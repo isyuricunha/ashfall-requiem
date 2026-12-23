@@ -1,0 +1,62 @@
+{
+ "allow_player": true,
+ "group": "food",
+ "id": "ashfall_tau_bld_6",
+ "image": 160,
+ "max": 2,
+ "min_area": 50,
+ "name": "Tau Cow Ranch",
+ "occupation": "ashfall_tau_adult",
+ "occupation_image": 28,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 4,
+     "id": "318"
+    },
+    {
+     "daily": 0.4,
+     "id": "2125"
+    },
+    {
+     "daily": 1,
+     "id": "822"
+    },
+    {
+     "daily": 0.1,
+     "id": "core_2_Caught_Calf"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 1,
+     "id": "802"
+    },
+    {
+     "amount": 2,
+     "id": "800"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_tau",
+ "required_entities": [
+  {
+   "count": 2,
+   "entities": [
+    "712",
+    "core_2_Calf"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 3
+  }
+ ],
+ "tier": 2,
+ "workers": [
+  1,
+  3
+ ]
+}

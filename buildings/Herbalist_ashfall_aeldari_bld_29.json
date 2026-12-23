@@ -1,0 +1,24 @@
+{
+ "id": "ashfall_aeldari_bld_29",
+ "image": 26,
+ "name": "Aeldari Herbalist",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 13,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2003"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "tier": 2,
+ "workers": [
+  1,
+  2
+ ]
+}

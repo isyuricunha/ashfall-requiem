@@ -1,0 +1,16 @@
+{
+ "id": "ashfall_imperium_bld_38",
+ "image": 44,
+ "max": 2,
+ "name": "Imperial Archery Barracks",
+ "occupation": "ashfall_imperium_adult",
+ "occupation_image": 27,
+ "produces": [],
+ "race": "ashfall_imperium",
+ "tier": 2,
+ "type": "military",
+ "workers": [
+  1,
+  10
+ ]
+}

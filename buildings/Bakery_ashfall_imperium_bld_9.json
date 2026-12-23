@@ -1,0 +1,59 @@
+{
+ "allow_player": true,
+ "group": "producers",
+ "id": "ashfall_imperium_bld_9",
+ "image": 7,
+ "max": 2,
+ "min_area": 30,
+ "name": "Imperial Bakery",
+ "occupation": "ashfall_imperium_adult",
+ "occupation_image": 3,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 4,
+     "id": "803"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 4,
+     "id": "801"
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "daily": 4,
+     "id": "core_2_Barley_Bread"
+    }
+   ],
+   "takes": [
+    {
+     "amount": 4,
+     "id": "core_2_Barley_Flour"
+    }
+   ]
+  }
+ ],
+ "race": "ashfall_imperium",
+ "required_entities": [
+  {
+   "count": 1,
+   "entities": [
+    "3022"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 4
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

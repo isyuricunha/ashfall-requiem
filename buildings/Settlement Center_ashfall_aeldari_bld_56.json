@@ -1,0 +1,12 @@
+{
+ "id": "ashfall_aeldari_bld_56",
+ "image": 190,
+ "name": "Aeldari Settlement Center",
+ "occupation": "ashfall_aeldari_adult",
+ "produces": [],
+ "race": "ashfall_aeldari",
+ "workers": [
+  0,
+  0
+ ]
+}

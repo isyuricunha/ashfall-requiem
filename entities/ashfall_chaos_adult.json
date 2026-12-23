@@ -1,0 +1,128 @@
+{
+ "artificial_intelligence": {
+  "allies": [
+   "1",
+   "9",
+   "17"
+  ],
+  "allow_production": [],
+  "behaviors": [
+   1
+  ],
+  "enemies": []
+ },
+ "components": [
+  "actor",
+  "artificial_intelligence",
+  "collidable",
+  "dialogues",
+  "equipment",
+  "experience_gainer",
+  "fighter",
+  "glyph",
+  "health",
+  "humanoid",
+  "minimap_pixel",
+  "moveable",
+  "name",
+  "persona",
+  "position_2d",
+  "sight",
+  "stamina",
+  "statistics",
+  "tags"
+ ],
+ "corpse": "25",
+ "description": "Chaos Renegade of Ashfall Prime (Ashfall Requiem).",
+ "dialogues": [
+  "1",
+  "3",
+  "4"
+ ],
+ "equipment": {
+  "torso_cloth": [
+   {
+    "chance": 1.0,
+    "id": "23",
+    "name": "Rags",
+    "stack": 1
+   }
+  ]
+ },
+ "experience_gainer": {
+  "exp": 5,
+  "level": 1
+ },
+ "fighter": {
+  "attackNames": null
+ },
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     190,
+     50,
+     50
+    ],
+    "delay": 0,
+    "index": 128
+   }
+  ],
+  "random_frame_start": false
+ },
+ "health": 49,
+ "humanoid": {
+  "race": "ashfall_chaos"
+ },
+ "id": "ashfall_chaos_adult",
+ "minimap_pixel": [
+  190,
+  50,
+  50
+ ],
+ "moveable": {
+  "speed": 1.2999999523162842
+ },
+ "name": "Renegade Militia",
+ "persona": {
+  "occupation": "None"
+ },
+ "sight": {
+  "ignore_infra_penalty": false,
+  "infravision": false,
+  "range": 9,
+  "threesixty": false
+ },
+ "stamina": {
+  "fatigue": 100,
+  "stamina": 100,
+  "stamina_regen": 0.0
+ },
+ "statistics": {
+  "dexterity": [
+   6,
+   10
+  ],
+  "endurance": [
+   8,
+   14
+  ],
+  "intelligence": [
+   6,
+   9
+  ],
+  "strength": [
+   10,
+   13
+  ],
+  "willpower": [
+   9,
+   13
+  ]
+ },
+ "tags": [
+  "1",
+  "9",
+  "17"
+ ]
+}

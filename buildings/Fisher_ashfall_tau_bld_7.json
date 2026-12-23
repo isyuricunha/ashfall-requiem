@@ -1,0 +1,48 @@
+{
+ "allow_player": true,
+ "group": "food",
+ "id": "ashfall_tau_bld_7",
+ "image": 5,
+ "min_area": 20,
+ "name": "Tau Fisher",
+ "occupation": "ashfall_tau_adult",
+ "occupation_image": 2,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 3,
+     "id": "315"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_tau",
+ "required_entities": [
+  {
+   "count": 2,
+   "entities": [
+    "2323"
+   ]
+  },
+  {
+   "count": 8,
+   "entities": [
+    "973",
+    "974",
+    "2017",
+    "core_2_Sea"
+   ]
+  },
+  {
+   "component": "resting_place",
+   "count": 2
+  }
+ ],
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

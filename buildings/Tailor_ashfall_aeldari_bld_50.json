@@ -1,0 +1,37 @@
+{
+ "enables": [
+  "core_2_tailoring"
+ ],
+ "id": "ashfall_aeldari_bld_50",
+ "image": 182,
+ "max": 2,
+ "name": "Aeldari Tailor",
+ "occupation": "ashfall_aeldari_adult",
+ "occupation_image": 10,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2259"
+    }
+   ],
+   "takes": "craftable"
+  },
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "2258"
+    }
+   ],
+   "takes": "craftable"
+  }
+ ],
+ "race": "ashfall_aeldari",
+ "tier": 1,
+ "workers": [
+  1,
+  4
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "enables": [
+  "core_2_construction"
+ ],
+ "id": "ashfall_votann_bld_65",
+ "image": 171,
+ "name": "Votann Stonemason",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 18,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 1,
+     "id": "35"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_votann",
+ "tier": 1,
+ "workers": [
+  1,
+  2
+ ]
+}

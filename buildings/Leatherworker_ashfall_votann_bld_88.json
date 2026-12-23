@@ -1,0 +1,18 @@
+{
+ "enables": [
+  "core_2_leatherworking"
+ ],
+ "id": "ashfall_votann_bld_88",
+ "image": 65,
+ "max": 1,
+ "name": "Votann Leatherworker",
+ "occupation": "ashfall_votann_adult",
+ "occupation_image": 12,
+ "produces": [],
+ "race": "ashfall_votann",
+ "tier": 1,
+ "workers": [
+  1,
+  3
+ ]
+}

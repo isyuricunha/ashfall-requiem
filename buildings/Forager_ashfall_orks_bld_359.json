@@ -1,0 +1,33 @@
+{
+ "id": "ashfall_orks_bld_359",
+ "image": 268,
+ "name": "Ork Forager",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 17,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 4,
+     "id": "core_2_Fern_Leaves"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 4,
+     "id": "core_2_Gooseberry"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "workers": [
+  1,
+  3
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "ashfall_orks_bld_357",
+ "image": 269,
+ "name": "Ork Hunters Den",
+ "occupation": "ashfall_orks_adult",
+ "occupation_image": 1,
+ "produces": [
+  {
+   "entities": [
+    {
+     "daily": 3,
+     "id": "318"
+    },
+    {
+     "daily": 1,
+     "id": "core_2_Takin_Horn"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 3,
+     "id": "318"
+    },
+    {
+     "daily": 1,
+     "id": "core_2_Wolverine_Claw"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 3,
+     "id": "318"
+    },
+    {
+     "daily": 1,
+     "id": "2128"
+    }
+   ],
+   "takes": []
+  },
+  {
+   "entities": [
+    {
+     "daily": 3,
+     "id": "318"
+    },
+    {
+     "daily": 1,
+     "id": "2045"
+    }
+   ],
+   "takes": []
+  }
+ ],
+ "race": "ashfall_orks",
+ "tier": 1,
+ "workers": [
+  1,
+  3
+ ]
+}
