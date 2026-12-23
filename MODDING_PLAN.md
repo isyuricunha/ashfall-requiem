@@ -68,7 +68,7 @@ prédios ↔ `.smap` ↔ eventos ↔ arquivos de nome) contra o `core_2`.
 
 1. Jogo abre com o mod ativo — **OK** (`Loading mods: - core_2 / - ashfall_requiem`)
 2. Criação de personagem lista as 10 raças novas — **OK** (grade paginada, retratos e tooltips)
-3. Novo mundo com enclaves Ashfall — **OK** (save com 8 civilizações e 9 localidades especiais)
+3. Novo mundo com enclaves Ashfall — **OK** (save com 8 civilizações e 9 localidades especiais (das 20 geradas, 9 instanciadas no save))
 4. Assentamentos com prédios e NPCs da facção — **OK** (prédios `ashfall_*_bld_*` no save)
 5. Console de debug — **parcial**: `debug.enabled` foi ativado e o jogo reiniciado; o console
    não abriu via automação (tecla backtick depende do layout ABNT2 do teclado; `key 0xC0`

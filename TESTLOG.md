@@ -5,7 +5,7 @@
 `python tools/build.py` roda tudo em ordem e termina com `VALIDATION PASS` / `BUILD OK`:
 
 1. `generate.py` — 10 raças, 9 culturas, 36 tiers, 62 entidades, 220 prédios + 220 `.smap`,
-   11 eventos, 10 localidades especiais, 50 arquivos de nome
+   11 eventos, 20 localidades especiais, 50 arquivos de nome
 2. `generate_portraits.py` — 3.011 ids de raça anexados in-place em 1.439 partes de retrato
 3. `generate_messages.py` — glossário 40k (armas, danos, biomas, dificuldades, casus belli)
 4. `validate.py` — referências cruzadas contra o `core_2`

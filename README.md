@@ -14,8 +14,8 @@ Fan-made, não comercial. Requer **Core 2** (`mods_required: ["core_2"]`).
 | Culturas/assentamentos | 9 civilizações × 4 tiers (ruínas → capital) |
 | Entidades | 62 (adulto/criança/líder/recruta/rebelde/aventureiro por facção + enxames Tyranid) |
 | Prédios + mapas | 220 prédios clonados com 220 `.smap` próprios |
-| Eventos de mundo | 11 (1 por facção + enxame Tyranid + tempestade warp) |
-| Localidades especiais | 10 enclaves Ashfall |
+| Eventos de mundo | 20 (2 por facção + enxame Tyranid + tempestade warp) |
+| Localidades especiais | 20 localidades Ashfall (10 enclaves + 10 ruínas) |
 | Glossário 40k | armas (Lasgun/Bolter/Chainaxe), danos (Kinetic/Promethium/Warp/Sanctic), biomas (Ash Wastes/Dead Forest/Radiant Tundra), dificuldades, casus belli |
 | Retratos | herança das partes da raça-base (Imperium=humano, Orks=orc, Necrons=esqueleto, Aeldari=elfo, Mechanicus/Votann=anão, Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll) |
 
