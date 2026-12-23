@@ -11,10 +11,7 @@
   "aoe_range": 4,
   "aoe_shape": 1,
   "attack_speed": 0.2,
-  "fear": [
-   3,
-   5
-  ],
+  "fear": 5,
   "strength": 3
  },
  "id": "ashfall_waaagh_roar",

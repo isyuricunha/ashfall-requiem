@@ -16,10 +16,7 @@
    13
   ],
   "damage_type": "death",
-  "fear": [
-   2,
-   4
-  ],
+  "fear": 4,
   "magic_power_damage": 1.3
  },
  "id": "ashfall_warp_blast",

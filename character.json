@@ -6,11 +6,6 @@
     "child": 14,
     "elder": 70
    },
-   "base_abilities": [
-    "ashfall_lasgun_shot",
-    "ashfall_bolter_burst",
-    "ashfall_frag_grenade"
-   ],
    "base_entities": {
     "adult": "ashfall_imperium_adult",
     "adventurer": "ashfall_imperium_adventurer",
@@ -101,10 +96,6 @@
     "child": 20,
     "elder": 200
    },
-   "base_abilities": [
-    "ashfall_arc_lash",
-    "ashfall_cryo_blast"
-   ],
    "base_entities": {
     "adult": "ashfall_mechanicus_adult",
     "adventurer": "ashfall_mechanicus_adventurer",
@@ -215,10 +206,6 @@
     "child": 10,
     "elder": 80
    },
-   "base_abilities": [
-    "ashfall_choppa_fury",
-    "ashfall_waaagh_roar"
-   ],
    "base_entities": {
     "adult": "ashfall_orks_adult",
     "adventurer": "ashfall_orks_adventurer",
@@ -307,10 +294,6 @@
     "child": 20,
     "elder": 500
    },
-   "base_abilities": [
-    "ashfall_shuriken_volley",
-    "ashfall_warp_leap"
-   ],
    "base_entities": {
     "adult": "ashfall_aeldari_adult",
     "adventurer": "ashfall_aeldari_adventurer",
@@ -411,10 +394,6 @@
     "child": 0,
     "elder": 10000
    },
-   "base_abilities": [
-    "ashfall_gauss_flayer",
-    "ashfall_reanimation"
-   ],
    "base_entities": {
     "adult": "ashfall_necrons_adult",
     "adventurer": "ashfall_necrons_adventurer",
@@ -508,10 +487,6 @@
     "child": 20,
     "elder": 200
    },
-   "base_abilities": [
-    "ashfall_kin_bolter",
-    "ashfall_grudge_mark"
-   ],
    "base_entities": {
     "adult": "ashfall_votann_adult",
     "adventurer": "ashfall_votann_adventurer",
@@ -619,10 +594,6 @@
     "child": 0,
     "elder": 10000
    },
-   "base_abilities": [
-    "ashfall_rending_claws",
-    "ashfall_neophyte_infection"
-   ],
    "base_entities": {
     "adult": "ashfall_genestealer_adult",
     "adventurer": "ashfall_genestealer_adventurer",
@@ -724,10 +695,6 @@
     "child": 14,
     "elder": 70
    },
-   "base_abilities": [
-    "ashfall_warp_blast",
-    "ashfall_blood_for_blood"
-   ],
    "base_entities": {
     "adult": "ashfall_chaos_adult",
     "adventurer": "ashfall_chaos_adventurer",
@@ -815,10 +782,6 @@
     "child": 14,
     "elder": 70
    },
-   "base_abilities": [
-    "ashfall_pulse_rifle",
-    "ashfall_markerlight"
-   ],
    "base_entities": {
     "adult": "ashfall_tau_adult",
     "adventurer": "ashfall_tau_adventurer",
@@ -907,10 +870,6 @@
     "child": 1,
     "elder": 10
    },
-   "base_abilities": [
-    "ashfall_synapse_blast",
-    "ashfall_rending_charge"
-   ],
    "base_entities": {
     "adult": "ashfall_tyranids_adult",
     "adventurer": "ashfall_tyranids_adventurer",

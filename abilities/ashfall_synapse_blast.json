@@ -15,10 +15,7 @@
    10
   ],
   "damage_type": "death",
-  "fear": [
-   2,
-   4
-  ]
+  "fear": 4
  },
  "id": "ashfall_synapse_blast",
  "image": 111,

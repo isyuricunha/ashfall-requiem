@@ -13,10 +13,7 @@
    9
   ],
   "damage_type": "physical",
-  "vulnerable": [
-   3,
-   5
-  ]
+  "vulnerable": 5
  },
  "id": "ashfall_grudge_mark",
  "image": 32,

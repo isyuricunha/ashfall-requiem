@@ -10,10 +10,7 @@
  "effects": {
   "aoe_range": 2,
   "aoe_shape": 1,
-  "burn": [
-   2,
-   4
-  ],
+  "burn": 4,
   "damage": [
    6,
    11

@@ -9,10 +9,7 @@
  "duration": 0.0,
  "effects": {
   "attack_speed": 0.15,
-  "bleed": [
-   3,
-   6
-  ],
+  "bleed": 6,
   "damage": [
    5,
    9

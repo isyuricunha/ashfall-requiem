@@ -36,7 +36,7 @@ ABILITIES = [
          target="aoe_tile", animation="130", image=19, cast_time=1.0, cooldown=6.0,
          cost={"stamina": 10}, range=5,
          description="A frag charge detonates for ::damage fire damage in the area and leaves the target burning.",
-         effects={"aoe_range": 2, "aoe_shape": 1, "damage": [6, 11], "damage_type": "fire", "burn": [2, 4]},
+         effects={"aoe_range": 2, "aoe_shape": 1, "damage": [6, 11], "damage_type": "fire", "burn": 4},
          slots={"offensive": 2, "utility": 1}),
 
     # --- Mechanicus: arc / cryo / augmetic ---
@@ -50,7 +50,7 @@ ABILITIES = [
          target="aoe_tile", animation="130", image=112, cast_time=1.0, cooldown=5.0,
          cost={"stamina": 8}, range=5,
          description="A cryo charge freezes the area for ::damage frost damage and immobilizes survivors.",
-         effects={"aoe_range": 2, "aoe_shape": 1, "damage": [4, 8], "damage_type": "frost", "frostbite": [2, 4], "immobilize": 2},
+         effects={"aoe_range": 2, "aoe_shape": 1, "damage": [4, 8], "damage_type": "frost", "frostbite": 4, "immobilize": 2},
          slots={"offensive": 2, "utility": 1}),
 
     # --- Orks: choppa / waaagh / scrap ---
@@ -58,13 +58,13 @@ ABILITIES = [
          target="actor", animation="5", image=32, cast_time=0.4, cooldown=2.0,
          cost={"stamina": 5}, range=1,
          description="A wild choppa swing deals ::damage physical damage and causes bleeding.",
-         effects={"damage": [7, 12], "damage_type": "physical", "damage_weapon": 1.3, "bleed": [2, 5]},
+         effects={"damage": [7, 12], "damage_type": "physical", "damage_weapon": 1.3, "bleed": 5},
          slots={"offensive": 1}),
     dict(id="ashfall_waaagh_roar", name="Waaagh! Roar", skill="core_2_athletics",
          target="aoe_self", animation="130", image=1, cast_time=0.8, cooldown=10.0,
          cost={"stamina": 12}, range=0,
          description="A deafening Waaagh! terrifies nearby enemies and strengthens the Ork.",
-         effects={"aoe_range": 4, "aoe_shape": 1, "fear": [3, 5], "strength": 3, "attack_speed": 0.2},
+         effects={"aoe_range": 4, "aoe_shape": 1, "fear": 5, "strength": 3, "attack_speed": 0.2},
          slots={"utility": 2}),
 
     # --- Aeldari: shuriken / warp spider ---
@@ -72,7 +72,7 @@ ABILITIES = [
          target="cone", animation="5", image=154, cast_time=0.5, cooldown=3.0,
          cost={"stamina": 6}, range=6,
          description="A fan of mono-molecular shurikens shreds enemies in a cone for ::damage physical damage.",
-         effects={"damage": [4, 7], "damage_type": "physical", "pierce": 2, "bleed": [1, 3]},
+         effects={"damage": [4, 7], "damage_type": "physical", "pierce": 2, "bleed": 3},
          slots={"offensive": 2}),
     dict(id="ashfall_warp_leap", name="Warp Leap", skill="core_2_cryomancy",
          target="self", animation="130", image=19, cast_time=0.3, cooldown=6.0,
@@ -92,7 +92,7 @@ ABILITIES = [
          target="self", animation="130", image=111, cast_time=1.2, cooldown=15.0,
          cost={"health": 5, "stamina": 5}, range=0,
          description="Damaged Necron plating knits itself back together, restoring health.",
-         effects={"heal": [15, 25], "regeneration": [2, 4]},
+         effects={"heal": [15, 25], "regeneration": float(4)},
          slots={"utility": 2}),
 
     # --- Votann: bolter / hearth / grudge ---
@@ -100,13 +100,13 @@ ABILITIES = [
          target="actor", animation="5", image=155, cast_time=0.7, cooldown=3.5,
          cost={"stamina": 7}, range=7,
          description="A Votann bolter round hits hard for ::damage physical damage.",
-         effects={"damage": [8, 13], "damage_type": "physical", "damage_weapon": 1.2, "hit_chance": 0.1},
+         effects={"damage": [8, 13], "damage_type": "physical", "damage_weapon": 1.2, "hit_chance": 2},
          slots={"offensive": 2}),
     dict(id="ashfall_grudge_mark", name="Grudge Mark", skill="core_2_mace_fighting",
          target="actor", animation="5", image=32, cast_time=0.5, cooldown=5.0,
          cost={"stamina": 6}, range=1,
          description="The Kin marks a foe for an old grudge, making it vulnerable.",
-         effects={"damage": [5, 9], "damage_type": "physical", "vulnerable": [3, 5]},
+         effects={"damage": [5, 9], "damage_type": "physical", "vulnerable": 5},
          slots={"offensive": 1, "utility": 1}),
 
     # --- Genestealer: claws / infection / ambush ---
@@ -114,13 +114,13 @@ ABILITIES = [
          target="actor", animation="5", image=32, cast_time=0.3, cooldown=1.5,
          cost={"stamina": 4}, range=1,
          description="Genestealer claws rend the target for ::damage physical damage and deep bleeding.",
-         effects={"damage": [5, 9], "damage_type": "physical", "bleed": [3, 6], "attack_speed": 0.15},
+         effects={"damage": [5, 9], "damage_type": "physical", "bleed": 6, "attack_speed": 0.15},
          slots={"offensive": 1}),
     dict(id="ashfall_neophyte_infection", name="Neophyte Infection", skill="core_2_necromancy",
          target="actor", animation="130", image=111, cast_time=1.0, cooldown=8.0,
          cost={"stamina": 8}, range=2,
          description="A genestealer taint poisons the target with ::damage nature damage over time.",
-         effects={"damage": [2, 5], "damage_type": "nature", "poison_effect": [3, 6], "silence": 2},
+         effects={"damage": [2, 5], "damage_type": "nature", "poison_effect": 6, "silence": 2},
          slots={"offensive": 2, "utility": 1}),
 
     # --- Chaos: warp blast / blood / daemon ---
@@ -128,7 +128,7 @@ ABILITIES = [
          target="aoe_target", animation="145", image=19, cast_time=1.2, cooldown=6.0,
          cost={"health": 6, "stamina": 6}, range=5,
          description="Raw warp energy erupts for ::damage death damage and terrifies the target.",
-         effects={"aoe_range": 2, "aoe_shape": 1, "damage": [7, 13], "damage_type": "death", "fear": [2, 4], "magic_power_damage": 1.3},
+         effects={"aoe_range": 2, "aoe_shape": 1, "damage": [7, 13], "damage_type": "death", "fear": 4, "magic_power_damage": 1.3},
          slots={"offensive": 3}),
     dict(id="ashfall_blood_for_blood", name="Blood for the Blood God", skill="core_2_mace_fighting",
          target="actor", animation="5", image=32, cast_time=0.4, cooldown=3.0,
@@ -142,13 +142,13 @@ ABILITIES = [
          target="line", animation="5", image=154, cast_time=0.4, cooldown=2.0,
          cost={"stamina": 4}, range=8,
          description="A precise pulse shot deals ::damage electrical damage along a line.",
-         effects={"damage": [4, 7], "damage_type": "electrical", "hit_chance": 0.15, "damage_weapon": 1.0},
+         effects={"damage": [4, 7], "damage_type": "electrical", "hit_chance": 2, "damage_weapon": 1.0},
          slots={"offensive": 1}),
     dict(id="ashfall_markerlight", name="Markerlight", skill="core_2_divine_fists",
          target="actor", animation="130", image=75, cast_time=0.5, cooldown=5.0,
          cost={"stamina": 5}, range=7,
          description="A markerlight paints the target, making it vulnerable and easier to hit.",
-         effects={"vulnerable": [3, 5], "hit_chance": 0.2, "sight": 3},
+         effects={"vulnerable": 5, "hit_chance": 3, "sight": 3},
          slots={"utility": 2}),
 
     # --- Tyranids: rending / warp / swarm ---
@@ -156,38 +156,38 @@ ABILITIES = [
          target="aoe_self", animation="145", image=111, cast_time=1.0, cooldown=8.0,
          cost={"stamina": 10}, range=0,
          description="A psychic shriek from the Hive Mind deals ::damage death damage around the Tyranid.",
-         effects={"aoe_range": 3, "aoe_shape": 1, "damage": [5, 10], "damage_type": "death", "fear": [2, 4]},
+         effects={"aoe_range": 3, "aoe_shape": 1, "damage": [5, 10], "damage_type": "death", "fear": 4},
          slots={"offensive": 2}),
     dict(id="ashfall_rending_charge", name="Rending Charge", skill="core_2_athletics",
          target="actor", animation="5", image=32, cast_time=0.4, cooldown=3.0,
          cost={"stamina": 6}, range=3,
          description="The Tyranid lunges and rends the target for ::damage physical damage.",
-         effects={"damage": [7, 12], "damage_type": "physical", "lunge": 2, "bleed": [2, 5]},
+         effects={"damage": [7, 12], "damage_type": "physical", "lunge": 2, "bleed": 5},
          slots={"offensive": 2}),
 ]
 
 PASSIVES = [
-    # id, name, image, effects, restrict tags/weapon
-    dict(id="ashfall_pass_imperial_discipline", name="Imperial Discipline", image=27,
-         effects=[{"effect": "increase_effect_value", "value": "damage", "secondary_value": 0.1}]),
-    dict(id="ashfall_pass_mechanicus_bionics", name="Bionic Augmetics", image=15,
-         effects=[{"effect": "increase_effect_value", "value": "endurance", "secondary_value": 2}]),
-    dict(id="ashfall_pass_ork_toughness", name="Ork Toughness", image=1,
-         effects=[{"effect": "increase_effect_value", "value": "damage_reduce_percent", "secondary_value": 0.1}]),
-    dict(id="ashfall_pass_aeldari_reflexes", name="Aeldari Reflexes", image=41,
-         effects=[{"effect": "increase_effect_value", "value": "deflection", "secondary_value": 0.15}]),
-    dict(id="ashfall_pass_necron_living_metal", name="Living Metal", image=476,
-         effects=[{"effect": "increase_effect_value", "value": "regeneration", "secondary_value": 0.2}]),
-    dict(id="ashfall_pass_votann_grudge", name="Ancestral Grudge", image=2,
-         effects=[{"effect": "increase_effect_value", "value": "damage_bonus_percent", "secondary_value": 0.12}]),
-    dict(id="ashfall_pass_genestealer_feral", name="Feral Frenzy", image=128,
-         effects=[{"effect": "increase_effect_value", "value": "attack_speed", "secondary_value": 0.15}]),
-    dict(id="ashfall_pass_chaos_warp_touched", name="Warp Touched", image=208,
-         effects=[{"effect": "increase_effect_value", "value": "magic_power", "secondary_value": 2}]),
-    dict(id="ashfall_pass_tau_targeting", name="Advanced Targeting", image=173,
-         effects=[{"effect": "increase_effect_value", "value": "hit_chance", "secondary_value": 0.1}]),
-    dict(id="ashfall_pass_tyranid_carapace", name="Chitin Carapace", image=185,
-         effects=[{"effect": "increase_effect_value", "value": "damage_reduce", "secondary_value": 2}]),
+    # Named effects verified against core_2/passives.json
+    dict(id="ashfall_pass_imperial_discipline", name="Imperial Discipline", image=48,
+         effects=[{"effect": "critical_hit", "value": 0.05}, {"effect": "hit_bonus", "value": 1}]),
+    dict(id="ashfall_pass_mechanicus_bionics", name="Bionic Augmetics", image=18,
+         effects=[{"effect": "health_bonus_percent", "value": 0.15}, {"effect": "max_stamina", "value": 15}]),
+    dict(id="ashfall_pass_ork_toughness", name="Ork Toughness", image=18,
+         effects=[{"effect": "health_bonus_percent", "value": 0.25}, {"effect": "thorns", "value": 4}]),
+    dict(id="ashfall_pass_aeldari_reflexes", name="Aeldari Reflexes", image=51,
+         effects=[{"effect": "dodge", "value": 0.15}, {"effect": "move_speed", "value": 0.1}]),
+    dict(id="ashfall_pass_necron_living_metal", name="Living Metal", image=65,
+         effects=[{"effect": "regeneration", "value": 4.0}, {"effect": "immunity", "value": "knockback"}]),
+    dict(id="ashfall_pass_votann_grudge", name="Ancestral Grudge", image=31,
+         effects=[{"effect": "target_resistance", "value": "physical", "secondary_value": -0.2}]),
+    dict(id="ashfall_pass_genestealer_feral", name="Feral Frenzy", image=4,
+         effects=[{"effect": "move_speed", "value": 0.15}, {"effect": "critical_hit", "value": 0.08}]),
+    dict(id="ashfall_pass_chaos_warp_touched", name="Warp Touched", image=87,
+         effects=[{"effect": "bonus_damage", "value": 2, "secondary_value": "death"}, {"effect": "damage_type_percent", "value": "death", "secondary_value": 0.15}]),
+    dict(id="ashfall_pass_tau_targeting", name="Advanced Targeting", image=97,
+         effects=[{"effect": "hit_bonus", "value": 2}, {"effect": "sight", "value": 2}]),
+    dict(id="ashfall_pass_tyranid_carapace", name="Chitin Carapace", image=142,
+         effects=[{"effect": "damage_negation", "value": "physical", "secondary_value": 0.12}, {"effect": "thorns", "value": 6}]),
 ]
 
 # attach passives + abilities to each race in character.json
@@ -235,8 +235,9 @@ def main():
         if not kit:
             continue
         r["passives"] = list(dict.fromkeys((r.get("passives") or []) + kit["passives"]))
-        # base_abilities are granted at character creation
-        r["base_abilities"] = list(dict.fromkeys((r.get("base_abilities") or []) + kit["abilities"]))
+        # NOTE: core_2 has no per-race "base_abilities" field (it is empty in core),
+        # so abilities are NOT force-granted at spawn. They remain learnable through
+        # their linked skill trees (stormthrowing/pyromancy/etc.).
     with open(ch_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(ch, f, ensure_ascii=False, indent=1, sort_keys=True)
         f.write("\n")

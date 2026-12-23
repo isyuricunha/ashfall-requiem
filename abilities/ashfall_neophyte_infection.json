@@ -13,10 +13,7 @@
    5
   ],
   "damage_type": "nature",
-  "poison_effect": [
-   3,
-   6
-  ],
+  "poison_effect": 6,
   "silence": 2
  },
  "id": "ashfall_neophyte_infection",

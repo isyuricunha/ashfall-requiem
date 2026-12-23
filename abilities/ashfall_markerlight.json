@@ -8,12 +8,9 @@
  "description": "A markerlight paints the target, making it vulnerable and easier to hit.",
  "duration": 0.0,
  "effects": {
-  "hit_chance": 0.2,
+  "hit_chance": 3,
   "sight": 3,
-  "vulnerable": [
-   3,
-   5
-  ]
+  "vulnerable": 5
  },
  "id": "ashfall_markerlight",
  "image": 75,

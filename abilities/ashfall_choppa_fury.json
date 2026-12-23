@@ -8,10 +8,7 @@
  "description": "A wild choppa swing deals ::damage physical damage and causes bleeding.",
  "duration": 0.0,
  "effects": {
-  "bleed": [
-   2,
-   5
-  ],
+  "bleed": 5,
   "damage": [
    7,
    12

@@ -2383,120 +2383,150 @@
  {
   "id": "ashfall_pass_imperial_discipline",
   "name": "Imperial Discipline",
-  "image": 27,
+  "image": 48,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "damage",
-    "secondary_value": 0.1
+    "effect": "critical_hit",
+    "value": 0.05
+   },
+   {
+    "effect": "hit_bonus",
+    "value": 1
    }
   ]
  },
  {
   "id": "ashfall_pass_mechanicus_bionics",
   "name": "Bionic Augmetics",
-  "image": 15,
+  "image": 18,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "endurance",
-    "secondary_value": 2
+    "effect": "health_bonus_percent",
+    "value": 0.15
+   },
+   {
+    "effect": "max_stamina",
+    "value": 15
    }
   ]
  },
  {
   "id": "ashfall_pass_ork_toughness",
   "name": "Ork Toughness",
-  "image": 1,
+  "image": 18,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "damage_reduce_percent",
-    "secondary_value": 0.1
+    "effect": "health_bonus_percent",
+    "value": 0.25
+   },
+   {
+    "effect": "thorns",
+    "value": 4
    }
   ]
  },
  {
   "id": "ashfall_pass_aeldari_reflexes",
   "name": "Aeldari Reflexes",
-  "image": 41,
+  "image": 51,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "deflection",
-    "secondary_value": 0.15
+    "effect": "dodge",
+    "value": 0.15
+   },
+   {
+    "effect": "move_speed",
+    "value": 0.1
    }
   ]
  },
  {
   "id": "ashfall_pass_necron_living_metal",
   "name": "Living Metal",
-  "image": 476,
+  "image": 65,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "regeneration",
-    "secondary_value": 0.2
+    "effect": "regeneration",
+    "value": 4.0
+   },
+   {
+    "effect": "immunity",
+    "value": "knockback"
    }
   ]
  },
  {
   "id": "ashfall_pass_votann_grudge",
   "name": "Ancestral Grudge",
-  "image": 2,
+  "image": 31,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "damage_bonus_percent",
-    "secondary_value": 0.12
+    "effect": "target_resistance",
+    "value": "physical",
+    "secondary_value": -0.2
    }
   ]
  },
  {
   "id": "ashfall_pass_genestealer_feral",
   "name": "Feral Frenzy",
-  "image": 128,
+  "image": 4,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "attack_speed",
-    "secondary_value": 0.15
+    "effect": "move_speed",
+    "value": 0.15
+   },
+   {
+    "effect": "critical_hit",
+    "value": 0.08
    }
   ]
  },
  {
   "id": "ashfall_pass_chaos_warp_touched",
   "name": "Warp Touched",
-  "image": 208,
+  "image": 87,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "magic_power",
-    "secondary_value": 2
+    "effect": "bonus_damage",
+    "value": 2,
+    "secondary_value": "death"
+   },
+   {
+    "effect": "damage_type_percent",
+    "value": "death",
+    "secondary_value": 0.15
    }
   ]
  },
  {
   "id": "ashfall_pass_tau_targeting",
   "name": "Advanced Targeting",
-  "image": 173,
+  "image": 97,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "hit_chance",
-    "secondary_value": 0.1
+    "effect": "hit_bonus",
+    "value": 2
+   },
+   {
+    "effect": "sight",
+    "value": 2
    }
   ]
  },
  {
   "id": "ashfall_pass_tyranid_carapace",
   "name": "Chitin Carapace",
-  "image": 185,
+  "image": 142,
   "effects": [
    {
-    "effect": "increase_effect_value",
-    "value": "damage_reduce",
-    "secondary_value": 2
+    "effect": "damage_negation",
+    "value": "physical",
+    "secondary_value": 0.12
+   },
+   {
+    "effect": "thorns",
+    "value": 6
    }
   ]
  }
