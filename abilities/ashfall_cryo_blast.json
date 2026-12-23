@@ -1,0 +1,35 @@
+{
+ "animation": "130",
+ "cast_time": 1.0,
+ "cooldown": 5.0,
+ "cost": {
+  "stamina": 8
+ },
+ "description": "A cryo charge freezes the area for ::damage frost damage and immobilizes survivors.",
+ "duration": 0.0,
+ "effects": {
+  "aoe_range": 2,
+  "aoe_shape": 1,
+  "damage": [
+   4,
+   8
+  ],
+  "damage_type": "frost",
+  "frostbite": [
+   2,
+   4
+  ],
+  "immobilize": 2
+ },
+ "id": "ashfall_cryo_blast",
+ "image": 112,
+ "name": "Cryo Blast",
+ "range": 5,
+ "skill": "core_2_cryomancy",
+ "slots": {
+  "offensive": 2,
+  "utility": 1
+ },
+ "target": "aoe_tile",
+ "upgrades": 0
+}

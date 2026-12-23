@@ -1,0 +1,30 @@
+{
+ "animation": "130",
+ "cast_time": 0.8,
+ "cooldown": 10.0,
+ "cost": {
+  "stamina": 12
+ },
+ "description": "A deafening Waaagh! terrifies nearby enemies and strengthens the Ork.",
+ "duration": 0.0,
+ "effects": {
+  "aoe_range": 4,
+  "aoe_shape": 1,
+  "attack_speed": 0.2,
+  "fear": [
+   3,
+   5
+  ],
+  "strength": 3
+ },
+ "id": "ashfall_waaagh_roar",
+ "image": 1,
+ "name": "Waaagh! Roar",
+ "range": 0,
+ "skill": "core_2_athletics",
+ "slots": {
+  "utility": 2
+ },
+ "target": "aoe_self",
+ "upgrades": 0
+}

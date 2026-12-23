@@ -1,0 +1,29 @@
+{
+ "animation": "5",
+ "cast_time": 0.7,
+ "cooldown": 3.0,
+ "cost": {
+  "stamina": 6
+ },
+ "description": "A gauss arc tears through a line of foes for ::damage death damage.",
+ "duration": 0.0,
+ "effects": {
+  "damage": [
+   6,
+   10
+  ],
+  "damage_type": "death",
+  "damage_weapon": 1.1,
+  "pierce": 2
+ },
+ "id": "ashfall_gauss_flayer",
+ "image": 155,
+ "name": "Gauss Flayer",
+ "range": 7,
+ "skill": "core_2_stormthrowing",
+ "slots": {
+  "offensive": 2
+ },
+ "target": "line",
+ "upgrades": 0
+}

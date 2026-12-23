@@ -1,0 +1,32 @@
+{
+ "animation": "5",
+ "cast_time": 0.4,
+ "cooldown": 2.0,
+ "cost": {
+  "stamina": 5
+ },
+ "description": "A wild choppa swing deals ::damage physical damage and causes bleeding.",
+ "duration": 0.0,
+ "effects": {
+  "bleed": [
+   2,
+   5
+  ],
+  "damage": [
+   7,
+   12
+  ],
+  "damage_type": "physical",
+  "damage_weapon": 1.3
+ },
+ "id": "ashfall_choppa_fury",
+ "image": 32,
+ "name": "Choppa Fury",
+ "range": 1,
+ "skill": "core_2_axe_fighting",
+ "slots": {
+  "offensive": 1
+ },
+ "target": "actor",
+ "upgrades": 0
+}

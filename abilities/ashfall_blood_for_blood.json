@@ -1,0 +1,29 @@
+{
+ "animation": "5",
+ "cast_time": 0.4,
+ "cooldown": 3.0,
+ "cost": {
+  "health": 4
+ },
+ "description": "The renegade spills his own blood to empower a brutal strike for ::damage physical damage.",
+ "duration": 0.0,
+ "effects": {
+  "damage": [
+   9,
+   14
+  ],
+  "damage_as_life": 0.3,
+  "damage_type": "physical",
+  "damage_weapon": 1.4
+ },
+ "id": "ashfall_blood_for_blood",
+ "image": 32,
+ "name": "Blood for the Blood God",
+ "range": 1,
+ "skill": "core_2_mace_fighting",
+ "slots": {
+  "offensive": 2
+ },
+ "target": "actor",
+ "upgrades": 0
+}

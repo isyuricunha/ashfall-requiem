@@ -1,0 +1,32 @@
+{
+ "animation": "5",
+ "cast_time": 0.3,
+ "cooldown": 1.5,
+ "cost": {
+  "stamina": 4
+ },
+ "description": "Genestealer claws rend the target for ::damage physical damage and deep bleeding.",
+ "duration": 0.0,
+ "effects": {
+  "attack_speed": 0.15,
+  "bleed": [
+   3,
+   6
+  ],
+  "damage": [
+   5,
+   9
+  ],
+  "damage_type": "physical"
+ },
+ "id": "ashfall_rending_claws",
+ "image": 32,
+ "name": "Rending Claws",
+ "range": 1,
+ "skill": "core_2_axe_fighting",
+ "slots": {
+  "offensive": 1
+ },
+ "target": "actor",
+ "upgrades": 0
+}

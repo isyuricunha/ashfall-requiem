@@ -1,0 +1,29 @@
+{
+ "animation": "5",
+ "cast_time": 0.8,
+ "cooldown": 4.0,
+ "cost": {
+  "stamina": 8
+ },
+ "description": "A heavy bolter round slams the target for ::damage physical damage and knocks it back.",
+ "duration": 0.0,
+ "effects": {
+  "damage": [
+   9,
+   15
+  ],
+  "damage_type": "physical",
+  "damage_weapon": 1.2,
+  "knockback": 2
+ },
+ "id": "ashfall_bolter_burst",
+ "image": 155,
+ "name": "Bolter Burst",
+ "range": 6,
+ "skill": "core_2_stormthrowing",
+ "slots": {
+  "offensive": 2
+ },
+ "target": "actor",
+ "upgrades": 0
+}

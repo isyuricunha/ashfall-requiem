@@ -1,0 +1,31 @@
+{
+ "animation": "130",
+ "cast_time": 1.2,
+ "cooldown": 15.0,
+ "cost": {
+  "health": 5,
+  "stamina": 5
+ },
+ "description": "Damaged Necron plating knits itself back together, restoring health.",
+ "duration": 0.0,
+ "effects": {
+  "heal": [
+   15,
+   25
+  ],
+  "regeneration": [
+   2,
+   4
+  ]
+ },
+ "id": "ashfall_reanimation",
+ "image": 111,
+ "name": "Reanimation Protocol",
+ "range": 0,
+ "skill": "core_2_necromancy",
+ "slots": {
+  "utility": 2
+ },
+ "target": "self",
+ "upgrades": 0
+}

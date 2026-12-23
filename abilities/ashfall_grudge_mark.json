@@ -1,0 +1,32 @@
+{
+ "animation": "5",
+ "cast_time": 0.5,
+ "cooldown": 5.0,
+ "cost": {
+  "stamina": 6
+ },
+ "description": "The Kin marks a foe for an old grudge, making it vulnerable.",
+ "duration": 0.0,
+ "effects": {
+  "damage": [
+   5,
+   9
+  ],
+  "damage_type": "physical",
+  "vulnerable": [
+   3,
+   5
+  ]
+ },
+ "id": "ashfall_grudge_mark",
+ "image": 32,
+ "name": "Grudge Mark",
+ "range": 1,
+ "skill": "core_2_mace_fighting",
+ "slots": {
+  "offensive": 1,
+  "utility": 1
+ },
+ "target": "actor",
+ "upgrades": 0
+}

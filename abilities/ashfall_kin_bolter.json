@@ -1,0 +1,29 @@
+{
+ "animation": "5",
+ "cast_time": 0.7,
+ "cooldown": 3.5,
+ "cost": {
+  "stamina": 7
+ },
+ "description": "A Votann bolter round hits hard for ::damage physical damage.",
+ "duration": 0.0,
+ "effects": {
+  "damage": [
+   8,
+   13
+  ],
+  "damage_type": "physical",
+  "damage_weapon": 1.2,
+  "hit_chance": 0.1
+ },
+ "id": "ashfall_kin_bolter",
+ "image": 155,
+ "name": "Kin Bolter",
+ "range": 7,
+ "skill": "core_2_stormthrowing",
+ "slots": {
+  "offensive": 2
+ },
+ "target": "actor",
+ "upgrades": 0
+}

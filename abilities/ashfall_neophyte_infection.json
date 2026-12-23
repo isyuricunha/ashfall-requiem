@@ -1,0 +1,33 @@
+{
+ "animation": "130",
+ "cast_time": 1.0,
+ "cooldown": 8.0,
+ "cost": {
+  "stamina": 8
+ },
+ "description": "A genestealer taint poisons the target with ::damage nature damage over time.",
+ "duration": 0.0,
+ "effects": {
+  "damage": [
+   2,
+   5
+  ],
+  "damage_type": "nature",
+  "poison_effect": [
+   3,
+   6
+  ],
+  "silence": 2
+ },
+ "id": "ashfall_neophyte_infection",
+ "image": 111,
+ "name": "Neophyte Infection",
+ "range": 2,
+ "skill": "core_2_necromancy",
+ "slots": {
+  "offensive": 2,
+  "utility": 1
+ },
+ "target": "actor",
+ "upgrades": 0
+}

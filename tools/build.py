@@ -18,7 +18,7 @@ import sys
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-STEPS = ["generate.py", "generate_portraits.py", "generate_messages.py", "generate_brand.py", "validate.py"]
+STEPS = ["generate.py", "generate_portraits.py", "generate_messages.py", "generate_kits.py", "generate_brand.py", "validate.py"]
 
 
 def main():

@@ -1,0 +1,25 @@
+{
+ "animation": "130",
+ "cast_time": 0.3,
+ "cooldown": 6.0,
+ "cost": {
+  "stamina": 8
+ },
+ "description": "The Aeldari steps through the webway, gaining speed and evasion.",
+ "duration": 0.0,
+ "effects": {
+  "deflection": 0.2,
+  "movement_speed": 0.4,
+  "sight": 2
+ },
+ "id": "ashfall_warp_leap",
+ "image": 19,
+ "name": "Warp Leap",
+ "range": 0,
+ "skill": "core_2_cryomancy",
+ "slots": {
+  "utility": 2
+ },
+ "target": "self",
+ "upgrades": 0
+}

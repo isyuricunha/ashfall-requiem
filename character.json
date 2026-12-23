@@ -6,6 +6,11 @@
     "child": 14,
     "elder": 70
    },
+   "base_abilities": [
+    "ashfall_lasgun_shot",
+    "ashfall_bolter_burst",
+    "ashfall_frag_grenade"
+   ],
    "base_entities": {
     "adult": "ashfall_imperium_adult",
     "adventurer": "ashfall_imperium_adventurer",
@@ -31,6 +36,9 @@
     "surnames": "npc/surnames/ashfall_imperium_human.json"
    },
    "orphan_surname": "of Ashfall",
+   "passives": [
+    "ashfall_pass_imperial_discipline"
+   ],
    "playable": true,
    "recipes": [],
    "settlement": {
@@ -93,6 +101,10 @@
     "child": 20,
     "elder": 200
    },
+   "base_abilities": [
+    "ashfall_arc_lash",
+    "ashfall_cryo_blast"
+   ],
    "base_entities": {
     "adult": "ashfall_mechanicus_adult",
     "adventurer": "ashfall_mechanicus_adventurer",
@@ -124,7 +136,8 @@
    },
    "orphan_surname": "of the Machine",
    "passives": [
-    "core_2_infravision"
+    "core_2_infravision",
+    "ashfall_pass_mechanicus_bionics"
    ],
    "playable": true,
    "recipes": [],
@@ -202,6 +215,10 @@
     "child": 10,
     "elder": 80
    },
+   "base_abilities": [
+    "ashfall_choppa_fury",
+    "ashfall_waaagh_roar"
+   ],
    "base_entities": {
     "adult": "ashfall_orks_adult",
     "adventurer": "ashfall_orks_adventurer",
@@ -233,6 +250,9 @@
     "surnames": "npc/surnames/ashfall_orks_orc.json"
    },
    "orphan_surname": "da Ashfall",
+   "passives": [
+    "ashfall_pass_ork_toughness"
+   ],
    "playable": true,
    "recipes": [],
    "settlement": {
@@ -287,6 +307,10 @@
     "child": 20,
     "elder": 500
    },
+   "base_abilities": [
+    "ashfall_shuriken_volley",
+    "ashfall_warp_leap"
+   ],
    "base_entities": {
     "adult": "ashfall_aeldari_adult",
     "adventurer": "ashfall_aeldari_adventurer",
@@ -314,6 +338,9 @@
     "surnames": "npc/surnames/ashfall_aeldari_elf.json"
    },
    "orphan_surname": "of the Webway",
+   "passives": [
+    "ashfall_pass_aeldari_reflexes"
+   ],
    "playable": true,
    "recipes": [],
    "settlement": {
@@ -384,6 +411,10 @@
     "child": 0,
     "elder": 10000
    },
+   "base_abilities": [
+    "ashfall_gauss_flayer",
+    "ashfall_reanimation"
+   ],
    "base_entities": {
     "adult": "ashfall_necrons_adult",
     "adventurer": "ashfall_necrons_adventurer",
@@ -416,7 +447,8 @@
    },
    "orphan_surname": "the Silent",
    "passives": [
-    "core_2_disable_consumption"
+    "core_2_disable_consumption",
+    "ashfall_pass_necron_living_metal"
    ],
    "playable": true,
    "recipes": [],
@@ -476,6 +508,10 @@
     "child": 20,
     "elder": 200
    },
+   "base_abilities": [
+    "ashfall_kin_bolter",
+    "ashfall_grudge_mark"
+   ],
    "base_entities": {
     "adult": "ashfall_votann_adult",
     "adventurer": "ashfall_votann_adventurer",
@@ -507,7 +543,8 @@
    },
    "orphan_surname": "Kinborn",
    "passives": [
-    "core_2_infravision"
+    "core_2_infravision",
+    "ashfall_pass_votann_grudge"
    ],
    "playable": true,
    "recipes": [],
@@ -582,6 +619,10 @@
     "child": 0,
     "elder": 10000
    },
+   "base_abilities": [
+    "ashfall_rending_claws",
+    "ashfall_neophyte_infection"
+   ],
    "base_entities": {
     "adult": "ashfall_genestealer_adult",
     "adventurer": "ashfall_genestealer_adventurer",
@@ -615,7 +656,8 @@
    "orphan_surname": "the Fourth Chalice",
    "passives": [
     "core_2_vampiric_bloodlust",
-    "core_2_infravision"
+    "core_2_infravision",
+    "ashfall_pass_genestealer_feral"
    ],
    "playable": true,
    "recipes": [],
@@ -682,6 +724,10 @@
     "child": 14,
     "elder": 70
    },
+   "base_abilities": [
+    "ashfall_warp_blast",
+    "ashfall_blood_for_blood"
+   ],
    "base_entities": {
     "adult": "ashfall_chaos_adult",
     "adventurer": "ashfall_chaos_adventurer",
@@ -707,6 +753,9 @@
     "surnames": "npc/surnames/ashfall_chaos_human.json"
    },
    "orphan_surname": "the Marked",
+   "passives": [
+    "ashfall_pass_chaos_warp_touched"
+   ],
    "playable": true,
    "recipes": [],
    "settlement": {
@@ -766,6 +815,10 @@
     "child": 14,
     "elder": 70
    },
+   "base_abilities": [
+    "ashfall_pulse_rifle",
+    "ashfall_markerlight"
+   ],
    "base_entities": {
     "adult": "ashfall_tau_adult",
     "adventurer": "ashfall_tau_adventurer",
@@ -791,6 +844,9 @@
     "surnames": "npc/surnames/ashfall_tau_human.json"
    },
    "orphan_surname": "of the Greater Good",
+   "passives": [
+    "ashfall_pass_tau_targeting"
+   ],
    "playable": true,
    "recipes": [],
    "settlement": {
@@ -851,6 +907,10 @@
     "child": 1,
     "elder": 10
    },
+   "base_abilities": [
+    "ashfall_synapse_blast",
+    "ashfall_rending_charge"
+   ],
    "base_entities": {
     "adult": "ashfall_tyranids_adult",
     "adventurer": "ashfall_tyranids_adventurer",
@@ -871,6 +931,9 @@
     "surnames": "npc/surnames/ashfall_tyranids_gnoll.json"
    },
    "orphan_surname": "the Swarm",
+   "passives": [
+    "ashfall_pass_tyranid_carapace"
+   ],
    "playable": true,
    "recipes": [],
    "tags": [

@@ -1,0 +1,29 @@
+{
+ "animation": "5",
+ "cast_time": 0.5,
+ "cooldown": 2.0,
+ "cost": {
+  "stamina": 4
+ },
+ "description": "A focused las-shot sears a line of enemies for ::damage electrical damage.",
+ "duration": 0.0,
+ "effects": {
+  "damage": [
+   4,
+   8
+  ],
+  "damage_type": "electrical",
+  "damage_weapon": 1.0,
+  "pierce": 1
+ },
+ "id": "ashfall_lasgun_shot",
+ "image": 154,
+ "name": "Lasgun Shot",
+ "range": 8,
+ "skill": "core_2_stormthrowing",
+ "slots": {
+  "offensive": 1
+ },
+ "target": "line",
+ "upgrades": 0
+}

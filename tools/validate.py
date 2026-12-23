@@ -45,17 +45,28 @@ def main():
         except Exception:
             pass
     core_passives = set()
-    pp = os.path.join(CORE, "passives.json")
-    if os.path.isfile(pp):
-        data = load_json(pp)
-        items = data if isinstance(data, list) else data.values()
-        for it in items:
-            if isinstance(it, dict) and it.get("id") is not None:
-                core_passives.add(str(it["id"]))
+    for pp in (os.path.join(CORE, "passives.json"), os.path.join(MOD_ROOT, "passives.json")):
+        if os.path.isfile(pp):
+            data = load_json(pp)
+            items = data if isinstance(data, list) else data.values()
+            for it in items:
+                if isinstance(it, dict) and it.get("id") is not None:
+                    core_passives.add(str(it["id"]))
 
     modj = load_json(os.path.join(MOD_ROOT, "mod.json"))
     char = load_json(os.path.join(MOD_ROOT, "character.json"))
     loc = load_json(os.path.join(MOD_ROOT, "locations.json"))
+
+    # ability ids from core + mod (for base_abilities validation)
+    all_ability_ids = set()
+    for ab_dir in (os.path.join(CORE, "abilities"), os.path.join(MOD_ROOT, "abilities")):
+        for ap in glob.glob(os.path.join(ab_dir, "**", "*.json"), recursive=True):
+            try:
+                aj = load_json(ap)
+                if aj.get("id") is not None:
+                    all_ability_ids.add(str(aj["id"]))
+            except Exception:
+                pass
     entities = collect_jsons("entities")
     buildings = collect_jsons("buildings")
     events = collect_jsons("events")
@@ -79,7 +90,9 @@ def main():
         for role, eid in (r.get("base_entities") or {}).items():
             check(str(eid) in all_entity_ids, f"race {rid} base_entities.{role} -> missing entity {eid}")
         for pid in r.get("passives") or []:
-            check(str(pid) in core_passives, f"race {rid} passive {pid} not in core_2 passives")
+            check(str(pid) in core_passives, f"race {rid} passive {pid} not in passives")
+        for aid in r.get("base_abilities") or []:
+            check(str(aid) in all_ability_ids, f"race {rid} base_ability {aid} missing")
         for kind, rel in (r.get("names") or {}).items():
             check(os.path.isfile(os.path.join(MOD_ROOT, *rel.split("/"))),
                   f"race {rid} names.{kind} missing file {rel}")
