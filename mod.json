@@ -1,0 +1,15 @@
+{
+	"author": "Yuri Cunha",
+	"description": "ASHFALL REQUIEM — a grimdark overhaul for Soulash 2. The frontier world of Ashfall Prime, cut off by a warp storm, where the Imperium, the Mechanicus, Orks, Aeldari, Necrons, the Leagues of Votann, Genestealer Cults, Chaos renegades, the Tau and the Tyranids fight over the ashes. Fan-made, non-commercial.\n\nPOC/MVP: 10 playable races, enclave civilizations, buildings, world events and special locations. Glyph graphics.",
+	"disable_transition_tiles": true,
+	"draw_all_glyphs": true,
+	"game_required": "0.10.8",
+	"icon": "ashfall.png",
+	"mods_required": [
+		"core_2"
+	],
+	"name": "Ashfall Requiem",
+	"overwrite": false,
+	"thumbnail": "ashfall_thumb.png",
+	"version": "0.1.0-poc"
+}
