@@ -70,5 +70,11 @@ personagem é preciso sair para o menu ou usar um mundo com "New Character").
 - Arte de retrato exclusiva por facção: bloqueada pela engine (ver acima); herança entregue
 - Erros `Unable to find building/special location` nos primeiros segundos do boot: scan
   precoce antes da ativação assíncrona do mod; não impedem o jogo
-- Não testado: guerra entre facções Ashfall, eventos de mundo disparando, PTBR do mod
+- Console de debug: `debug.enabled` ativado e jogo reiniciado, mas a automação não abriu o
+  console (tecla backtick depende do layout ABNT2; `key 0xC0` e `type` não funcionaram).
+  Teste manual: tecla **`** acima do Tab após carregar o save.
+- Guerra entre facções: matriz `aggression_per_race`/`war_causes` coerente (Orks/Necrons/Chaos
+  agressivos por padrão; Imperial/Mechanicus/Aeldari/Votann/Tau com hostilidade direcionada),
+  mas nenhuma guerra foi confirmada no save.
+- PTBR do mod: não traduzido
 

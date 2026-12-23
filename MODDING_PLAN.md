@@ -70,8 +70,13 @@ prédios ↔ `.smap` ↔ eventos ↔ arquivos de nome) contra o `core_2`.
 2. Criação de personagem lista as 10 raças novas — **OK** (grade paginada, retratos e tooltips)
 3. Novo mundo com enclaves Ashfall — **OK** (save com 8 civilizações e 9 localidades especiais)
 4. Assentamentos com prédios e NPCs da facção — **OK** (prédios `ashfall_*_bld_*` no save)
-5. Console de debug — **não testado**
-6. Guerra entre facções Ashfall — **não testado**
+5. Console de debug — **parcial**: `debug.enabled` foi ativado e o jogo reiniciado; o console
+   não abriu via automação (tecla backtick depende do layout ABNT2 do teclado; `key 0xC0`
+   e `type` com backtick não abriram). Teste manual: pressionar a tecla **`** (ao lado do 1,
+   acima do Tab) após carregar o save.
+6. Guerra entre facções Ashfall — **configurada, não observada**: a matriz `aggression_per_race`
+   e `war_causes` está coerente (Orks/Necrons/Chaos agressivos por padrão; Imperial/Mechanicus/
+   Aeldari/Votann/Tau com hostilidade direcionada), mas nenhuma guerra foi confirmada no save.
 
 ## Entregue além do MVP original
 
