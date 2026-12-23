@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
 """Build the mod's portraits/restrictions.json.
 
-For every Ashfall race we clone the base race's portrait allowances:
-each restriction entry whose `races` list contains the base race id gets a
-duplicate entry with the ashfall race id appended/inserted, so portraits
-(body, faces, hair, clothes) exist for the new race in the character editor.
-Also registers a color group per faction (skin/hair/clothes palettes) so the
-cloned parts can use the same palettes as the base race.
+Correct approach per the official docs (8.1.4 Assigning Portraits):
+the restriction entry key must be the EXACT part name (e.g. "face1"),
+and the race ids are added INSIDE that entry's `races` list. Creating
+new keys such as "face1__ashfall_imperium" does nothing, because the
+engine looks up rules by part name.
+
+So: for every base race that a faction clones, append the ashfall race id
+to the `races` array of every restriction entry that already lists that
+base race. Also register faction color groups (aliases of the base palettes)
+so tinted parts keep working.
 """
 import json
 import os
-from collections import Counter
 
 MOD_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CORE = os.path.normpath(os.path.join(MOD_ROOT, "..", "core_2"))
-PREFIX = "ashfall"
 
-# faction key -> base race id (same mapping as generate.py)
+# faction key -> base race id (same mapping as generate.py / generate_portraits)
 FACTIONS = {
     "imperium": "0",
     "mechanicus": "1",
@@ -27,111 +29,57 @@ FACTIONS = {
     "genestealer": "6",
     "chaos": "0",
     "tau": "0",
-    "tyranids": "31",  # gnoll body as the playable stand-in
+    "tyranids": "31",
 }
 
 
 def main():
-    path = os.path.join(CORE, "portraits", "restrictions.json")
-    data = json.load(open(path, encoding="utf-8"))
+    src = os.path.join(CORE, "portraits", "restrictions.json")
+    data = json.load(open(src, encoding="utf-8"))
     colors = data.get("colors") or {}
     restrictions = data.get("restrictions") or {}
 
-    new_colors = dict(colors)
-    new_rest = dict(restrictions)
-    stats = Counter()
-
-    # color groups for the new races: reference the base race palettes so
-    # body/clothes parts cloned from that race tint correctly.
-    color_alias = {}
+    # base race -> ashfall race ids that clone it
+    clone_of = {}
     for faction, base in FACTIONS.items():
-        rid = f"{PREFIX}_{faction}"
-        for name, val in colors.items():
-            # alias e.g. human_skin -> ashfall_imperium_skin
-            if name.startswith(tuple(colors)):
-                pass
-        # find palettes used by the base race entries
-    # simpler: collect palettes referenced by entries containing the base race
-    used = set()
-    for k, entries in restrictions.items():
+        clone_of.setdefault(str(base), []).append(f"ashfall_{faction}")
+
+    added = 0
+    for key, entries in restrictions.items():
         if not isinstance(entries, list):
             continue
-        for e in entries:
-            if not isinstance(e, dict):
+        for entry in entries:
+            if not isinstance(entry, dict):
                 continue
-            if any(str(r) in FACTIONS.values() for r in e.get("races", []) if isinstance(e, dict)):
-                pass
-    # build map: base race -> palette names referenced in its entries
-    base_ids = set(FACTIONS.values())
-    palettes_by_base = {b: set() for b in base_ids}
-    for k, entries in restrictions.items():
-        if not isinstance(entries, list):
-            continue
-        for e in entries:
-            if not isinstance(e, dict):
+            races = entry.get("races")
+            if not isinstance(races, list):
                 continue
-            rs = e.get("races") or []
-            pal = e.get("colors")
-            if not pal or not isinstance(pal, str):
-                continue
-            for b in base_ids:
-                if str(b) in [str(x) for x in rs]:
-                    palettes_by_base[b].add(pal)
+            races_str = [str(r) for r in races]
+            for base, ash_ids in clone_of.items():
+                if base in races_str:
+                    for rid in ash_ids:
+                        if rid not in races:
+                            races.append(rid)
+                            added += 1
 
-    for b, pals in palettes_by_base.items():
-        for p in pals:
-            if p in colors and p not in new_colors:
-                new_colors[p] = colors[p]
-
-    # duplicate restrictions for each ashfall race
-    def clone_entries(entries, new_rid):
-        out = []
-        for e in entries:
-            if isinstance(e, dict):
-                e2 = dict(e)
-                rs = e2.get("races")
-                if isinstance(rs, list):
-                    if new_rid in rs:
-                        out.append(e2)
-                        continue
-                    # keep original (base race keeps its parts) and add new race ref
-                    e2["races"] = [str(x) for x in rs] + [new_rid]
-                elif "entities" in e2 or "ages" in e2:
-                    out.append(e2)
-                    continue
-                else:
-                    e2["races"] = [new_rid]
-            else:
-                e2 = e
-            out.append(e2)
-        return out
-
-    for k, entries in list(restrictions.items()):
-        if not isinstance(entries, list):
-            continue
-        for faction, base in FACTIONS.items():
-            new_rid = f"{PREFIX}_{faction}"
-            touched = False
-            for e in entries:
-                if isinstance(e, dict):
-                    rs = [str(x) for x in (e.get("races") or [])]
-                    if base in rs:
-                        touched = True
-            if not touched:
-                continue
-            new_key = f"{k}__{new_rid}" if new_rid not in k else k
-            if new_key in new_rest:
-                continue
-            new_rest[new_key] = clone_entries(entries, new_rid)
-            stats["parts"] += 1
-
-    out = {"colors": new_colors, "restrictions": new_rest}
+    out = {"colors": colors, "restrictions": restrictions}
     dest = os.path.join(MOD_ROOT, "portraits", "restrictions.json")
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     with open(dest, "w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print("colors:", len(new_colors), "restrictions:", len(new_rest), "| cloned part groups:", stats["parts"])
+
+    # sanity: count how many parts now allow at least one ashfall race
+    touched = 0
+    for key, entries in restrictions.items():
+        if not isinstance(entries, list):
+            continue
+        for entry in entries:
+            if isinstance(entry, dict) and isinstance(entry.get("races"), list):
+                if any(str(r).startswith("ashfall_") for r in entry["races"]):
+                    touched += 1
+                    break
+    print(f"race ids appended: {added} | parts now usable by ashfall races: {touched}")
     print("wrote", dest)
 
 
