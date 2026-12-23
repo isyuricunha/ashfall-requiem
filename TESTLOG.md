@@ -65,6 +65,21 @@ personagem é preciso sair para o menu ou usar um mundo com "New Character").
   minimapa, NPCs com diálogo ("Dayton Werrman: You need something?") — OK
 - Personagem Imperial em sessão anterior ("Harvest of Ashfall, age 100") — OK
 
+## Evidência de conteúdo rodando no mundo (save `ashfal_poc_1c`)
+
+Extraído de `history_events.sav` — os eventos Ashfall dispararam e encerraram:
+
+| Texto no histórico | Ocorrências | Origem |
+|---|---|---|
+| "A Waaagh! warband assembles in the settlement." | 24 | evento Ork |
+| "An Aeldari seer rallies defenders in the settlement." | 51 | evento Aeldari |
+| "A tithe muster gathers volunteers in the settlement." | 35 | evento Imperial |
+| "The gathering disperses and the settlement returns to its grim routine." | 170 | texto de encerramento do mod |
+
+Além disso: guerra em ação ("A war-party from a nearby dungeon has launched a brutal raid
+on ..." / "has been repelled"), 8 civilizações Ashfall e 9 localidades especiais Ashfall
+instanciadas no save.
+
 ## Pendências conhecidas
 
 - Arte de retrato exclusiva por facção: bloqueada pela engine (ver acima); herança entregue

@@ -78,6 +78,21 @@ prédios ↔ `.smap` ↔ eventos ↔ arquivos de nome) contra o `core_2`.
    e `war_causes` está coerente (Orks/Necrons/Chaos agressivos por padrão; Imperial/Mechanicus/
    Aeldari/Votann/Tau com hostilidade direcionada), mas nenhuma guerra foi confirmada no save.
 
+## Evidência de conteúdo rodando no mundo (save `ashfal_poc_1c`)
+
+Extraído de `history_events.sav` (3,3 MB) — os eventos Ashfall dispararam e encerraram:
+
+| Texto no histórico | Ocorrências | Origem |
+|---|---|---|
+| "A Waaagh! warband assembles in the settlement." | 24 | evento Ork |
+| "An Aeldari seer rallies defenders in the settlement." | 51 | evento Aeldari |
+| "A tithe muster gathers volunteers in the settlement." | 35 | evento Imperial |
+| "The gathering disperses and the settlement returns to its grim routine." | 170 | fim de evento (texto do mod) |
+
+Também há guerra em ação no mundo ("A war-party from a nearby dungeon has launched a brutal
+raid on ...", "has been repelled"), e o save contém 8 civilizações Ashfall e 9 localidades
+especiais Ashfall instanciadas.
+
 ## Entregue além do MVP original
 
 - Glossário 40k em `messages.json` (armas Lasgun/Bolter/Chainaxe, danos Kinetic/Promethium/
