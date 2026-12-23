@@ -54,6 +54,24 @@ o menu de pausa tem "Retire/Options/Exit to Main Menu/Exit Game" e o Exit to Mai
 em ~(960,498); o jogo retoma automaticamente a última run ao abrir (para testar criação de
 personagem é preciso sair para o menu ou usar um mundo com "New Character").
 
+## Resolução da tela e coordenadas (descoberta importante)
+
+O monitor é **1440×900** (não 1920×1080). O jogo roda em borderless com `viewport.resolution`
+1920×1080 nas settings, mas a janela real e a captura ficam em 1440×900. Todas as coordenadas
+de clique da automação devem ser calculadas para 1440×900 (fator 0.75 em relação a 1920×1080).
+
+Mapa de coordenadas verificado em 1440×900:
+- To Adventure! ~(188,77) · Mods ~(188,168) · Quit ~(188,260)
+- "+" novo mundo ~(345,62) · campo Name (create world) ~(280,565) · Create ~(115,515) · Save ~(200,615)
+- linha de mundo ~(150, y) · Continue (world) ~(190,510)
+- Continue (modo de jogo) ~(1060,856) · Continue (criação/settlement) ~(1310,856) · Back ~(1179,854)
+- seta de paginação de raças ~(437,295) · slot de raça linha1 ~(75..350, 295) · linha2 ~(75..350, 345)
+- campo Name (personagem) ~(341,156)
+- skills: clicar na linha em x≈600; Adventuring y≈140, Agriculture y≈195, Athletics y≈360
+
+Regra de ouro: **sempre confirmar o contador "Choose Starting Skills N/3" por screenshot antes
+do Continue** — com 2/3 o botão não avança.
+
 ## E2E da v0.2.0 (conteúdo expandido + marca nova) — verificado em jogo
 
 Mundo novo `ashfal_v020` criado com o mod ativo (Medium/Handful):
