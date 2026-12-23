@@ -1,0 +1,44 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   15,
+   30
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "multiplier": 1.3,
+   "type": "production_multiplier"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "New converts fill the block's workshops, and the Patriarch's children work with feverish devotion.",
+ "history_events": {
+  "begin": "The cult's workshops swell with new converts.",
+  "end": "The works settle back into their grim rhythm."
+ },
+ "icon": 29,
+ "id": "ashfall_genestealer_event2",
+ "interactions": [],
+ "name": "Cult Infiltration",
+ "rarity": "common",
+ "restrict_races": [
+  "ashfall_genestealer"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.02,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 25
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   }
+  ]
+ }
+}

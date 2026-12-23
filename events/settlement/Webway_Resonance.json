@@ -1,0 +1,44 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   15,
+   30
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "multiplier": 1.25,
+   "type": "production_multiplier"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The gate hums with old power; the seers channel it into the craftworld's quiet workshops.",
+ "history_events": {
+  "begin": "The craftworld's works resonate with webway power.",
+  "end": "The works settle back into their grim rhythm."
+ },
+ "icon": 29,
+ "id": "ashfall_aeldari_event2",
+ "interactions": [],
+ "name": "Webway Resonance",
+ "rarity": "common",
+ "restrict_races": [
+  "ashfall_aeldari"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.02,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 25
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   }
+  ]
+ }
+}

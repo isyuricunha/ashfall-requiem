@@ -1,0 +1,44 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   15,
+   30
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "multiplier": 1.35,
+   "type": "production_multiplier"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The Ancestors judge the hold worthy: a rich seam opens and the Kin work it without rest.",
+ "history_events": {
+  "begin": "The hold strikes a rich seam and every anvil rings.",
+  "end": "The works settle back into their grim rhythm."
+ },
+ "icon": 29,
+ "id": "ashfall_votann_event2",
+ "interactions": [],
+ "name": "Ancestral Yield",
+ "rarity": "common",
+ "restrict_races": [
+  "ashfall_votann"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.02,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 25
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   }
+  ]
+ }
+}

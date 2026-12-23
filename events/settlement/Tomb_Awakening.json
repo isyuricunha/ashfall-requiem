@@ -1,0 +1,44 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   15,
+   30
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "multiplier": 1.4,
+   "type": "production_multiplier"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The tomb's reactors spin up and the silent forges begin to shape living metal once more.",
+ "history_events": {
+  "begin": "The tomb's forges wake and begin to shape living metal.",
+  "end": "The works settle back into their grim rhythm."
+ },
+ "icon": 29,
+ "id": "ashfall_necrons_event2",
+ "interactions": [],
+ "name": "Tomb Awakening",
+ "rarity": "common",
+ "restrict_races": [
+  "ashfall_necrons"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.02,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 25
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   }
+  ]
+ }
+}

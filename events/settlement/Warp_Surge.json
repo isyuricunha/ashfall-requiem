@@ -1,0 +1,44 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   15,
+   30
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "multiplier": 1.35,
+   "type": "production_multiplier"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The veil thins over the altar; the warband's smiths work with daemonic speed and daemonic hunger.",
+ "history_events": {
+  "begin": "Warp energy floods the warband's forges.",
+  "end": "The works settle back into their grim rhythm."
+ },
+ "icon": 29,
+ "id": "ashfall_chaos_event2",
+ "interactions": [],
+ "name": "Warp Surge",
+ "rarity": "common",
+ "restrict_races": [
+  "ashfall_chaos"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.02,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 25
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   }
+  ]
+ }
+}

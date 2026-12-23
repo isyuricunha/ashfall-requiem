@@ -547,6 +547,75 @@
    "algorithm": {
     "id": "simple_spawn",
     "parameters": {
+     "size": 4,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "grasslands"
+   ],
+   "difficulty": 4,
+   "id": "ashfall_imperium_special_1",
+   "image": 148,
+   "name": "Imperial Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Imperial Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_imperium_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_imperium_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_imperium_adult"
+       ],
+       "placement": "random_spread"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
      "size": 2,
      "starting_z_level": 0
     }
@@ -605,6 +674,76 @@
     }
    },
    "biomes": [
+    "mountain",
+    "high_mountain"
+   ],
+   "difficulty": 5,
+   "id": "ashfall_mechanicus_special_1",
+   "image": 180,
+   "name": "Mechanicus Adept Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Mechanicus Adept Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_mechanicus_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_mechanicus_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_mechanicus_adult"
+       ],
+       "placement": "random_spread"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
     "low_mountain",
     "grasslands"
    ],
@@ -644,6 +783,76 @@
        "entities": [
         "ashfall_orks_leader"
        ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 4,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "low_mountain",
+    "grasslands"
+   ],
+   "difficulty": 4,
+   "id": "ashfall_orks_special_1",
+   "image": 300,
+   "name": "Ork Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Ork Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_orks_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_orks_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_orks_adult"
+       ],
+       "placement": "random_spread"
       }
      ]
     }
@@ -710,6 +919,75 @@
     }
    },
    "biomes": [
+    "forest"
+   ],
+   "difficulty": 6,
+   "id": "ashfall_aeldari_special_1",
+   "image": 149,
+   "name": "Aeldari Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Aeldari Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_aeldari_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_aeldari_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_aeldari_adult"
+       ],
+       "placement": "random_spread"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
     "desert",
     "mountain"
    ],
@@ -749,6 +1027,76 @@
        "entities": [
         "ashfall_necrons_leader"
        ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 4,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "desert",
+    "mountain"
+   ],
+   "difficulty": 7,
+   "id": "ashfall_necrons_special_1",
+   "image": 154,
+   "name": "Necron Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Necron Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_necrons_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_necrons_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_necrons_adult"
+       ],
+       "placement": "random_spread"
       }
      ]
     }
@@ -817,6 +1165,77 @@
     }
    },
    "biomes": [
+    "mountain",
+    "high_mountain",
+    "hills"
+   ],
+   "difficulty": 5,
+   "id": "ashfall_votann_special_1",
+   "image": 183,
+   "name": "Kin (Votann) Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Kin (Votann) Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_votann_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_votann_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_votann_adult"
+       ],
+       "placement": "random_spread"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
     "grasslands",
     "swamp"
    ],
@@ -856,6 +1275,76 @@
        "entities": [
         "ashfall_genestealer_leader"
        ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 4,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "grasslands",
+    "swamp"
+   ],
+   "difficulty": 5,
+   "id": "ashfall_genestealer_special_1",
+   "image": 185,
+   "name": "Genestealer Hybrid Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Genestealer Hybrid Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_genestealer_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_genestealer_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_genestealer_adult"
+       ],
+       "placement": "random_spread"
       }
      ]
     }
@@ -919,6 +1408,77 @@
    "algorithm": {
     "id": "simple_spawn",
     "parameters": {
+     "size": 4,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "desert",
+    "forest",
+    "swamp"
+   ],
+   "difficulty": 6,
+   "id": "ashfall_chaos_special_1",
+   "image": 303,
+   "name": "Chaos Renegade Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Chaos Renegade Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_chaos_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_chaos_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_chaos_adult"
+       ],
+       "placement": "random_spread"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
      "size": 2,
      "starting_z_level": 0
     }
@@ -973,6 +1533,77 @@
    "algorithm": {
     "id": "simple_spawn",
     "parameters": {
+     "size": 3,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "grasslands",
+    "savanna",
+    "desert"
+   ],
+   "difficulty": 4,
+   "id": "ashfall_tau_special_1",
+   "image": 173,
+   "name": "Tau Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Tau Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        6,
+        12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_tau_recruit"
+       ]
+      },
+      {
+       "amount": [
+        2,
+        4
+       ],
+       "chance": 0.8,
+       "entities": [
+        "ashfall_tau_leader"
+       ]
+      },
+      {
+       "amount": [
+        3,
+        6
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_tau_adult"
+       ],
+       "placement": "random_spread"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
      "size": 4,
      "starting_z_level": 0
     }
@@ -1013,6 +1644,66 @@
        "amount": [
         5,
         12
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_tyranids_swarm_1"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "algorithm": {
+    "id": "simple_spawn",
+    "parameters": {
+     "size": 5,
+     "starting_z_level": 0
+    }
+   },
+   "biomes": [
+    "forest",
+    "swamp",
+    "grasslands"
+   ],
+   "difficulty": 8,
+   "id": "ashfall_tyranids_special_1",
+   "image": 185,
+   "name": "Tyranid Ruins — Ashfall",
+   "scenarios": [
+    {
+     "building_maps": [],
+     "internal_name": "Tyranid Ruined Outpost",
+     "rewards": [
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      },
+      {
+       "chance": 1.0,
+       "entity": "2421",
+       "objective": true,
+       "value": 1200
+      }
+     ],
+     "spawns": [
+      {
+       "amount": [
+        8,
+        16
+       ],
+       "chance": 1.0,
+       "entities": [
+        "ashfall_tyranids_swarm_0"
+       ]
+      },
+      {
+       "amount": [
+        8,
+        16
        ],
        "chance": 1.0,
        "entities": [

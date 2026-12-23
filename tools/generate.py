@@ -45,7 +45,8 @@ FACTIONS = [
          description="Subjects of the Emperor on Ashfall Prime: soldiers, bureaucrats and pilgrims clinging to the last hive cities while the warp storm cuts them off from Terra. All Statistics +1.",
          role_names={"adult": "Imperial Citizen", "leader": "Imperial Castellan", "recruit": "Imperial Guardsman"},
          extra_male=["Severin", "Cassian", "Rurik", "Dorian"], extra_female=["Mira", "Sable", "Odette", "Vera"],
-         event=("Tithe Muster", "Regiments muster in the square as the Administratum demands its tithe of men and materiel.", "A tithe muster gathers volunteers in the settlement.")),
+         event=("Tithe Muster", "Regiments muster in the square as the Administratum demands its tithe of men and materiel.", "A tithe muster gathers volunteers in the settlement."),
+         event2=("Hive Harvest Boom", "The hive's forges run night and day to meet the tithe; every guild swears it is a miracle.", "The hive works at full tilt, and production surges.", 1.3)),
     dict(key="mechanicus", race_name="Mechanicus Adept", culture="mechanicus", source="1",
          tags=["6", "9", "32"], stat_delta={"intelligence": 1}, entity_delta={"intelligence": 3}, health_mult=1.0,
          spawn=0.35, war=["ride_for_wealth"],
@@ -58,7 +59,8 @@ FACTIONS = [
          description="Priests of the Omnissiah who carve manufactorums into the mountains of Ashfall. Half flesh, half augmetic, they trade machine-lore for plasteel and keep the old workings grinding. Endurance +2, Willpower +2, Intelligence +1.",
          role_names={"adult": "Tech-Adept", "leader": "Dominus", "recruit": "Skitarii"},
          extra_male=["Zeta-9", "Kappa", "Ohm-7", "Numeri"], extra_female=["Zeta-9", "Kappa", "Ohm-7", "Numeri"],
-         event=("Machine Blessing", "The priesthood blesses the manufactorum engines; every piston must sing before the tithe is met.", "Tech-priests consecrate the settlement's engines with chant and incense.")),
+         event=("Machine Blessing", "The priesthood blesses the manufactorum engines; every piston must sing before the tithe is met.", "Tech-priests consecrate the settlement's engines with chant and incense."),
+         event2=("Canticle of Efficiency", "The priesthood recites the Canticle of Efficiency and the manufactorum answers in perfect, tireless rhythm.", "The manufactorum's output rises as the machine-spirits sing.", 1.35)),
     dict(key="orks", race_name="Ork", culture="ork", source="8",
          tags=["9", "12", "26"], stat_delta={}, entity_delta={}, health_mult=1.2,
          spawn=0.8, war=["conquest", "ride_for_wealth"],
@@ -70,7 +72,8 @@ FACTIONS = [
          description="Ashfall's Orks multiply in the scrap wastes, paint their war machines skull-white and wait for a bad moon to call the Waaagh!. Endurance +2, Strength +2.",
          role_names={"adult": "Ork Boy", "leader": "Warboss", "recruit": "Ork Raider"},
          extra_male=["Ghaz", "Mork", "Uzgash", "Bazdak", "Krogg"], extra_female=["Ghaz", "Mork", "Uzgash", "Bazdak", "Krogg"],
-         event=("Waaagh! Drumming", "War drums beat day and night: the boyz are gathering for a proper fight.", "A Waaagh! warband assembles in the settlement.")),
+         event=("Waaagh! Drumming", "War drums beat day and night: the boyz are gathering for a proper fight.", "A Waaagh! warband assembles in the settlement."),
+         event2=("Scrap Frenzy", "Somebody found a whole wreck. The boyz are tearing it into choppas at a frightening pace.", "The camp works in a frenzy of scrap and sparks.", 1.4)),
     dict(key="aeldari", race_name="Aeldari", culture="aeldari", source="2",
          tags=["7", "9"], stat_delta={}, entity_delta={}, health_mult=0.95,
          spawn=0.25, war=["conquest"],
@@ -83,7 +86,8 @@ FACTIONS = [
          description="A splinter Craftworld drifted too close to Ashfall when the storm closed. Its kin watch the webway gates and prune the timeline with surgical cruelty. Dexterity +2, Intelligence +2.",
          role_names={"adult": "Aeldari Guardian", "leader": "Farseer", "recruit": "Aeldari Warhost"},
          extra_male=["Kael", "Thandor", "Illyan", "Sarath"], extra_female=["Lia", "Saer", "Nerys", "Talya"],
-         event=("The Seer Wakes", "The Farseer has dreamed of fire coming to Ashfall. Her kin take up their spears.", "An Aeldari seer rallies defenders in the settlement.")),
+         event=("The Seer Wakes", "The Farseer has dreamed of fire coming to Ashfall. Her kin take up their spears.", "An Aeldari seer rallies defenders in the settlement."),
+         event2=("Webway Resonance", "The gate hums with old power; the seers channel it into the craftworld's quiet workshops.", "The craftworld's works resonate with webway power.", 1.25)),
     dict(key="necrons", race_name="Necron", culture="necron", source="17",
          tags=["20", "4"], stat_delta={}, entity_delta={"strength": 4, "endurance": 4}, health_mult=1.1,
          spawn=0.5, war=["soul_harvest"],
@@ -95,7 +99,8 @@ FACTIONS = [
          description="Ancient machines of living metal sleeping beneath Ashfall's deserts. When the tomb wakes, the harvest begins and the galaxy is presumed absent. Undead: healed by death, immune to fear.",
          role_names={"adult": "Necron Warrior", "child": "Necron Warrior", "leader": "Overlord", "recruit": "Necron Flayed One"},
          extra_male=["Zahndrekh", "Obyron", "Trazyn", "Nemesor"], extra_female=["Zahndrekh", "Obyron", "Trazyn", "Nemesor"],
-         event=("The Tomb Wakes", "Gravimetric tremors shatter the desert floor. The silent legion rises to repossess its world.", "A Necron tomb opens and its warriors march.")),
+         event=("The Tomb Wakes", "Gravimetric tremors shatter the desert floor. The silent legion rises to repossess its world.", "A Necron tomb opens and its warriors march."),
+         event2=("Tomb Awakening", "The tomb's reactors spin up and the silent forges begin to shape living metal once more.", "The tomb's forges wake and begin to shape living metal.", 1.4)),
     dict(key="votann", race_name="Kin (Votann)", culture="votann", source="1",
          tags=["6", "9"], stat_delta={}, entity_delta={"endurance": 2}, health_mult=1.05,
          spawn=0.35, war=["ride_for_wealth"],
@@ -108,7 +113,8 @@ FACTIONS = [
          description="The Leagues of Votann cloned miners who hold Ashfall's richest seams and answer only to their Ancestors. Stone, grudges and very good rifles. Endurance +2, Willpower +2.",
          role_names={"adult": "Kin Miner", "leader": "Kâhl", "recruit": "Kin Warrior"},
          extra_male=["Borund", "Durgan", "Hewas", "Uthar"], extra_female=["Borund", "Durgan", "Hewas", "Mira"],
-         event=("Grudge Reckoning", "The Ancestors demand a debt be settled. Every Kin takes up hammer and bolter.", "Kin warriors muster to settle an old grudge.")),
+         event=("Grudge Reckoning", "The Ancestors demand a debt be settled. Every Kin takes up hammer and bolter.", "Kin warriors muster to settle an old grudge."),
+         event2=("Ancestral Yield", "The Ancestors judge the hold worthy: a rich seam opens and the Kin work it without rest.", "The hold strikes a rich seam and every anvil rings.", 1.35)),
     dict(key="genestealer", race_name="Genestealer Hybrid", culture="genestealer", source="6",
          tags=["23", "38", "4", "17"], stat_delta={}, entity_delta={"dexterity": 2}, health_mult=1.0,
          spawn=0.45, war=["conquest"],
@@ -120,7 +126,8 @@ FACTIONS = [
          description="A mining cult that worships the Star Children and infects Ashfall block by block. The Patriarch dreams of the Day of Ascension while the Imperium dithers. Undead by the hunger of the hive, mutant by birth.",
          role_names={"adult": "Cult Neophyte", "child": "Cult Neophyte", "leader": "Patriarch", "recruit": "Aberrant"},
          extra_male=["Vellan", "Gorath", "Milo", "Sask"], extra_female=["Vella", "Gora", "Mila", "Saska"],
-         event=("The Day of Ascension", "Bells ring for the Star Children beneath the floor plates. The whole block rises as one.", "The cult reveals itself and seizes the streets.")),
+         event=("The Day of Ascension", "Bells ring for the Star Children beneath the floor plates. The whole block rises as one.", "The cult reveals itself and seizes the streets."),
+         event2=("Cult Infiltration", "New converts fill the block's workshops, and the Patriarch's children work with feverish devotion.", "The cult's workshops swell with new converts.", 1.3)),
     dict(key="chaos", race_name="Chaos Renegade", culture="chaos", source="0",
          tags=["1", "9", "17"], stat_delta={"strength": 1, "willpower": 1}, entity_delta={"strength": 2, "willpower": 2}, health_mult=1.05,
          spawn=0.5, war=["conquest", "soul_harvest"],
@@ -132,7 +139,8 @@ FACTIONS = [
          description="Ashfall's governor sold the planet to the Dark Gods for one more decade of life. His renegade regiments now tithe in blood and souls. Strength +3, Willpower +3.",
          role_names={"adult": "Renegade Militia", "leader": "Chaos Lord", "recruit": "Cultist Warband"},
          extra_male=["Vargh", "Mordecai", "Skar", "Haveloc"], extra_female=["Mora", "Sekh", "Vex", "Havoc"],
-         event=("Blood Tithe", "The warband drags its tithe of skulls to the altar. The gods are watching, and hungry.", "A Chaos warband gathers for a blood tithe.")),
+         event=("Blood Tithe", "The warband drags its tithe of skulls to the altar. The gods are watching, and hungry.", "A Chaos warband gathers for a blood tithe."),
+         event2=("Warp Surge", "The veil thins over the altar; the warband's smiths work with daemonic speed and daemonic hunger.", "Warp energy floods the warband's forges.", 1.35)),
     dict(key="tau", race_name="Tau", culture="tau", source="0",
          tags=["1", "9"], stat_delta={"intelligence": 1, "dexterity": 1}, entity_delta={"intelligence": 2, "dexterity": 2}, health_mult=0.9,
          spawn=0.3, war=["conquest"],
@@ -145,7 +153,8 @@ FACTIONS = [
          description="A colony fleet of the T'au Empire, stranded when the warp storm closed. The Ethereals preach the Greater Good; the Fire Caste keeps its pulse rifles oiled. Intelligence +2, Dexterity +2.",
          role_names={"adult": "Tau Colonist", "leader": "Ethereal", "recruit": "Fire Warrior"},
          extra_male=["Shas'la", "Por'ui", "Fio", "Kor"], extra_female=["Shas'ui", "Por", "Fio", "Kor"],
-         event=("Greater Good Muster", "The colony musters its Fire Warriors to defend the Greater Good against the dark.", "Tau Fire Warriors muster in the colony.")),
+         event=("Greater Good Muster", "The colony musters its Fire Warriors to defend the Greater Good against the dark.", "Tau Fire Warriors muster in the colony."),
+         event2=("Greater Good Drive", "The Ethereals call for a season of devotion, and the colony answers with tireless, cheerful labour.", "The colony labours in a wave of devotion to the Greater Good.", 1.3)),
     dict(key="tyranids", race_name="Tyranid", culture=None, source="20", entity_source="31",
          tags=["9", "18"], stat_delta={}, entity_delta={"strength": 5, "endurance": 5, "dexterity": 2}, health_mult=1.4,
          spawn=0.0, war=[], aggression_default=None, aggression={},
@@ -154,7 +163,8 @@ FACTIONS = [
          description="The ravening shadow. Bioforms adapted from Ashfall's own predators by the Hive Mind's hunger: fast, countless and hungry. Strength +5, Endurance +5, Dexterity +2. No cities survive them.",
          role_names={"adult": "Tyranid Warrior", "leader": "Hive Tyrant", "recruit": "Termagant Brood"},
          extra_male=["Gaunt"], extra_female=["Gaunt"],
-         event=("Hive Fleet Tendril", "Chitin spires erupt overnight. The swarm does not negotiate; it consumes.", "A Tyranid swarm breaks the surface.")),
+         event=("Hive Fleet Tendril", "Chitin spires erupt overnight. The swarm does not negotiate; it consumes.", "A Tyranid swarm breaks the surface."),
+         event2=("Biomass Bloom", "The hive mind floods the region with feeder organisms; the land itself is being digested.", "The swarm feeds and the region's biomass surges.", 0.7)),
 ]
 
 FACTION_BY_KEY = {f["key"]: f for f in FACTIONS}
@@ -410,6 +420,30 @@ def main():
         dump_json(os.path.join(MOD_ROOT, "events", "settlement", f"{ev_name.replace(' ', '_')}.json"), event)
         stats["events"] += 1
 
+        # second settlement event: a faction-flavoured production boom / hardship
+        ev2_name, ev2_flavor, ev2_begin, ev2_mult = f["event2"]
+        event2 = {
+            "id": f"{race_id(f)}_event2",
+            "name": ev2_name,
+            "category": "settlement",
+            "flavor": ev2_flavor,
+            "icon": 29,
+            "small_icon": 29,
+            "rarity": "common",
+            "restrict_races": [race_id(f)],
+            "trigger": {"base_probability": 0.02, "conditions": [
+                {"type": "settlement_population_min", "value": 25},
+                {"type": "settlement_tier_min", "value": 1}]},
+            "duration": {"type": "temporary", "days": [15, 30]},
+            "effects": [{"type": "production_multiplier", "multiplier": ev2_mult}],
+            "extra_dialogues": [],
+            "interactions": [],
+            "history_events": {"begin": ev2_begin,
+                               "end": "The works settle back into their grim rhythm."},
+        }
+        dump_json(os.path.join(MOD_ROOT, "events", "settlement", f"{ev2_name.replace(' ', '_')}.json"), event2)
+        stats["events"] += 1
+
     # Tyranid creature clones (swarm bodies for events / special locations)
     tyr = FACTION_BY_KEY["tyranids"]
     swarm_ids = []
@@ -479,6 +513,31 @@ def main():
                            "spawns": spawns}],
         }
         out_specials.append(spec)
+
+        # second special location: elite ruins, harder and better rewarded
+        ruins_spawns = []
+        if f["key"] == "tyranids":
+            for sid in swarm_ids:
+                ruins_spawns.append({"amount": [8, 16], "chance": 1.0, "entities": [sid]})
+        else:
+            ruins_spawns.append({"amount": [6, 12], "chance": 1.0, "entities": [f"{rid}_recruit"]})
+            ruins_spawns.append({"amount": [2, 4], "chance": 0.8, "entities": [f"{rid}_leader"]})
+            ruins_spawns.append({"amount": [3, 6], "chance": 1.0, "entities": [f"{rid}_adult"],
+                                 "placement": "random_spread"})
+        ruins = {
+            "algorithm": {"id": "simple_spawn", "parameters": {"size": f["size"] + 1, "starting_z_level": 0}},
+            "biomes": list(f["biomes"]),
+            "difficulty": min(f["difficulty"] + 2, 10),
+            "id": f"{rid}_special_1",
+            "image": f["image"],
+            "name": f"{f['race_name']} Ruins — Ashfall",
+            "scenarios": [{"building_maps": [], "internal_name": f"{f['race_name']} Ruined Outpost",
+                           "rewards": [
+                               {"chance": 1.0, "entity": "2421", "objective": True, "value": 1200},
+                               {"chance": 1.0, "entity": "2421", "objective": True, "value": 1200}],
+                           "spawns": ruins_spawns}],
+        }
+        out_specials.append(ruins)
 
     dump_json(os.path.join(MOD_ROOT, "character.json"), {"races": out_races})
     dump_json(os.path.join(MOD_ROOT, "locations.json"),

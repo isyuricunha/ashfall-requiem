@@ -1,0 +1,44 @@
+{
+ "category": "settlement",
+ "duration": {
+  "days": [
+   15,
+   30
+  ],
+  "type": "temporary"
+ },
+ "effects": [
+  {
+   "multiplier": 1.35,
+   "type": "production_multiplier"
+  }
+ ],
+ "extra_dialogues": [],
+ "flavor": "The priesthood recites the Canticle of Efficiency and the manufactorum answers in perfect, tireless rhythm.",
+ "history_events": {
+  "begin": "The manufactorum's output rises as the machine-spirits sing.",
+  "end": "The works settle back into their grim rhythm."
+ },
+ "icon": 29,
+ "id": "ashfall_mechanicus_event2",
+ "interactions": [],
+ "name": "Canticle of Efficiency",
+ "rarity": "common",
+ "restrict_races": [
+  "ashfall_mechanicus"
+ ],
+ "small_icon": 29,
+ "trigger": {
+  "base_probability": 0.02,
+  "conditions": [
+   {
+    "type": "settlement_population_min",
+    "value": 25
+   },
+   {
+    "type": "settlement_tier_min",
+    "value": 1
+   }
+  ]
+ }
+}
