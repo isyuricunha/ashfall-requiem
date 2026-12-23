@@ -21,14 +21,17 @@ exatamente como a doc oficial (8.1.4) manda. Resultado verificado no mundo `ashf
 - seleção "Imperial" mostra preview composto + tooltip com a descrição da facção
 - sliders com contagem herdada: Face 9/10, Hair 92/152, Eyes 33/48, Mouth 8/8, Clothes 71/243
 
-**Limite descoberto por teste:** a engine **não aplica** override da tilesheet de retratos
-via `assets.json` do mod. Teste: pintei `body1` de vermelho na cópia da tilesheet do mod e o
-preview continuou com pele normal. Tentativas anteriores de estender a tilesheet (frames+layers
-novos) faziam as miniaturas virarem cenários — a engine mapeia as partes pela ordem e ignora
-frames extras. Conclusão: arte 100% nova por facção exigiria substituir a tilesheet do core
-(inaceitável num mod distribuível); a herança de partes por raça-base é a via correta e está
-entregue — Imperium=humano, Orks=orc, Necrons=esqueleto, Aeldari=elfo, Votann/Mechanicus=anão,
-Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll.
+**Limite descoberto por teste (definitivo, 2 testes):** a engine **não aplica** override da
+tilesheet de retratos via `assets.json` do mod. Teste 1: pintei `body1` de vermelho na cópia
+da tilesheet do mod + `assets.json` mínimo → preview com pele normal. Teste 2 (após reiniciar
+o jogo): pintei `face1` (rosto do preview) de verde → preview continuou com rosto normal.
+O log não mostra "Portrait parts tilesheet unavailable", mas a PNG usada é a do `core_2`
+(caminho resolvido internamente, não pelo `assets.json` do mod). Tentativas de estender a
+tilesheet (frames+layers novos) faziam as miniaturas virarem cenários — a engine mapeia as
+partes pela ordem e ignora frames extras. Conclusão: arte 100% nova por facção exigiria
+substituir a tilesheet do core (inaceitável num mod distribuível); a herança de partes por
+raça-base é a via correta e está entregue — Imperium=humano, Orks=ork, Necrons=esqueleto,
+Aeldari=elfo, Votann/Mechanicus=anão, Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll.
 
 ## Fluxo de criação de personagem (regras observadas — automação)
 
