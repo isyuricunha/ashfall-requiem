@@ -1,0 +1,67 @@
+{
+ "armor": {
+  "acid": 1,
+  "death": 0,
+  "electricity": 0,
+  "fire": 0,
+  "frost": 0,
+  "holy": 0,
+  "parry": 0,
+  "physical": 5,
+  "poison": 0
+ },
+ "components": [
+  "armor",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 2
+   }
+  ],
+  "resources": null,
+  "time": 35,
+  "tools": [
+   1
+  ]
+ },
+ "description": "A Tyranid's own hardened shell.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 361
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_chitin_carapace",
+ "item": {
+  "image": 185,
+  "type": 4
+ },
+ "minimap_pixel": [
+  122,
+  93,
+  57
+ ],
+ "name": "Chitin Carapace",
+ "position_2d": null,
+ "value": 600,
+ "weight": 3.0
+}

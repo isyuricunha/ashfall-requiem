@@ -91,6 +91,9 @@ def main():
             check(str(eid) in all_entity_ids, f"race {rid} base_entities.{role} -> missing entity {eid}")
         for pid in r.get("passives") or []:
             check(str(pid) in core_passives, f"race {rid} passive {pid} not in passives")
+        for it in r.get("items") or []:
+            iid = str(it.get("index") if isinstance(it, dict) else it)
+            check(iid in all_entity_ids, f"race {rid} starting item {iid} missing")
         for kind, rel in (r.get("names") or {}).items():
             check(os.path.isfile(os.path.join(MOD_ROOT, *rel.split("/"))),
                   f"race {rid} names.{kind} missing file {rel}")

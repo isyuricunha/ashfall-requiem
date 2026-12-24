@@ -1,0 +1,67 @@
+{
+ "armor": {
+  "acid": 2,
+  "death": 2,
+  "electricity": 0,
+  "fire": 0,
+  "frost": 0,
+  "holy": 0,
+  "parry": 0,
+  "physical": 7,
+  "poison": 0
+ },
+ "components": [
+  "armor",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 1
+   }
+  ],
+  "resources": null,
+  "time": 85,
+  "tools": [
+   1
+  ]
+ },
+ "description": "Necron carapace that heals its wounds.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 361
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_living_metal_dermis",
+ "item": {
+  "image": 120,
+  "type": 4
+ },
+ "minimap_pixel": [
+  122,
+  93,
+  57
+ ],
+ "name": "Living Metal Dermis",
+ "position_2d": null,
+ "value": 2400,
+ "weight": 4.0
+}

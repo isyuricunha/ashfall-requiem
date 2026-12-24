@@ -1,0 +1,67 @@
+{
+ "armor": {
+  "acid": 0,
+  "death": 0,
+  "electricity": 0,
+  "fire": 1,
+  "frost": 0,
+  "holy": 0,
+  "parry": 0,
+  "physical": 3,
+  "poison": 0
+ },
+ "components": [
+  "armor",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 2
+   }
+  ],
+  "resources": null,
+  "time": 60,
+  "tools": [
+   14
+  ]
+ },
+ "description": "Layered flak plates that stop shrapnel, if not much else.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 361
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_flak_armor",
+ "item": {
+  "image": 122,
+  "type": 4
+ },
+ "minimap_pixel": [
+  122,
+  93,
+  57
+ ],
+ "name": "Flak Armor",
+ "position_2d": null,
+ "value": 1200,
+ "weight": 3.0
+}

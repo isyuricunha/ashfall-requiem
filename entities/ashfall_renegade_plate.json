@@ -1,0 +1,67 @@
+{
+ "armor": {
+  "acid": 0,
+  "death": 1,
+  "electricity": 0,
+  "fire": 0,
+  "frost": 0,
+  "holy": 0,
+  "parry": 0,
+  "physical": 6,
+  "poison": 0
+ },
+ "components": [
+  "armor",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 1
+   }
+  ],
+  "resources": null,
+  "time": 70,
+  "tools": [
+   1
+  ]
+ },
+ "description": "Defiled armour, studded and spiked.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 361
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_renegade_plate",
+ "item": {
+  "image": 208,
+  "type": 4
+ },
+ "minimap_pixel": [
+  122,
+  93,
+  57
+ ],
+ "name": "Renegade Plate",
+ "position_2d": null,
+ "value": 2000,
+ "weight": 5.0
+}

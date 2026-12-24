@@ -1,0 +1,72 @@
+{
+ "components": [
+  "weapon",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 1
+   }
+  ],
+  "resources": null,
+  "time": 90,
+  "tools": [
+   1
+  ]
+ },
+ "description": "A gauss flayer; it strips a target to its atoms.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 490
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_gauss_flayer",
+ "item": {
+  "image": 120,
+  "type": 13
+ },
+ "minimap_pixel": [
+  156,
+  160,
+  161
+ ],
+ "name": "Gauss Flayer",
+ "position_2d": null,
+ "value": 3200,
+ "weapon": {
+  "attack_animation": "5",
+  "attack_speed": 0.9,
+  "damage": [
+   {
+    "dmg_max": 11,
+    "dmg_min": 5,
+    "dmg_type": "death"
+   }
+  ],
+  "hands": 2,
+  "hit_bonus": 2,
+  "parry_bonus": 0,
+  "range": 7,
+  "type": 5
+ },
+ "weight": 4.5
+}

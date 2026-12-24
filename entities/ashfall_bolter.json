@@ -1,0 +1,72 @@
+{
+ "components": [
+  "weapon",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 1
+   }
+  ],
+  "resources": null,
+  "time": 90,
+  "tools": [
+   1
+  ]
+ },
+ "description": "A mass-reactive bolter. Each round is a small, angry miracle.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 97
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_bolter",
+ "item": {
+  "image": 33,
+  "type": 13
+ },
+ "minimap_pixel": [
+  156,
+  160,
+  161
+ ],
+ "name": "Bolter",
+ "position_2d": null,
+ "value": 3000,
+ "weapon": {
+  "attack_animation": "5",
+  "attack_speed": 1.0,
+  "damage": [
+   {
+    "dmg_max": 12,
+    "dmg_min": 6,
+    "dmg_type": "physical"
+   }
+  ],
+  "hands": 2,
+  "hit_bonus": 2,
+  "parry_bonus": 0,
+  "range": 6,
+  "type": 7
+ },
+ "weight": 4.0
+}

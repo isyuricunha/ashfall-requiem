@@ -1,0 +1,72 @@
+{
+ "components": [
+  "weapon",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 1,
+    "id": 1
+   }
+  ],
+  "resources": null,
+  "time": 60,
+  "tools": [
+   1
+  ]
+ },
+ "description": "A standard-issue lasgun: reliable, cheap, and deadly in volleys.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 490
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_lasgun",
+ "item": {
+  "image": 33,
+  "type": 13
+ },
+ "minimap_pixel": [
+  156,
+  160,
+  161
+ ],
+ "name": "Lasgun",
+ "position_2d": null,
+ "value": 900,
+ "weapon": {
+  "attack_animation": "5",
+  "attack_speed": 1.2,
+  "damage": [
+   {
+    "dmg_max": 7,
+    "dmg_min": 3,
+    "dmg_type": "electrical"
+   }
+  ],
+  "hands": 2,
+  "hit_bonus": 3,
+  "parry_bonus": 0,
+  "range": 8,
+  "type": 5
+ },
+ "weight": 2.0
+}

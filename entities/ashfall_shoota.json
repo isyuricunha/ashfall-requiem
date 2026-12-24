@@ -1,0 +1,72 @@
+{
+ "components": [
+  "weapon",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 1,
+    "id": 1
+   }
+  ],
+  "resources": null,
+  "time": 50,
+  "tools": [
+   1
+  ]
+ },
+ "description": "A dakka-spitting Ork shoota; accuracy optional.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 97
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_shoota",
+ "item": {
+  "image": 90,
+  "type": 13
+ },
+ "minimap_pixel": [
+  156,
+  160,
+  161
+ ],
+ "name": "Shoota",
+ "position_2d": null,
+ "value": 600,
+ "weapon": {
+  "attack_animation": "5",
+  "attack_speed": 1.4,
+  "damage": [
+   {
+    "dmg_max": 8,
+    "dmg_min": 3,
+    "dmg_type": "physical"
+   }
+  ],
+  "hands": 1,
+  "hit_bonus": 0,
+  "parry_bonus": 0,
+  "range": 5,
+  "type": 7
+ },
+ "weight": 3.0
+}

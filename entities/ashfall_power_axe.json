@@ -1,0 +1,71 @@
+{
+ "components": [
+  "weapon",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 1
+   }
+  ],
+  "resources": null,
+  "time": 85,
+  "tools": [
+   1
+  ]
+ },
+ "description": "A power axe sheathed in a crackling energy field.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 32
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_power_axe",
+ "item": {
+  "image": 200,
+  "type": 13
+ },
+ "minimap_pixel": [
+  156,
+  160,
+  161
+ ],
+ "name": "Power Axe",
+ "position_2d": null,
+ "value": 2600,
+ "weapon": {
+  "attack_speed": 0.9,
+  "damage": [
+   {
+    "dmg_max": 14,
+    "dmg_min": 8,
+    "dmg_type": "electrical"
+   }
+  ],
+  "hands": 2,
+  "hit_bonus": 1,
+  "parry_bonus": 0,
+  "range": 1,
+  "type": 0
+ },
+ "weight": 4.0
+}

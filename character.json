@@ -21,7 +21,20 @@
    ],
    "id": "ashfall_imperium",
    "image": 4,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_lasgun"
+    },
+    {
+     "amount": 20,
+     "index": "ashfall_charge_cell"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_flak_armor"
+    }
+   ],
    "name": "Imperial",
    "names": {
     "female": "npc/names/ashfall_imperium_human_female.txt",
@@ -116,7 +129,16 @@
    ],
    "id": "ashfall_mechanicus",
    "image": 2,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_arc_rifle"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_forge_plate"
+    }
+   ],
    "name": "Mechanicus Adept",
    "names": {
     "female": "npc/names/ashfall_mechanicus_dwarf_female.txt",
@@ -227,7 +249,16 @@
    ],
    "id": "ashfall_orks",
    "image": 7,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_choppa"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_ork_plate"
+    }
+   ],
    "name": "Ork",
    "names": {
     "female": "npc/names/ashfall_orks_orc_female.txt",
@@ -311,7 +342,16 @@
    ],
    "id": "ashfall_aeldari",
    "image": 41,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_shuriken_catapult"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_rune_suit"
+    }
+   ],
    "name": "Aeldari",
    "names": {
     "female": "npc/names/ashfall_aeldari_elf_female.txt",
@@ -415,7 +455,16 @@
    ],
    "id": "ashfall_necrons",
    "image": 15,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_gauss_flayer"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_living_metal_dermis"
+    }
+   ],
    "name": "Necron",
    "names": {
     "female": "npc/names/ashfall_necrons_skeleton.txt",
@@ -507,7 +556,16 @@
    ],
    "id": "ashfall_votann",
    "image": 2,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_kin_bolter"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_kin_plate"
+    }
+   ],
    "name": "Kin (Votann)",
    "names": {
     "female": "npc/names/ashfall_votann_dwarf_female.txt",
@@ -615,7 +673,16 @@
    ],
    "id": "ashfall_genestealer",
    "image": 15,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_rending_claws"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_cult_garb"
+    }
+   ],
    "name": "Genestealer Hybrid",
    "names": {
     "female": "npc/names/ashfall_genestealer_vampire_female.txt",
@@ -710,7 +777,16 @@
    ],
    "id": "ashfall_chaos",
    "image": 4,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_warp_blade"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_renegade_plate"
+    }
+   ],
    "name": "Chaos Renegade",
    "names": {
     "female": "npc/names/ashfall_chaos_human_female.txt",
@@ -797,7 +873,16 @@
    ],
    "id": "ashfall_tau",
    "image": 4,
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_pulse_rifle"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_fire_caste_armor"
+    }
+   ],
    "name": "Tau",
    "names": {
     "female": "npc/names/ashfall_tau_human_female.txt",
@@ -880,7 +965,16 @@
    },
    "description": "The ravening shadow. Bioforms adapted from Ashfall's own predators by the Hive Mind's hunger: fast, countless and hungry. Strength +5, Endurance +5, Dexterity +2. No cities survive them.",
    "id": "ashfall_tyranids",
-   "items": [],
+   "items": [
+    {
+     "amount": 1,
+     "index": "ashfall_scything_talons"
+    },
+    {
+     "amount": 1,
+     "index": "ashfall_chitin_carapace"
+    }
+   ],
    "name": "Tyranid",
    "names": {
     "female": "npc/names/ashfall_tyranids_gnoll.txt",

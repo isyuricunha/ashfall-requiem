@@ -1,0 +1,67 @@
+{
+ "armor": {
+  "acid": 0,
+  "death": 1,
+  "electricity": 0,
+  "fire": 0,
+  "frost": 2,
+  "holy": 0,
+  "parry": 1,
+  "physical": 3,
+  "poison": 0
+ },
+ "components": [
+  "armor",
+  "craftable",
+  "glyph",
+  "item",
+  "minimap_pixel",
+  "name",
+  "position_2d",
+  "value",
+  "weight"
+ ],
+ "craftable": {
+  "magic_slots": 1,
+  "resource_types": [
+   {
+    "amount": 2,
+    "id": 2
+   }
+  ],
+  "resources": null,
+  "time": 60,
+  "tools": [
+   14
+  ]
+ },
+ "description": "Aeldari rune-woven armour, light as thought.",
+ "glyph": {
+  "frames": [
+   {
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "delay": 0,
+    "index": 361
+   }
+  ],
+  "random_frame_start": false
+ },
+ "id": "ashfall_rune_suit",
+ "item": {
+  "image": 220,
+  "type": 4
+ },
+ "minimap_pixel": [
+  122,
+  93,
+  57
+ ],
+ "name": "Rune Suit",
+ "position_2d": null,
+ "value": 1800,
+ "weight": 1.5
+}
