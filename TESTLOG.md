@@ -21,17 +21,18 @@ exatamente como a doc oficial (8.1.4) manda. Resultado verificado no mundo `ashf
 - seleção "Imperial" mostra preview composto + tooltip com a descrição da facção
 - sliders com contagem herdada: Face 9/10, Hair 92/152, Eyes 33/48, Mouth 8/8, Clothes 71/243
 
-**Limite descoberto por teste (definitivo, 2 testes):** a engine **não aplica** override da
-tilesheet de retratos via `assets.json` do mod. Teste 1: pintei `body1` de vermelho na cópia
-da tilesheet do mod + `assets.json` mínimo → preview com pele normal. Teste 2 (após reiniciar
-o jogo): pintei `face1` (rosto do preview) de verde → preview continuou com rosto normal.
-O log não mostra "Portrait parts tilesheet unavailable", mas a PNG usada é a do `core_2`
-(caminho resolvido internamente, não pelo `assets.json` do mod). Tentativas de estender a
-tilesheet (frames+layers novos) faziam as miniaturas virarem cenários — a engine mapeia as
-partes pela ordem e ignora frames extras. Conclusão: arte 100% nova por facção exigiria
-substituir a tilesheet do core (inaceitável num mod distribuível); a herança de partes por
-raça-base é a via correta e está entregue — Imperium=humano, Orks=ork, Necrons=esqueleto,
-Aeldari=elfo, Votann/Mechanicus=anão, Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll.
+**Limite descoberto por teste (definitivo, 3 testes):** a engine lê a tilesheet de retratos
+do `core_2` por **caminho fixo**, ignorando o `assets.json` do mod. Testes:
+- Teste 1: `body1` vermelho na tilesheet DO MOD + `assets.json` → preview normal (override ignorado).
+- Teste 2: `face1` verde na tilesheet DO MOD, após reiniciar → preview normal (override ignorado).
+- Teste 3: todos os `face*` verdes na tilesheet DO CORE (editando o arquivo) → **rostos verdes
+  no preview e nas miniaturas** (a engine lê a PNG do core por caminho fixo). Core restaurado
+  do backup em seguida.
+
+Conclusão: arte 100% nova por facção só é possível substituindo a PNG do `core_2` (invasivo,
+quebra a patches, não distribuível no Workshop). A herança de partes por raça-base é a via
+correta e distribuível — Imperium=humano, Orks=ork, Necrons=esqueleto, Aeldari=elfo,
+Votann/Mechanicus=anão, Genestealer=vampiro, Chaos/Tau=humano, Tyranids=gnoll.
 
 ## Fluxo de criação de personagem (regras observadas — automação)
 
